@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 78,
+  "count": 79,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,67 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Fare una Lavatrice",
+      "slug": "2026-11-29-quanto-costa-una-lavatrice",
+      "date": "2026-11-29",
+      "description": "Costo di un lavaggio fra luce, acqua e detersivo, calcolato dai kWh per 100 cicli della tua etichetta e dal programma che usi.",
+      "category": "casa-cucina",
+      "tags": [
+        "lavatrice",
+        "bolletta",
+        "consumi",
+        "risparmio",
+        "elettrodomestici"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "sheet",
+        "palette": "viola-elettrico",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto costa fare una lavatrice",
+        "keywords": [
+          "quanto consuma una lavatrice",
+          "costo lavaggio lavatrice",
+          "quanto costa la lavatrice al mese",
+          "conviene fare la lavatrice di notte"
+        ],
+        "intent": "Chi guarda la bolletta della luce e vuole sapere adesso quanto gli costa un lavaggio e quanto spende in un anno, senza leggere l'ennesimo articolo di un fornitore di energia che risponde \"dipende\".",
+        "target": "Chi paga le bollette di casa, 25-65 anni, da telefono: famiglie, coinquilini, chi ha appena cambiato tariffa della luce.",
+        "edge": "Parte dai kWh per 100 cicli della tua etichetta e ricalcola il consumo programma per programma con la fisica (litri in vasca, salto di temperatura, acqua di rete piu fredda d'inverno), poi somma acqua e detersivo che tutti dimenticano e da il costo per chilo di bucato.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra due programmi o due lavatrici",
+          "Quanto recuperi cambiando lavatrice"
+        ],
+        "affiliate": [
+          {
+            "t": "Misuratore di consumi da presa, per leggere i kWh veri della tua lavatrice",
+            "q": "misuratore consumo elettrico presa wattmetro"
+          },
+          {
+            "t": "Detersivo concentrato: piu dosi per confezione, meno centesimi a lavaggio",
+            "q": "detersivo lavatrice concentrato liquido"
+          },
+          {
+            "t": "Anticalcare per lavatrice, se l'acqua di casa e dura",
+            "q": "anticalcare lavatrice pastiglie"
+          }
+        ]
+      },
+      "size": 54473
+    },
     {
       "title": "Cessione del Quinto",
       "slug": "2026-11-28-cessione-del-quinto",
