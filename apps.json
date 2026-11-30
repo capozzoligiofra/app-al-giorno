@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 79,
+  "count": 80,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,66 @@
     ]
   },
   "apps": [
+    {
+      "title": "Costruire Casa al Mq",
+      "slug": "2026-11-30-costruire-casa-al-mq",
+      "date": "2026-11-30",
+      "description": "Il costo reale di una casa nuova al metro quadro: appalto, spese tecniche, oneri comunali, allacci, IVA al 4 o 10% e imprevisti.",
+      "category": "finanza-personale",
+      "tags": [
+        "casa",
+        "costruzione",
+        "preventivo",
+        "edilizia"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "wizard",
+        "palette": "terracotta",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa costruire una casa al mq",
+        "keywords": [
+          "quanto costa costruire una casa",
+          "prezzo costruzione al mq 2026",
+          "costo costruzione casa 100 mq",
+          "oneri di urbanizzazione quanto si paga"
+        ],
+        "intent": "Chi ha un terreno o sta per comprarlo e vuole sapere, prima di chiamare un'impresa, quanto gli costera davvero la casa: non il prezzo al mq dell'appalto ma il totale con tecnici, oneri, allacci e IVA.",
+        "target": "Proprietari di un lotto o aspiranti tali, 30-55 anni, che stanno valutando se il progetto sta nel budget; arrivano da telefono dopo aver letto due o tre articoli generici.",
+        "edge": "Nessun lead form: il conto si vede subito. Separa l'appalto da tutto cio che l'impresa non comprende (scavi, tecnici, oneri art. 16, allacci, opere esterne) e usa l'IVA giusta, il 4% sulla prima casa, dove le guide scrivono 10%.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra le tre tecnologie costruttive",
+          "Piano di cassa per stati di avanzamento"
+        ],
+        "affiliate": [
+          {
+            "t": "Misuratore laser di distanza, per verificare le quote in cantiere",
+            "q": "misuratore laser distanza professionale"
+          },
+          {
+            "t": "Casco e scarpe antinfortunistiche per i sopralluoghi",
+            "q": "casco cantiere scarpe antinfortunistiche kit"
+          },
+          {
+            "t": "Manuale pratico per chi costruisce casa",
+            "q": "manuale costruire casa guida pratica edilizia"
+          }
+        ]
+      },
+      "size": 61396
+    },
     {
       "title": "Quanto Costa Fare una Lavatrice",
       "slug": "2026-11-29-quanto-costa-una-lavatrice",
