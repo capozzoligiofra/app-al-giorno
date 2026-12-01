@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 80,
+  "count": 81,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,68 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Allacciamento Luce e Gas",
+      "slug": "2026-12-01-allacciamento-luce-e-gas",
+      "date": "2026-12-01",
+      "description": "Distingue voltura, subentro e nuovo allacciamento e calcola il contributo di connessione con le tariffe 2026, voce per voce.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "allacciamento",
+        "luce",
+        "gas",
+        "casa nuova",
+        "contatore"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "list-detail",
+        "palette": "giallo-senape",
+        "font": "sans-geometrico"
+      },
+      "business": {
+        "keyword": "quanto costa l'allacciamento della luce",
+        "keywords": [
+          "quanto costa l'allacciamento del gas",
+          "contributo di connessione enel calcolo",
+          "allacciamento luce casa nuova costi",
+          "differenza tra voltura e subentro",
+          "quanto costa un nuovo contatore della luce"
+        ],
+        "intent": "Chi ristruttura, compra un rustico o apre un cantiere e scopre che portare la luce in una casa senza contatore non è una pratica da trenta euro: vuole sapere quanto gli costa e quanto deve aspettare, distinguendo il suo caso dalla voltura.",
+        "target": "Proprietari che costruiscono o ristrutturano, acquirenti di immobili senza utenze attive, inquilini che entrano in una casa con il contatore chiuso, 30-60 anni, da telefono.",
+        "edge": "È l'unico che distingue i tre casi che tutti confondono e applica davvero le tariffe ARERA 2026 del contributo di connessione, aggiungendo le voci che nessun preventivo mostra: scavo in proprietà privata, dichiarazioni di conformità, bollo, deposito e tempi reali.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra voltura, subentro e nuovo allacciamento",
+          "Contributo di connessione al variare di metri e potenza"
+        ],
+        "affiliate": [
+          {
+            "t": "Tubo corrugato per cavidotto interrato",
+            "q": "tubo corrugato doppia parete cavidotto interrato 63"
+          },
+          {
+            "t": "Nastro di segnalazione per scavi",
+            "q": "nastro segnalazione cavi interrati elettrico"
+          },
+          {
+            "t": "Cassetta da esterno per contatore",
+            "q": "cassetta contatore enel da incasso esterno sportello"
+          }
+        ]
+      },
+      "size": 49989
+    },
     {
       "title": "Costruire Casa al Mq",
       "slug": "2026-11-30-costruire-casa-al-mq",
