@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 81,
+  "count": 82,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,52 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Smaltimento Amianto",
+      "slug": "2026-12-02-smaltimento-amianto",
+      "date": "2026-12-02",
+      "description": "Calcola il costo di rimozione o incapsulamento dell'amianto: lavoro al mq, discarica a peso, ponteggio, oneri ASL e detrazione.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "amianto",
+        "eternit",
+        "casa",
+        "bonifica"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "dashboard",
+        "palette": "arancio-caldo",
+        "font": "mono-tecnico"
+      },
+      "business": {
+        "keyword": "quanto costa smaltire l'amianto",
+        "keywords": [
+          "costo rimozione amianto al mq",
+          "smaltimento eternit prezzo",
+          "quanto costa rimuovere l'eternit dal tetto",
+          "incapsulamento amianto costo"
+        ],
+        "intent": "Chi ha una tettoia o un tetto in eternit e vuole sapere subito a che cifra si va, prima di chiamare una ditta che il prezzo lo dà solo dopo il sopralluogo.",
+        "target": "Proprietari di casa e di villette con tettoie, garage o capannoni in cemento-amianto, 40-70 anni, spesso da telefono mentre guardano il tetto.",
+        "edge": "È l'unico che separa le voci che nei preventivi stanno tutte insieme: lavoro al mq a scaglioni con il minimo di cantiere, discarica pagata a peso e non a superficie, ponteggio calcolato sul perimetro, oneri ASL e nuova copertura. Nessun form, nessun contatto, risultato in dieci secondi.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto incapsulamento e rimozione su 30 anni",
+          "Peso delle lastre e viaggi in discarica"
+        ],
+        "affiliate": []
+      },
+      "size": 46465
+    },
     {
       "title": "Allacciamento Luce e Gas",
       "slug": "2026-12-01-allacciamento-luce-e-gas",
