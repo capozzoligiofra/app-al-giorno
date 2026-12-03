@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b8f72">
+  <title>Pompa di Calore: quanto costa, calcolo online gratis</title>
+  <meta name="description" content="Quanto costa una pompa di calore: calcola i kW che servono alla tua casa, il preventivo voce per voce con incentivi e il confronto onesto con il gas.">
+  <link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-03-quanto-costa-pompa-di-calore/">
+  <meta property="og:title" content="Pompa di Calore: quanto costa, calcolo online gratis">
+  <meta property="og:description" content="Dai metri quadri della tua casa ai kW che servono, al preventivo voce per voce, fino al confronto in bolletta con la caldaia a gas. Senza lasciare il numero di telefono.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-03-quanto-costa-pompa-di-calore/">
+  <meta property="og:locale" content="it_IT">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Quanto Costa una Pompa di Calore",
+    "description": "Calcolatore gratuito della potenza in kW e del costo di una pompa di calore aria-acqua: preventivo voce per voce, IVA, detrazione o Conto Termico e confronto del costo annuo con la caldaia a gas.",
+    "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-03-quanto-costa-pompa-di-calore/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "it",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Quanto costa una pompa di calore installata?", "acceptedAnswer": { "@type": "Answer", "text": "Per un appartamento di 100 m² in zona climatica E con riscaldamento a pavimento gia presente, una pompa di calore aria-acqua monoblocco da 8 kW chiavi in mano si colloca intorno ai 12.000-14.000 euro IVA compresa. La cifra sale di 4.000-8.000 euro se bisogna sostituire i radiatori con ventilconvettori e scende a 6.000-7.000 euro netti dopo la detrazione del 50% sulla prima casa." } },
+      { "@type": "Question", "name": "Quanti kW di pompa di calore servono per 100 metri quadri?", "acceptedAnswer": { "@type": "Answer", "text": "Dipende dall isolamento e dalla zona climatica, non dai metri quadri da soli. Una casa anni Settanta non isolata in zona E chiede circa 110 W per metro quadro, quindi 11 kW; la stessa casa con cappotto e infissi nuovi scende a 50 W per metro quadro, cioe 5 kW. Il calcolatore applica il coefficiente giusto e corregge per zona climatica, altezza dei soffitti e superfici disperdenti." } },
+      { "@type": "Question", "name": "La pompa di calore conviene con i radiatori che ho già?", "acceptedAnswer": { "@type": "Answer", "text": "Funziona, ma rende poco: per scaldare l acqua a 65 gradi lo SCOP reale scende intorno a 2,5 e il costo per kWh di calore si avvicina a quello del metano. Conviene quando si possono tenere temperature di mandata basse: pavimento radiante (SCOP oltre 4), ventilconvettori o radiatori maggiorati a 45 gradi (SCOP intorno a 3,2-3,5)." } },
+      { "@type": "Question", "name": "Quanto si risparmia in bolletta rispetto alla caldaia a gas?", "acceptedAnswer": { "@type": "Answer", "text": "Il confronto si fa sul costo del kWh di calore utile: prezzo dell elettricita diviso lo SCOP contro prezzo del gas per kWh diviso il rendimento della caldaia. Con luce a 0,28 euro/kWh e gas a 1,10 euro/Smc la pompa di calore conviene sopra uno SCOP di circa 2,5; con il fotovoltaico e l autoconsumo il risparmio raddoppia. Va contata anche la quota fissa del contatore gas che si elimina, circa 110 euro all anno." } },
+      { "@type": "Question", "name": "Serve aumentare la potenza del contatore elettrico?", "acceptedAnswer": { "@type": "Answer", "text": "Quasi sempre si, se si parte dai 3 kW domestici. Una pompa di calore da 8 kW termici assorbe 2-3 kW elettrici a pieno regime, che sommati a forno, piano a induzione e lavatrice fanno saltare il contatore. Il passaggio a 6 kW costa circa 150 euro una tantum e alza la quota fissa annuale di 60-80 euro: il calcolatore include entrambe le voci." } }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f3f8f5; --card: #ffffff; --ink: #11231d; --soft: #5d7369; --line: #d4e3db;
+      --mint: #0b8f72; --mint-ink: #ffffff; --mint-soft: #e2f3ec; --warn: #9a5b12; --warn-bg: #fdf1df;
+      --bad: #a33327; --good: #0b7a4e;
+      --r: 10px; --serif: Georgia, "Times New Roman", "Liberation Serif", serif;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1613; --card: #16211d; --ink: #e6efea; --soft: #93a79d; --line: #27352e;
+        --mint: #45d8ad; --mint-ink: #052019; --mint-soft: #16302a; --warn: #f0bd72; --warn-bg: #2b2114;
+        --bad: #ff8e7d; --good: #6fdca6;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 1rem/1.6 var(--serif);
+      overflow-x: hidden;
+    }
+    .wrap {
+      max-width: 760px; margin: 0 auto;
+      padding: max(10px, env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom));
+    }
+    a { color: var(--mint); }
+    .topbar { margin: 0 0 .25rem; }
+    .back { display: inline-flex; align-items: center; min-height: 44px; padding-right: .5rem; font-size: .95rem; color: var(--soft); text-decoration: none; }
+    h1 { font-size: 1.65rem; line-height: 1.2; margin: .4rem 0 .35rem; letter-spacing: -.01em; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 .6rem; }
+    h3 { font-size: 1.02rem; margin: 1.4rem 0 .35rem; }
+    .lead { color: var(--soft); margin: 0 0 1rem; font-size: 1.02rem; }
+    .num { font-variant-numeric: tabular-nums; }
+
+    /* ---- sommario appiccicato in alto ---- */
+    .summary {
+      position: sticky; top: 0; z-index: 20;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: var(--line); border: 1px solid var(--line); border-radius: var(--r);
+      overflow: hidden; margin: 0 0 .9rem; box-shadow: 0 6px 18px -12px rgba(0,0,0,.45);
+    }
+    .summary > div { background: var(--card); padding: .55rem .5rem .6rem; text-align: center; }
+    .summary dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--soft); font-family: system-ui, sans-serif; }
+    .summary dd { margin: .1rem 0 0; font-size: 1.28rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.15; }
+    .summary dd small { display: block; font-size: .74rem; font-weight: 400; color: var(--soft); letter-spacing: 0; }
+    .summary .hl { color: var(--mint); }
+
+    /* ---- barra tab ---- */
+    .tabbar {
+      position: fixed; z-index: 30; left: 0; right: 0; bottom: 0;
+      display: flex; background: var(--card); border-top: 1px solid var(--line);
+      padding: .25rem .25rem calc(.25rem + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 16px -10px rgba(0,0,0,.5);
+    }
+    .tabbar button {
+      flex: 1 1 0; min-height: 52px; border: 0; background: transparent; color: var(--soft);
+      font: 600 .78rem/1.1 system-ui, sans-serif; letter-spacing: .02em;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem;
+      border-radius: 8px; cursor: pointer; padding: .3rem .2rem;
+    }
+    .tabbar button .ic { font-size: 1.15rem; line-height: 1; }
+    .tabbar button[aria-selected="true"] { color: var(--mint); background: var(--mint-soft); }
+    .tabbar button:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; }
+
+    .panel { display: none; }
+    .panel.on { display: block; animation: in .18s ease-out; }
+    @keyframes in { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+    fieldset { border: 0; margin: 0 0 1.1rem; padding: 0; }
+    legend {
+      padding: 0; font: 700 .76rem/1.4 system-ui, sans-serif; text-transform: uppercase;
+      letter-spacing: .08em; color: var(--soft); margin-bottom: .5rem;
+    }
+    .field { margin-bottom: .85rem; }
+    .field > label, .field > span.lbl { display: block; font-weight: 700; margin-bottom: .25rem; font-size: .98rem; }
+    .hint { display: block; color: var(--soft); font-size: .86rem; margin-top: .22rem; line-height: 1.45; }
+    input[type=number], input[type=text], select {
+      font: inherit; font-size: 16px; color: inherit; width: 100%;
+      min-height: 48px; padding: .55rem .7rem;
+      background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+    }
+    select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--soft) 50%), linear-gradient(135deg, var(--soft) 50%, transparent 50%); background-position: calc(100% - 20px) calc(50% + 2px), calc(100% - 14px) calc(50% + 2px); background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right: 2.2rem; }
+    input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--mint); outline-offset: 1px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+    .suffix { position: relative; }
+    .suffix input { padding-right: 3.2rem; }
+    .suffix i {
+      position: absolute; right: .75rem; top: 50%; transform: translateY(-50%);
+      font-style: normal; color: var(--soft); font-size: .9rem; pointer-events: none;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .chips label {
+      display: inline-flex; align-items: center; min-height: 44px; padding: .4rem .85rem;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+      cursor: pointer; font-size: .95rem; line-height: 1.2;
+    }
+    .chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .chips label:has(input:checked) { background: var(--mint-soft); border-color: var(--mint); color: var(--mint); font-weight: 700; }
+    .chips label:has(input:focus-visible) { outline: 2px solid var(--mint); outline-offset: 2px; }
+    .switch { display: flex; align-items: center; gap: .65rem; min-height: 48px; cursor: pointer; }
+    .switch input { width: 1.35rem; height: 1.35rem; accent-color: var(--mint); flex: 0 0 auto; }
+    .switch span { font-weight: 700; }
+
+    .box { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: .9rem 1rem; margin: 0 0 1rem; }
+    .box h3 { margin-top: 0; }
+    .note { background: var(--warn-bg); border-left: 3px solid var(--warn); border-radius: 0 8px 8px 0; padding: .7rem .85rem; font-size: .92rem; margin: .8rem 0; }
+    .note strong { color: var(--warn); }
+    .empty { color: var(--soft); text-align: center; padding: 2rem 1rem; font-style: italic; }
+
+    table.q { width: 100%; border-collapse: collapse; font-size: .96rem; }
+    table.q th, table.q td { text-align: left; padding: .45rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.q td:last-child:not([colspan]), table.q th:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    table.q tr.sub td { color: var(--soft); font-size: .9rem; border-bottom: 0; padding-top: 0; }
+    table.q td[colspan] { text-align: left; white-space: normal; }
+    table.q td { overflow-wrap: anywhere; }
+    table.q tr.tot td { font-weight: 700; border-top: 2px solid var(--ink); border-bottom: 0; padding-top: .55rem; font-size: 1.05rem; }
+    table.q tr.net td { font-weight: 700; color: var(--mint); border-bottom: 0; }
+    .cmp { display: grid; gap: .6rem; }
+    .cmp .r { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding: .5rem .7rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+    .cmp .r b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cmp .r.win { border-color: var(--mint); background: var(--mint-soft); }
+    .bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: .3rem; }
+    .bar > i { display: block; height: 100%; background: var(--mint); }
+
+    .btn {
+      font: 700 1rem/1.2 var(--serif); min-height: 48px; padding: .6rem 1.1rem; border-radius: 999px;
+      border: 1px solid var(--mint); background: var(--mint); color: var(--mint-ink); cursor: pointer;
+    }
+    .btn.ghost { background: transparent; color: var(--mint); }
+    .btn.small { min-height: 44px; font-size: .92rem; padding: .45rem .9rem; }
+    .btnrow { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+    .scn { display: grid; gap: .5rem; margin-top: .8rem; }
+    .scn .row { display: grid; grid-template-columns: 1fr auto auto; gap: .5rem; align-items: center; padding: .5rem .7rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-size: .94rem; }
+    .scn .row b { display: block; }
+    .scn .row small { color: var(--soft); font-variant-numeric: tabular-nums; }
+    .scn .del { border: 0; background: transparent; color: var(--bad); font-size: 1.1rem; cursor: pointer; min-width: 44px; min-height: 44px; border-radius: 8px; }
+    .ok { color: var(--good); font-weight: 700; }
+    .ko { color: var(--bad); font-weight: 700; }
+
+    [data-pro] { margin: 1.4rem 0; }
+    #guida p, #guida li { font-size: 1.02rem; }
+    #guida ul, #guida ol { padding-left: 1.3rem; }
+    #guida li { margin-bottom: .35rem; }
+    .src { font-size: .86rem; color: var(--soft); }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--soft); }
+    footer a { color: var(--soft); }
+    .vis-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    @media (min-width: 700px) {
+      .wrap { padding-bottom: 3rem; }
+      h1 { font-size: 2.1rem; }
+      .summary dd { font-size: 1.5rem; }
+      .tabbar {
+        position: static; border: 1px solid var(--line); border-radius: var(--r);
+        padding: .3rem; margin-bottom: 1.2rem; box-shadow: none;
+      }
+      .tabbar button { flex-direction: row; gap: .4rem; min-height: 48px; font-size: .92rem; }
+      .pair { grid-template-columns: 1fr 1fr 1fr; }
+      .cmp { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <p class="topbar"><a class="back" href="../../index.html">← Tutte le app</a></p>
+
+  <h1>Quanto costa una pompa di calore</h1>
+  <p class="lead">Dai dati della tua casa alla potenza in kW che serve davvero, al preventivo voce per voce, fino al confronto in bolletta con la caldaia a gas. Niente numero di telefono da lasciare.</p>
+
+  <dl class="summary" id="sommario" aria-live="polite">
+    <div><dt>Potenza</dt><dd class="hl" id="sKw">—<small id="sKwSub">da dimensionare</small></dd></div>
+    <div><dt>Spesa netta</dt><dd id="sNet">—<small id="sNetSub">dopo incentivo</small></dd></div>
+    <div><dt>In bolletta</dt><dd id="sAnno">—<small id="sAnnoSub">all'anno</small></dd></div>
+  </dl>
+
+  <nav class="tabbar" role="tablist" aria-label="Sezioni del calcolatore">
+    <button type="button" role="tab" id="t-casa" aria-controls="p-casa" aria-selected="true"><span class="ic" aria-hidden="true">🏠</span>Casa</button>
+    <button type="button" role="tab" id="t-impianto" aria-controls="p-impianto" aria-selected="false"><span class="ic" aria-hidden="true">🔧</span>Impianto</button>
+    <button type="button" role="tab" id="t-prezzi" aria-controls="p-prezzi" aria-selected="false"><span class="ic" aria-hidden="true">💶</span>Prezzi</button>
+    <button type="button" role="tab" id="t-esito" aria-controls="p-esito" aria-selected="false"><span class="ic" aria-hidden="true">📋</span>Risultato</button>
+  </nav>
+
+  <!-- ====================== TAB CASA ====================== -->
+  <section class="panel on" id="p-casa" role="tabpanel" aria-labelledby="t-casa" tabindex="0">
+    <fieldset>
+      <legend>La casa da scaldare</legend>
+      <div class="pair">
+        <div class="field">
+          <label for="mq">Superficie</label>
+          <div class="suffix"><input type="number" id="mq" value="100" min="15" max="1000" step="1" inputmode="decimal" enterkeyhint="done"><i>m²</i></div>
+        </div>
+        <div class="field">
+          <label for="hsoffitto">Altezza soffitti</label>
+          <div class="suffix"><input type="number" id="hsoffitto" value="2.7" min="2" max="6" step="0.1" inputmode="decimal" enterkeyhint="done"><i>m</i></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="zona">Zona climatica</label>
+        <select id="zona">
+          <option value="AB">A–B · Palermo, Catania, Messina, Reggio C., Trapani</option>
+          <option value="C">C · Napoli, Bari, Cagliari, Lecce, Salerno, Latina</option>
+          <option value="D">D · Roma, Firenze, Genova, Pescara, Ancona, Pisa</option>
+          <option value="E" selected>E · Milano, Torino, Bologna, Venezia, Verona, Trieste</option>
+          <option value="F">F · Belluno, Cuneo, Trento, Bolzano, Aosta, Sondrio</option>
+        </select>
+        <span class="hint">La zona del tuo comune è scritta sul libretto d'impianto e nell'APE. Decide quanto freddo fa fuori: da A a F il fabbisogno quasi raddoppia.</span>
+      </div>
+
+      <div class="field">
+        <span class="lbl">Quanto è isolata</span>
+        <div class="chips" id="iso" role="radiogroup" aria-label="Livello di isolamento">
+          <label><input type="radio" name="iso" value="scarso" checked>Nessun isolamento</label>
+          <label><input type="radio" name="iso" value="medio">Doppi vetri</label>
+          <label><input type="radio" name="iso" value="buono">Cappotto + infissi</label>
+          <label><input type="radio" name="iso" value="ottimo">Classe A / NZEB</label>
+        </div>
+        <span class="hint" id="isoHint"></span>
+      </div>
+
+      <div class="field">
+        <span class="lbl">Com'è fatta</span>
+        <div class="chips" id="tipo" role="radiogroup" aria-label="Tipo di abitazione">
+          <label><input type="radio" name="tipo" value="interno" checked>Appartamento interno</label>
+          <label><input type="radio" name="tipo" value="esposto">Primo/ultimo piano</label>
+          <label><input type="radio" name="tipo" value="schiera">Villetta a schiera</label>
+          <label><input type="radio" name="tipo" value="indip">Casa indipendente</label>
+        </div>
+        <span class="hint">Più pareti e soffitti danno sull'esterno, più calore si perde: una casa isolata da tutti i lati chiede fino al 45% di potenza in più di un appartamento incastrato fra altri.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Acqua calda sanitaria</legend>
+      <div class="field">
+        <label class="switch"><input type="checkbox" id="acs" checked><span>La pompa di calore fa anche l'acqua calda</span></label>
+        <span class="hint">Se la togli dal conto resti con lo scaldabagno o la caldaia solo per l'acqua calda, e il contatore del gas rimane attivo.</span>
+      </div>
+      <div class="field">
+        <label for="persone">Persone in casa</label>
+        <div class="suffix"><input type="number" id="persone" value="3" min="1" max="12" step="1" inputmode="numeric" enterkeyhint="done"><i>pers.</i></div>
+        <span class="hint" id="bollitoreHint"></span>
+      </div>
+    </fieldset>
+  </section>
+
+  <!-- ====================== TAB IMPIANTO ====================== -->
+  <section class="panel" id="p-impianto" role="tabpanel" aria-labelledby="t-impianto" tabindex="0">
+    <fieldset>
+      <legend>Terminali: la scelta che decide tutto</legend>
+      <div class="field">
+        <span class="lbl">Con cosa scaldi le stanze</span>
+        <div class="chips" id="term" role="radiogroup" aria-label="Terminali di emissione">
+          <label><input type="radio" name="term" value="pavEsistente">Pavimento già c'è</label>
+          <label><input type="radio" name="term" value="pavNuovo">Nuovo pavimento radiante</label>
+          <label><input type="radio" name="term" value="ventil" checked>Ventilconvettori</label>
+          <label><input type="radio" name="term" value="radMagg">Radiatori maggiorati</label>
+          <label><input type="radio" name="term" value="radAlta">Tengo i radiatori</label>
+        </div>
+        <span class="hint" id="termHint"></span>
+      </div>
+      <div class="field" id="nTermWrap">
+        <label for="nTerm">Quanti corpi scaldanti</label>
+        <div class="suffix"><input type="number" id="nTerm" value="7" min="1" max="40" step="1" inputmode="numeric" enterkeyhint="done"><i>pz</i></div>
+        <span class="hint">Conta un radiatore o un ventilconvettore per stanza, bagni compresi.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>La macchina</legend>
+      <div class="field">
+        <span class="lbl">Tipo di unità</span>
+        <div class="chips" id="unita" role="radiogroup" aria-label="Tipo di unità">
+          <label><input type="radio" name="unita" value="mono" checked>Monoblocco</label>
+          <label><input type="radio" name="unita" value="split">Split</label>
+        </div>
+        <span class="hint" id="unitaHint"></span>
+      </div>
+      <div class="field">
+        <label class="switch"><input type="checkbox" id="accumulo" checked><span>Accumulo inerziale e separatore idraulico</span></label>
+        <span class="hint">Un piccolo serbatoio tampone che evita alla macchina di accendersi e spegnersi di continuo. Su impianti a radiatori è di fatto obbligatorio.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Elettrico e fotovoltaico</legend>
+      <div class="field">
+        <label class="switch"><input type="checkbox" id="quadro" checked><span>Adeguamento quadro e linea dedicata</span></label>
+      </div>
+      <div class="field">
+        <label class="switch"><input type="checkbox" id="potenza" checked><span>Aumento potenza contatore (da 3 a 6 kW)</span></label>
+        <span class="hint">Una pompa di calore da 8 kW termici assorbe 2–3 kW elettrici: con 3 kW impegnati salta tutto quando accendi il forno.</span>
+      </div>
+      <div class="field">
+        <label class="switch"><input type="checkbox" id="fv"><span>Ho (o farò) il fotovoltaico</span></label>
+      </div>
+      <div class="field" id="fvWrap" hidden>
+        <label for="fvQuota">Quota di consumo coperta dal fotovoltaico</label>
+        <div class="suffix"><input type="number" id="fvQuota" value="30" min="0" max="80" step="5" inputmode="numeric" enterkeyhint="done"><i>%</i></div>
+        <span class="hint">D'inverno, senza accumulo, l'autoconsumo diretto sul riscaldamento sta realisticamente fra il 20% e il 35%. Con una batteria si arriva al 50–60%.</span>
+      </div>
+    </fieldset>
+  </section>
+
+  <!-- ====================== TAB PREZZI ====================== -->
+  <section class="panel" id="p-prezzi" role="tabpanel" aria-labelledby="t-prezzi" tabindex="0">
+    <fieldset>
+      <legend>Energia: metti i prezzi della tua bolletta</legend>
+      <p class="hint" style="margin-top:0">Prendi l'ultima bolletta e dividi il totale per i kWh (o per gli Smc) fatturati: è l'unico prezzo che conta, perché comprende imposte e oneri. I valori qui sotto sono medie indicative e vanno sostituite.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="pLuce">Elettricità</label>
+          <div class="suffix"><input type="number" id="pLuce" value="0.28" min="0.05" max="1" step="0.01" inputmode="decimal" enterkeyhint="done"><i>€/kWh</i></div>
+        </div>
+        <div class="field">
+          <label for="pGas">Gas metano</label>
+          <div class="suffix"><input type="number" id="pGas" value="1.10" min="0.2" max="4" step="0.05" inputmode="decimal" enterkeyhint="done"><i>€/Smc</i></div>
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="scop">SCOP reale</label>
+          <div class="suffix"><input type="number" id="scop" value="3.2" min="1.5" max="6" step="0.1" inputmode="decimal" enterkeyhint="done"><i>—</i></div>
+          <span class="hint" id="scopHint"></span>
+        </div>
+        <div class="field">
+          <label for="rend">Rendimento caldaia</label>
+          <div class="suffix"><input type="number" id="rend" value="96" min="60" max="108" step="1" inputmode="numeric" enterkeyhint="done"><i>%</i></div>
+          <span class="hint">Rendimento stagionale sul potere calorifico inferiore: una condensazione su pavimento arriva al 100%, sui radiatori caldi scende all'89%.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="quotaGas">Quota fissa annuale del contatore gas</label>
+        <div class="suffix"><input type="number" id="quotaGas" value="110" min="0" max="400" step="10" inputmode="numeric" enterkeyhint="done"><i>€/anno</i></div>
+        <span class="hint">La paghi anche se non consumi niente. Se la pompa di calore fa anche l'acqua calda e cucini a induzione, il gas si può chiudere e questa cifra diventa un risparmio.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>IVA e incentivo</legend>
+      <div class="field">
+        <span class="lbl">IVA</span>
+        <div class="chips" id="iva" role="radiogroup" aria-label="Aliquota IVA">
+          <label><input type="radio" name="iva" value="agev" checked>10% (ristrutturazione)</label>
+          <label><input type="radio" name="iva" value="piena">22% (nuova costruzione)</label>
+        </div>
+        <span class="hint" id="ivaHint"></span>
+      </div>
+      <div class="field">
+        <label for="inc">Strada dell'incentivo</label>
+        <select id="inc">
+          <option value="d50" selected>Detrazione 50% — abitazione principale</option>
+          <option value="d36">Detrazione 36% — seconda casa</option>
+          <option value="ct65">Conto Termico 3.0 — 65% a fondo perduto</option>
+          <option value="ct75">Conto Termico 3.0 — 75% (componenti UE)</option>
+          <option value="no">Nessun incentivo</option>
+        </select>
+        <span class="hint" id="incHint"></span>
+      </div>
+    </fieldset>
+  </section>
+
+  <!-- ====================== TAB RISULTATO ====================== -->
+  <section class="panel" id="p-esito" role="tabpanel" aria-labelledby="t-esito" tabindex="0">
+    <div id="esitoVuoto" class="empty" hidden>Inserisci almeno i metri quadri nella scheda <strong>Casa</strong> per vedere la stima.</div>
+
+    <div id="esito">
+      <div class="box">
+        <h3>Potenza e fabbisogno</h3>
+        <table class="q" id="tabPotenza"></table>
+      </div>
+
+      <div id="avvisi"></div>
+
+      <div class="box">
+        <h3>Preventivo voce per voce</h3>
+        <table class="q" id="tabCosti"></table>
+        <p class="src" style="margin-bottom:0">Prezzi di mercato indicativi per un impianto residenziale aria-acqua: servono a leggere un preventivo, non a sostituire un sopralluogo.</p>
+      </div>
+
+      <div class="box">
+        <h3>Costo annuo: pompa di calore o gas</h3>
+        <div class="cmp" id="cmpAnno"></div>
+        <p class="src" id="cmpNota" style="margin-bottom:0"></p>
+      </div>
+
+      <div class="box">
+        <h3>Quando rientri della spesa</h3>
+        <div id="rientro"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PRO 1 ====================== -->
+  <section data-pro="Confronto su 10 anni" class="box">
+    <h3>Confronto su 10 anni</h3>
+    <p class="hint" style="margin-top:0">Quanto ti costa ogni strada sommando l'investimento al netto dell'incentivo e dieci anni di bollette: pompa di calore pura, caldaia a condensazione nuova, sistema ibrido.</p>
+    <table class="q" id="tab10"></table>
+    <p class="src" style="margin-bottom:0">L'ibrido fa lavorare la pompa di calore nelle mezze stagioni e la caldaia nei giorni più freddi: nel modello copre il 70% del fabbisogno con la pompa e il 30% con il gas. Le caldaie a sola alimentazione fossile non sono più incentivabili, quindi la colonna del gas è a prezzo pieno.</p>
+  </section>
+
+  <!-- ====================== PRO 2 ====================== -->
+  <section data-pro="Scenari a confronto" class="box">
+    <h3>Scenari a confronto</h3>
+    <p class="hint" style="margin-top:0">Salva la configurazione attuale con un nome, cambia i terminali o l'unità e salvala di nuovo: così vedi affiancati i preventivi delle alternative invece di rifare il conto a memoria.</p>
+    <div class="btnrow">
+      <input type="text" id="scnNome" placeholder="Es. Ventilconvettori + monoblocco" maxlength="40" autocomplete="off" aria-label="Nome dello scenario" style="flex:1 1 180px">
+      <button type="button" class="btn small" id="scnSalva">Salva scenario</button>
+    </div>
+    <div class="scn" id="scnLista"></div>
+  </section>
+
+  <div data-ad="top"></div>
+
+  <!-- ====================== GUIDA ====================== -->
+  <section id="guida">
+    <h2>Come si calcola quanto costa una pompa di calore</h2>
+    <p>La domanda «quanto costa una pompa di calore» non ha una risposta sola, e non perché i venditori siano reticenti: il prezzo della macchina è la parte piccola del conto. Due case con gli stessi metri quadri possono chiedere 7.000 euro o 22.000 euro, e la differenza non sta nella marca ma in tre cose: quanti kW servono davvero, cosa c'è attaccato alla macchina per distribuire il calore nelle stanze, e quale strada si prende per l'incentivo. Questo calcolatore mette in fila quelle tre cose partendo da dati che chi vive in casa conosce già.</p>
+
+    <h3>Primo passo: i kW, che non si copiano dalla vecchia caldaia</h3>
+    <p>L'errore più diffuso è dimensionare la pompa di calore sulla potenza della caldaia che si sta buttando. Le caldaie a gas sono quasi sempre sovradimensionate del doppio, perché costa poco farle grandi; una pompa di calore troppo grande invece lavora male, si accende e si spegne di continuo e consuma più di una giusta. Il punto di partenza corretto è il fabbisogno dell'edificio, in watt per metro quadro: una casa degli anni Settanta senza isolamento in zona climatica E chiede intorno a 110 W/m², la stessa casa con cappotto e infissi nuovi scende a 50 W/m², una classe A arriva a 30 W/m². Su quel numero pesano poi la zona climatica — da Palermo a Belluno il fabbisogno quasi raddoppia — l'altezza dei soffitti e quante superfici danno sull'esterno.</p>
+    <p>Esempio concreto: 100 m² con soffitti a 2,70 m, zona E, appartamento al primo piano, doppi vetri ma senza cappotto. Il conto è 100 × 75 W × 1,00 (zona E) × 0,95 (piano esposto) = 7,1 kW, che in commercio diventa una macchina da 8 kW. Se la stessa casa fosse a Roma, in zona D, servirebbero 6 kW; se fosse una villetta indipendente in zona F, si arriverebbe a 10 kW. Sono differenze da migliaia di euro, e sono il motivo per cui una forbice «da 6.000 a 15.000 euro» non serve a nessuno.</p>
+
+    <h3>Secondo passo: i terminali, dove si gioca la convenienza</h3>
+    <p>Una pompa di calore rende tanto quanto è bassa la temperatura dell'acqua che deve produrre. Con un pavimento radiante a 35 °C lo SCOP — il rendimento stagionale — sta sopra 4: un kWh di elettricità diventa più di quattro kWh di calore. Con i radiatori di ghisa portati a 65 °C lo SCOP crolla verso 2,5 e il costo del calore si avvicina a quello del metano, cioè l'investimento non rientra mai. In mezzo stanno i ventilconvettori e i radiatori maggiorati, che lavorano a 45 °C con SCOP fra 3,2 e 3,5. Qui sta la voce di spesa che nessun preventivo online mostra: sostituire sette radiatori con ventilconvettori costa 5.000–7.000 euro, rifare il pavimento radiante 8.000–10.000 euro su 100 m². Tenere i radiatori esistenti è gratis ma può costare ogni anno in bolletta più di quanto si è risparmiato all'inizio.</p>
+
+    <h3>Terzo passo: l'IVA e l'incentivo, due numeri che cambiano il totale di migliaia di euro</h3>
+    <p>Su una sostituzione di impianto in una casa esistente l'IVA è al 10%, ma la pompa di calore rientra fra i cosiddetti <strong>beni significativi</strong>: l'aliquota ridotta si applica per intero alla manodopera e agli altri materiali, e alla macchina solo fino a pari importo; la parte di macchina che eccede va al 22%. È la ragione per cui un preventivo «IVA 10%» torna con una cifra più alta del previsto. Sull'incentivo le strade non si cumulano e vanno scelte: la detrazione vale il 50% sull'abitazione principale e il 36% sulle seconde case, ma si recupera in dieci rate annuali e solo se c'è imposta da pagare; il Conto Termico 3.0 del GSE è un contributo a fondo perduto fino al 65%, accreditato sul conto e in un'unica soluzione sotto i 15.000 euro, quindi quasi sempre più conveniente in cassa per chi ha capienza fiscale bassa. I massimali cambiano per entrambe le strade: i numeri qui sono stime e vanno verificati sui portali dell'Agenzia delle Entrate e del GSE.</p>
+
+    <h3>Gli errori che fanno sbagliare il conto</h3>
+    <ul>
+      <li><strong>Dimenticare il contatore elettrico.</strong> Dai 3 kW domestici si passa quasi sempre a 6: circa 150 euro una tantum e 60–80 euro in più all'anno di quota potenza.</li>
+      <li><strong>Non contare la quota fissa del gas che si elimina.</strong> Se la pompa di calore fa anche l'acqua calda e si cucina a induzione, il contatore gas si chiude: sono 100–140 euro all'anno di risparmio che quasi nessun confronto include.</li>
+      <li><strong>Usare lo SCOP del catalogo.</strong> Il valore di targa è misurato a 35 °C in clima medio. Sul proprio impianto, con i propri terminali e il proprio clima, scende sempre: il calcolatore parte da una stima prudente, ma il dato vero si misura con un contatore di energia sulla linea della macchina.</li>
+      <li><strong>Confrontare solo le bollette.</strong> Una pompa di calore ben fatta dura 15–20 anni e non ha la revisione annuale dei fumi, ma va pulita e controllata nel gas refrigerante: metti in conto 100–150 euro all'anno di manutenzione.</li>
+      <li><strong>Mettere l'unità esterna dove capita.</strong> Rumore sotto la finestra del vicino e distanze dai confini sono il primo motivo di contestazione: verifica il regolamento condominiale prima di firmare.</li>
+    </ul>
+
+    <h3>Domande frequenti</h3>
+    <h3>Conviene se abito in una zona molto fredda?</h3>
+    <p>Sì, le macchine moderne lavorano fino a −15/−20 °C, ma lo SCOP scende e serve una resistenza di integrazione per i giorni di punta. In zona F l'ibrido — pompa di calore più caldaia che entra solo quando fa molto freddo — resta spesso la scelta con il minore costo totale.</p>
+    <h3>Posso installarla in condominio?</h3>
+    <p>Sì, è un intervento sulla proprietà individuale e non serve l'assemblea, ma l'unità esterna va posizionata nel rispetto del regolamento, del decoro architettonico e dei limiti di rumore verso i vicini. Se il riscaldamento è centralizzato serve prima il distacco, che ha regole sue.</p>
+    <h3>Quanto dura e quanto costa mantenerla?</h3>
+    <p>Dai 15 ai 20 anni per l'unità, con 100–150 euro all'anno di controlli. Non c'è l'analisi dei fumi, ma sopra una certa carica di refrigerante scattano i controlli di tenuta previsti per i gas fluorurati.</p>
+    <h3>Il fotovoltaico la rende conveniente?</h3>
+    <p>Molto, ma meno di quanto si legge: d'inverno, quando il riscaldamento gira, il sole produce poco e negli orari sbagliati. Senza batteria l'autoconsumo diretto sul riscaldamento sta fra il 20% e il 35%; con un accumulo si arriva al 50–60%.</p>
+
+    <p class="src">Metodo: fabbisogno in W/m² per livello di isolamento corretto per zona climatica (DPR 412/93) e superfici disperdenti; energia stagionale con le ore equivalenti di funzionamento a pieno carico per zona; confronto sul costo del kWh di calore utile (prezzo elettricità ÷ SCOP contro prezzo gas per kWh ÷ rendimento), con potere calorifico inferiore del metano pari a 9,59 kWh/Smc. Prezzi di mercato aggiornati a dicembre 2026. Il dimensionamento definitivo va fatto con un calcolo dei carichi secondo UNI EN 12831 da un tecnico.</p>
+
+    <p>Vedi anche: <a href="../2026-11-13-quanto-costa-cambiare-la-caldaia/">quanto costa cambiare la caldaia</a>, <a href="../2026-11-27-cappotto-termico-al-mq/">quanto costa il cappotto termico al mq</a> — isolare prima di cambiare impianto riduce i kW necessari e quindi il prezzo della pompa di calore.</p>
+  </section>
+
+  <div data-affiliate data-title="Per misurare e controllare davvero" data-items='[{"t":"Misuratore di consumo elettrico da presa","q":"misuratore consumo elettrico presa kwh"},{"t":"Cronotermostato modulante per pompa di calore","q":"cronotermostato modulante opentherm wifi"},{"t":"Termoigrometro da stanza","q":"termometro igrometro ambiente digitale"}]'></div>
+
+  <div data-ad="bottom"></div>
+  <div data-support></div>
+
+  <footer>
+    <p>Questa pagina può contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+    <p>Stime indicative a scopo informativo: non sostituiscono un progetto termotecnico né un preventivo. I dati restano sul tuo telefono.</p>
+  </footer>
+</div>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+/* Modello dati — tutto in memoria in un unico oggetto `S` (stato), salvato in
+ * localStorage sotto "pompa-di-calore:v1". `calcola(S)` è una funzione pura che
+ * restituisce potenza, energia, voci di preventivo, costi annui e rientro; gli scenari
+ * Pro sono un array di { nome, s } sotto "pompa-di-calore:scenari".
+ */
+(() => {
+  "use strict";
+  const KEY = "pompa-di-calore:v1";
+  const KEY_SCN = "pompa-di-calore:scenari";
+  const $ = (id) => document.getElementById(id);
+
+  // ---------- coefficienti ----------
+  const W_MQ   = { scarso: 110, medio: 75, buono: 50, ottimo: 30 };
+  const F_ZONA = { AB: 0.60, C: 0.72, D: 0.85, E: 1.00, F: 1.15 };
+  const F_TIPO = { interno: 0.80, esposto: 0.95, schiera: 1.00, indip: 1.15 };
+  const ORE_EQ = { AB: 900, C: 1150, D: 1450, E: 1750, F: 2050 };
+  const F_SCOP = { AB: 1.15, C: 1.08, D: 1.00, E: 0.92, F: 0.82 };
+  const SCOP_BASE = { pavEsistente: 4.3, pavNuovo: 4.3, ventil: 3.5, radMagg: 3.2, radAlta: 2.6 };
+  const REND_CALD = { pavEsistente: 100, pavNuovo: 100, ventil: 98, radMagg: 96, radAlta: 89 };
+  const TAGLIE = [4, 5, 6, 8, 10, 12, 14, 16];
+  const PCI = 9.59;            // kWh per Smc di metano (potere calorifico inferiore)
+  const COP_ACS = 2.6;         // acqua calda a 50 °C: rende meno del riscaldamento
+  const KWH_ACS_PERS = 700;    // kWh termici all'anno per persona
+  const EUR_KW = { mono: 720, split: 790 };
+  const COSTO_CALDAIA = 3500;  // caldaia a condensazione nuova installata, IVA compresa
+  const QUOTA_POTENZA = 70;    // €/anno in più passando da 3 a 6 kW impegnati
+  const MANUT_PDC = 130, MANUT_GAS = 110;
+
+  const ISO_TXT = {
+    scarso: "Muri pieni senza cappotto, infissi a vetro singolo o doppio vetro vecchio: circa 110 W/m².",
+    medio: "Costruzione anni 80–2005 o infissi sostituiti ma senza cappotto: circa 75 W/m².",
+    buono: "Cappotto e infissi recenti, o casa costruita dopo il 2010: circa 50 W/m².",
+    ottimo: "Edificio quasi a energia zero, ventilazione meccanica: circa 30 W/m².",
+  };
+  const TERM_TXT = {
+    pavEsistente: "La condizione migliore: acqua a 35 °C, SCOP oltre 4 e nessuna spesa per i terminali.",
+    pavNuovo: "Resa massima ma cantiere pesante: si alza il piano di calpestio e serve rifare i pavimenti.",
+    ventil: "Il compromesso più usato in ristrutturazione: acqua a 45 °C, raffrescano anche d'estate.",
+    radMagg: "Radiatori più grandi per lavorare a 45 °C: spesa contenuta, nessuna opera muraria.",
+    radAlta: "Zero spesa iniziale, ma a 65 °C lo SCOP scende verso 2,5 e il risparmio in bolletta si assottiglia.",
+  };
+  const UNITA_TXT = {
+    mono: "Tutto nell'unità esterna, nessun circuito di refrigerante in casa: installazione più semplice, ma il circuito idraulico esterno va protetto dal gelo con glicole.",
+    split: "Unità esterna più modulo interno collegati dal refrigerante: nessun rischio di gelo, serve però un frigorista abilitato (patentino F-gas).",
+  };
+  const INC_TXT = {
+    d50: "50% in dieci rate annuali uguali, solo sull'abitazione principale e solo se hai imposta da pagare. Comunicazione all'ENEA entro 90 giorni.",
+    d36: "36% in dieci rate annuali uguali per gli immobili diversi dall'abitazione principale.",
+    ct65: "Contributo a fondo perduto del GSE accreditato sul conto, in un'unica soluzione sotto i 15.000 €. Non cumulabile con le detrazioni.",
+    ct75: "Aliquota maggiorata se macchina e componenti principali sono di produzione europea. Il massimale effettivo dipende da kW e zona climatica.",
+    no: "Nessuna agevolazione: è il caso delle nuove costruzioni e di chi non ha capienza fiscale né accede al Conto Termico.",
+  };
+  const INC_PCT = { d50: 0.50, d36: 0.36, ct65: 0.65, ct75: 0.75, no: 0 };
+
+  const nf = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 0, useGrouping: "always" });
+  const nf1 = new Intl.NumberFormat("it-IT", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const eur = (v) => nf.format(Math.round(v)) + " €";
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const num = (el, def) => { const v = parseFloat(String(el.value).replace(",", ".")); return Number.isFinite(v) ? v : def; };
+  const radio = (name) => { const el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; };
+
+  // ---------- lettura stato ----------
+  function leggi() {
+    return {
+      mq: num($("mq"), 0),
+      h: clamp(num($("hsoffitto"), 2.7), 2, 6),
+      zona: $("zona").value,
+      iso: radio("iso"),
+      tipo: radio("tipo"),
+      acs: $("acs").checked,
+      persone: clamp(Math.round(num($("persone"), 3)), 1, 12),
+      term: radio("term"),
+      nTerm: clamp(Math.round(num($("nTerm"), 7)), 1, 40),
+      unita: radio("unita"),
+      accumulo: $("accumulo").checked,
+      quadro: $("quadro").checked,
+      potenza: $("potenza").checked,
+      fv: $("fv").checked,
+      fvQuota: clamp(num($("fvQuota"), 30), 0, 80),
+      pLuce: clamp(num($("pLuce"), 0.28), 0.05, 1),
+      pGas: clamp(num($("pGas"), 1.10), 0.2, 4),
+      scop: clamp(num($("scop"), 3.2), 1.5, 6),
+      rend: clamp(num($("rend"), 96), 60, 108),
+      quotaGas: clamp(num($("quotaGas"), 110), 0, 400),
+      iva: radio("iva"),
+      inc: $("inc").value,
+    };
+  }
+
+  function scopSuggerito(s) { return Math.round(SCOP_BASE[s.term] * F_SCOP[s.zona] * 10) / 10; }
+  function bollitoreLitri(p) { return p <= 2 ? 150 : p <= 3 ? 200 : p <= 5 ? 250 : 300; }
+
+  // ---------- motore di calcolo ----------
+  function calcola(s) {
+    const r = {};
+    r.valido = s.mq >= 15;
+    if (!r.valido) return r;
+
+    // potenza
+    const fAlt = clamp(s.h / 2.7, 0.9, 1.3);
+    r.kwRichiesti = s.mq * W_MQ[s.iso] * F_ZONA[s.zona] * F_TIPO[s.tipo] * fAlt / 1000;
+    r.taglia = TAGLIE.find((t) => t >= r.kwRichiesti) || Math.ceil(r.kwRichiesti / 2) * 2;
+    r.fuoriScala = r.kwRichiesti > 16;
+    r.litri = s.acs ? bollitoreLitri(s.persone) : 0;
+
+    // energia
+    r.kwhRisc = r.kwRichiesti * ORE_EQ[s.zona];
+    r.kwhAcs = s.acs ? s.persone * KWH_ACS_PERS : 0;
+    r.kwhTermici = r.kwhRisc + r.kwhAcs;
+    r.scop = s.scop;
+    r.scopSugg = scopSuggerito(s);
+    r.kwhEl = r.kwhRisc / r.scop + (r.kwhAcs ? r.kwhAcs / COP_ACS : 0);
+
+    // costo annuo pompa di calore
+    const qFv = s.fv ? s.fvQuota / 100 : 0;
+    r.kwhDaRete = r.kwhEl * (1 - qFv);
+    r.costoEl = r.kwhDaRete * s.pLuce;
+    r.extraPotenza = s.potenza ? QUOTA_POTENZA : 0;
+    r.costoPdc = r.costoEl + r.extraPotenza + MANUT_PDC;
+
+    // costo annuo gas (stesso fabbisogno, caldaia a condensazione nuova)
+    r.kwhGas = r.kwhTermici / (s.rend / 100);
+    r.smc = r.kwhGas / PCI;
+    r.costoGasVar = r.smc * s.pGas;
+    r.costoGas = r.costoGasVar + s.quotaGas + MANUT_GAS;
+    r.risparmio = r.costoGas - r.costoPdc;
+
+    // costo del kWh di calore utile: il confronto vero
+    r.eurKwhPdc = s.pLuce * (1 - qFv) / r.scop;
+    r.eurKwhGas = (s.pGas / PCI) / (s.rend / 100);
+    r.scopPari = (s.pLuce * (1 - qFv)) / r.eurKwhGas;
+
+    // preventivo voce per voce (importi al netto di IVA)
+    const v = [];
+    const unitaCosto = Math.max(4200, r.taglia * EUR_KW[s.unita]);
+    v.push({ k: "unita", t: "Unità pompa di calore " + r.taglia + " kW (" + (s.unita === "mono" ? "monoblocco" : "split") + ")", e: unitaCosto, sig: true });
+    if (s.acs) v.push({ k: "bollitore", t: "Bollitore per acqua calda " + r.litri + " litri e valvola deviatrice", e: 700 + r.litri * 2.1 });
+    if (s.accumulo) v.push({ k: "accumulo", t: "Accumulo inerziale e separatore idraulico", e: 480 });
+    v.push({ k: "posa", t: "Installazione: idraulica, elettrica, avviamento", e: 1800 + 110 * r.taglia });
+    v.push({ k: "opere", t: "Basamento antivibrante, staffe, tubazioni coibentate", e: 420 });
+
+    if (s.term === "ventil") v.push({ k: "term", t: "Ventilconvettori: " + s.nTerm + " unità con posa", e: s.nTerm * 900 });
+    else if (s.term === "radMagg") v.push({ k: "term", t: "Radiatori maggiorati: " + s.nTerm + " corpi con posa", e: s.nTerm * 320 });
+    else if (s.term === "pavNuovo") v.push({ k: "term", t: "Nuovo pavimento radiante su " + nf.format(s.mq) + " m²", e: s.mq * 95 });
+    else v.push({ k: "term", t: s.term === "radAlta" ? "Terminali: tieni i radiatori esistenti" : "Terminali: pavimento radiante già presente", e: 0 });
+
+    if (s.quadro) v.push({ k: "quadro", t: "Adeguamento quadro elettrico e linea dedicata", e: 480 });
+    if (s.potenza) v.push({ k: "contatore", t: "Aumento potenza contatore da 3 a 6 kW (una tantum)", e: 150 });
+    v.push({ k: "pratiche", t: "Progetto, dichiarazione di conformità, APE, pratica ENEA/GSE", e: 650 });
+
+    r.voci = v;
+    r.netto = v.reduce((a, x) => a + x.e, 0);
+
+    // IVA: la pompa di calore è un «bene significativo». Il 10% si applica a manodopera e
+    // altri materiali, e al bene significativo solo fino a pari importo; l'eccedenza al 22%.
+    if (s.iva === "piena") {
+      r.ivaBase22 = r.netto; r.ivaBase10 = 0;
+      r.iva = r.netto * 0.22;
+      r.ivaNota = "IVA 22% su tutto l'intervento.";
+    } else {
+      const B = v.filter((x) => x.sig).reduce((a, x) => a + x.e, 0);
+      const A = r.netto - B;
+      r.ivaBase10 = A + Math.min(B, A);
+      r.ivaBase22 = Math.max(0, B - A);
+      r.iva = r.ivaBase10 * 0.10 + r.ivaBase22 * 0.22;
+      r.ivaNota = r.ivaBase22 > 0
+        ? "IVA 10% su " + eur(r.ivaBase10) + " e 22% su " + eur(r.ivaBase22) + ": la macchina costa più della posa, quindi l'eccedenza va ad aliquota piena (regola dei beni significativi)."
+        : "IVA 10% su tutto: il valore della macchina non supera quello di posa e materiali, quindi non c'è eccedenza al 22%.";
+    }
+    r.lordo = r.netto + r.iva;
+
+    // incentivo
+    r.incPct = INC_PCT[s.inc];
+    r.incEuro = r.lordo * r.incPct;
+    r.detrazione = s.inc === "d50" || s.inc === "d36";
+    if (r.detrazione && r.incEuro > 30000) { r.incEuro = 30000; r.incCapped = true; }
+    r.nettoFinale = r.lordo - r.incEuro;
+    r.rataAnnua = r.detrazione ? r.incEuro / 10 : 0;
+
+    // rientro rispetto a una caldaia a condensazione nuova (non incentivabile)
+    r.extraCosto = r.nettoFinale - COSTO_CALDAIA;
+    r.rientro = r.risparmio > 0 && r.extraCosto > 0 ? r.extraCosto / r.risparmio : (r.extraCosto <= 0 ? 0 : null);
+
+    // scenari a 10 anni
+    const anni = 10;
+    const ibridoInvest = r.lordo * 0.72 + COSTO_CALDAIA;
+    const ibridoIncentivo = Math.min(r.incPct * ibridoInvest, r.detrazione ? 30000 : Infinity);
+    const costoIbrido = 0.70 * (r.costoEl + r.extraPotenza) + 0.30 * r.costoGasVar + s.quotaGas + MANUT_PDC;
+    r.dieci = [
+      { n: "Pompa di calore", inv: r.lordo, inc: r.incEuro, anno: r.costoPdc },
+      { n: "Caldaia a condensazione", inv: COSTO_CALDAIA, inc: 0, anno: r.costoGas },
+      { n: "Sistema ibrido", inv: ibridoInvest, inc: ibridoIncentivo, anno: costoIbrido },
+    ].map((x) => {
+      const netto = x.inv - x.inc;
+      return Object.assign({}, x, { netto, tot: netto + x.anno * anni });
+    });
+    const best = Math.min.apply(null, r.dieci.map((x) => x.tot));
+    r.dieci.forEach((x) => { x.best = x.tot === best; });
+
+    return r;
+  }
+
+  // ---------- resa a schermo ----------
+  function righe(tab, rows) {
+    tab.replaceChildren();
+    for (const row of rows) {
+      const tr = document.createElement("tr");
+      if (row.cls) tr.className = row.cls;
+      const td1 = document.createElement("td");
+      td1.textContent = row.t;
+      if (row.b) { const b = document.createElement("strong"); b.textContent = row.t; td1.replaceChildren(b); }
+      const td2 = document.createElement("td");
+      td2.textContent = row.v == null ? "" : row.v;
+      if (row.span) { td1.colSpan = 2; tr.append(td1); } else tr.append(td1, td2);
+      tab.append(tr);
+    }
+  }
+
+  function avviso(testo, forte) {
+    const d = document.createElement("div");
+    d.className = "note";
+    const b = document.createElement("strong");
+    b.textContent = forte + " ";
+    d.append(b, document.createTextNode(testo));
+    return d;
+  }
+
+  function rendi() {
+    const s = leggi();
+    const r = calcola(s);
+
+    // suggerimenti contestuali
+    $("isoHint").textContent = ISO_TXT[s.iso];
+    $("termHint").textContent = TERM_TXT[s.term];
+    $("unitaHint").textContent = UNITA_TXT[s.unita];
+    $("incHint").textContent = INC_TXT[s.inc];
+    $("bollitoreHint").textContent = s.acs
+      ? "Con " + s.persone + " persone serve un bollitore da circa " + bollitoreLitri(s.persone) + " litri."
+      : "Serve solo per stimare l'acqua calda: ora è esclusa dal conto.";
+    $("nTermWrap").hidden = !(s.term === "ventil" || s.term === "radMagg");
+    $("fvWrap").hidden = !s.fv;
+    $("scopHint").textContent = "Per i tuoi terminali in zona " + (s.zona === "AB" ? "A–B" : s.zona) + " una stima prudente è " + nf1.format(scopSuggerito(s)) + ".";
+    $("ivaHint").textContent = s.iva === "agev"
+      ? "Aliquota ridotta per manutenzione straordinaria su abitazioni esistenti. Attenzione alla regola dei beni significativi: vedi la guida."
+      : "Aliquota piena: nuove costruzioni e interventi che non rientrano nel recupero edilizio.";
+
+    $("esito").hidden = !r.valido;
+    $("esitoVuoto").hidden = r.valido;
+
+    if (!r.valido) {
+      $("sKw").textContent = "—"; $("sNet").textContent = "—"; $("sAnno").textContent = "—";
+      $("sKw").append(sub("sKwSub", "da dimensionare"));
+      $("sNet").append(sub("sNetSub", "dopo incentivo"));
+      $("sAnno").append(sub("sAnnoSub", "all'anno"));
+      salva(s);
+      return;
+    }
+
+    // sommario
+    $("sKw").textContent = nf.format(r.taglia) + " kW";
+    $("sKw").append(sub("sKwSub", "servono " + nf1.format(r.kwRichiesti) + " kW"));
+    $("sNet").textContent = eur(r.nettoFinale);
+    $("sNet").append(sub("sNetSub", r.incPct ? "da " + eur(r.lordo) + " lordi" : "nessun incentivo"));
+    $("sAnno").textContent = eur(r.costoPdc);
+    $("sAnno").append(sub("sAnnoSub", r.risparmio > 0 ? "risparmi " + eur(r.risparmio) : "il gas costa meno"));
+
+    // potenza
+    righe($("tabPotenza"), [
+      { t: "Fabbisogno della casa", v: nf1.format(r.kwRichiesti) + " kW" },
+      { t: "Taglia commerciale da scegliere", v: r.taglia + " kW", b: true },
+      { t: "Calore necessario in un anno", v: nf.format(r.kwhTermici) + " kWh" },
+      { cls: "sub", t: "di cui riscaldamento " + nf.format(r.kwhRisc) + " kWh" + (r.kwhAcs ? " e acqua calda " + nf.format(r.kwhAcs) + " kWh" : ""), span: true },
+      { t: "SCOP usato nel calcolo", v: nf1.format(r.scop) },
+      { t: "Elettricità assorbita in un anno", v: nf.format(r.kwhEl) + " kWh" },
+      r.litri ? { t: "Bollitore acqua calda consigliato", v: r.litri + " litri" } : null,
+    ].filter(Boolean));
+
+    // avvisi
+    const av = $("avvisi");
+    av.replaceChildren();
+    if (r.fuoriScala) av.append(avviso("Sopra i 16 kW si esce dal residenziale standard: servono due unità in cascata e un progetto termotecnico. Le cifre qui sotto sono solo un ordine di grandezza.", "Potenza alta."));
+    if (s.term === "radAlta") av.append(avviso("Con i radiatori a temperatura alta lo SCOP reale resta intorno a " + nf1.format(scopSuggerito(s)) + ". Prima di rinunciare ai terminali nuovi guarda il costo annuo qui sotto: spesso la spesa per i ventilconvettori rientra in pochi anni.", "Attenzione ai terminali."));
+    if (Math.abs(r.scop - r.scopSugg) > 0.45) av.append(avviso("Hai impostato uno SCOP di " + nf1.format(r.scop) + " mentre per questi terminali in questa zona la stima prudente è " + nf1.format(r.scopSugg) + ". Un valore troppo generoso fa sembrare conveniente un impianto che non lo è.", "SCOP modificato a mano."));
+    if (s.iso === "scarso" && (s.term === "pavNuovo" || s.term === "ventil")) av.append(avviso("Su una casa non isolata conviene valutare prima il cappotto o gli infissi: ridurre il fabbisogno abbassa i kW della macchina e quindi il prezzo dell'impianto.", "Isolamento prima dell'impianto."));
+    if (!s.potenza) av.append(avviso("Hai escluso l'aumento di potenza: verifica con un elettricista che i tuoi kW impegnati bastino, altrimenti il contatore stacca nelle sere d'inverno.", "Contatore."));
+
+    // preventivo
+    const rowsCosti = r.voci.map((x) => ({ t: x.t, v: eur(x.e) }));
+    rowsCosti.push({ t: "Totale senza IVA", v: eur(r.netto), b: true });
+    rowsCosti.push({ t: "IVA", v: eur(r.iva) });
+    rowsCosti.push({ cls: "sub", t: r.ivaNota, span: true });
+    rowsCosti.push({ cls: "tot", t: "Totale chiavi in mano", v: eur(r.lordo) });
+    if (r.incPct) {
+      rowsCosti.push({ t: (r.detrazione ? "Detrazione " : "Contributo ") + Math.round(r.incPct * 100) + "%", v: "− " + eur(r.incEuro) });
+      if (r.incCapped) rowsCosti.push({ cls: "sub", t: "Limitata al massimale di 30.000 € di detrazione.", span: true });
+      if (r.detrazione) rowsCosti.push({ cls: "sub", t: "Recuperata in 10 anni: " + eur(r.rataAnnua) + " all'anno in dichiarazione, solo se hai imposta da pagare.", span: true });
+      else rowsCosti.push({ cls: "sub", t: r.lordo <= 15000 ? "Accreditata dal GSE in un'unica soluzione (spesa sotto i 15.000 €)." : "Sopra i 15.000 € il GSE eroga in rate annuali costanti.", span: true });
+      rowsCosti.push({ cls: "net", t: "Resta a tuo carico", v: eur(r.nettoFinale) });
+    }
+    righe($("tabCosti"), rowsCosti);
+
+    // confronto annuo
+    const cmp = $("cmpAnno");
+    cmp.replaceChildren();
+    const maxc = Math.max(r.costoPdc, r.costoGas);
+    [["Pompa di calore", r.costoPdc, r.costoPdc <= r.costoGas], ["Caldaia a condensazione", r.costoGas, r.costoGas < r.costoPdc]].forEach(([n, c, win]) => {
+      const d = document.createElement("div");
+      d.className = "r" + (win ? " win" : "");
+      const l = document.createElement("span"); l.textContent = n;
+      const b = document.createElement("b"); b.textContent = eur(c) + "/anno";
+      d.append(l, b);
+      const wrap = document.createElement("div");
+      wrap.append(d);
+      const bar = document.createElement("div"); bar.className = "bar";
+      const i = document.createElement("i"); i.style.width = Math.round(c / maxc * 100) + "%";
+      bar.append(i); wrap.append(bar);
+      cmp.append(wrap);
+    });
+    const diff = document.createElement("div");
+    diff.className = "r";
+    const dl = document.createElement("span");
+    dl.textContent = r.risparmio > 0 ? "Risparmio con la pompa di calore" : "Maggior costo della pompa di calore";
+    const db = document.createElement("b");
+    db.className = r.risparmio > 0 ? "ok" : "ko";
+    db.textContent = (r.risparmio > 0 ? "" : "+") + eur(Math.abs(r.risparmio)) + "/anno";
+    diff.append(dl, db);
+    cmp.append(diff);
+
+    $("cmpNota").textContent =
+      "Un kWh di calore costa " + nf1.format(r.eurKwhPdc * 100) + " cent con la pompa di calore e " +
+      nf1.format(r.eurKwhGas * 100) + " cent con il gas. Con questi prezzi la pompa conviene sopra uno SCOP di " +
+      nf1.format(r.scopPari) + ". Nel confronto sono compresi " + eur(MANUT_PDC) + " di manutenzione, " +
+      (r.extraPotenza ? eur(r.extraPotenza) + " di maggior quota potenza elettrica " : "") +
+      "e, sul lato gas, " + eur(s.quotaGas) + " di quota fissa del contatore più " + eur(MANUT_GAS) + " di revisione.";
+
+    // rientro
+    const ri = $("rientro");
+    ri.replaceChildren();
+    const p = document.createElement("p");
+    p.style.margin = "0";
+    if (r.extraCosto <= 0) {
+      p.append(testo("Costi meno di una caldaia nuova: ", "ok"), document.createTextNode(
+        "dopo l'incentivo la pompa di calore resta sotto i " + eur(COSTO_CALDAIA) + " di una condensazione installata, quindi non c'è nulla da rientrare."));
+    } else if (r.rientro == null) {
+      p.append(testo("Non rientra: ", "ko"), document.createTextNode(
+        "con questi prezzi e questo SCOP la pompa di calore costa " + eur(-r.risparmio) + " in più all'anno del gas, quindi i " +
+        eur(r.extraCosto) + " di differenza non si recuperano. Prova a scegliere terminali a bassa temperatura o aggiungi il fotovoltaico."));
+    } else {
+      p.append(document.createTextNode("Rispetto a una caldaia a condensazione nuova da " + eur(COSTO_CALDAIA) +
+        " spendi " + eur(r.extraCosto) + " in più e risparmi " + eur(r.risparmio) + " all'anno: rientri in "),
+        testo(nf1.format(r.rientro) + " anni", r.rientro <= 12 ? "ok" : "ko"),
+        document.createTextNode(", su una vita utile di 15–20 anni."));
+    }
+    ri.append(p);
+
+    // Pro 1
+    const rows10 = [{ t: "Voce", v: "Totale 10 anni", b: true }];
+    r.dieci.forEach((x) => {
+      rows10.push({ t: x.n + (x.best ? " — la più conveniente" : ""), v: eur(x.tot), b: x.best });
+      rows10.push({ cls: "sub", t: "investimento " + eur(x.netto) + " netto" + (x.inc ? " (incentivo " + eur(x.inc) + ")" : "") + " + " + eur(x.anno) + "/anno", span: true });
+    });
+    righe($("tab10"), rows10);
+
+    salva(s);
+    renderScenari(s);
+  }
+
+  function testo(t, cls) { const b = document.createElement("b"); b.className = cls; b.textContent = t; return b; }
+  function sub(id, t) { const s = document.createElement("small"); s.id = id; s.textContent = t; return s; }
+
+  // ---------- persistenza ----------
+  function salva(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (_) { /* storage bloccato */ } }
+  function ripristina() {
+    let s = null;
+    try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (_) { s = null; }
+    if (!s) return;
+    applica(s);
+  }
+  function applica(s) {
+    const setVal = (id, v) => { if (v !== undefined && v !== null && $(id)) $(id).value = v; };
+    const setChk = (id, v) => { if (typeof v === "boolean" && $(id)) $(id).checked = v; };
+    const setRad = (name, v) => { const el = document.querySelector('input[name="' + name + '"][value="' + v + '"]'); if (el) el.checked = true; };
+    setVal("mq", s.mq); setVal("hsoffitto", s.h); setVal("zona", s.zona); setVal("persone", s.persone);
+    setVal("nTerm", s.nTerm); setVal("fvQuota", s.fvQuota); setVal("pLuce", s.pLuce); setVal("pGas", s.pGas);
+    setVal("scop", s.scop); setVal("rend", s.rend); setVal("quotaGas", s.quotaGas); setVal("inc", s.inc);
+    setChk("acs", s.acs); setChk("accumulo", s.accumulo); setChk("quadro", s.quadro); setChk("potenza", s.potenza); setChk("fv", s.fv);
+    setRad("iso", s.iso); setRad("tipo", s.tipo); setRad("term", s.term); setRad("unita", s.unita); setRad("iva", s.iva);
+  }
+
+  // ---------- scenari (Pro) ----------
+  function leggiScenari() {
+    try { const a = JSON.parse(localStorage.getItem(KEY_SCN) || "[]"); return Array.isArray(a) ? a : []; } catch (_) { return []; }
+  }
+  function scriviScenari(a) { try { localStorage.setItem(KEY_SCN, JSON.stringify(a.slice(0, 4))); } catch (_) { /* storage bloccato */ } }
+
+  function renderScenari() {
+    const lista = $("scnLista");
+    lista.replaceChildren();
+    const scn = leggiScenari();
+    if (!scn.length) {
+      const p = document.createElement("p");
+      p.className = "hint";
+      p.textContent = "Nessuno scenario salvato. Dai un nome alla configurazione attuale e salvala: puoi tenerne fino a quattro.";
+      lista.append(p);
+      return;
+    }
+    const calcolati = scn.map((x) => ({ nome: x.nome, r: calcola(x.s) })).filter((x) => x.r.valido);
+    const minTot = calcolati.length ? Math.min.apply(null, calcolati.map((x) => x.r.nettoFinale + x.r.costoPdc * 10)) : 0;
+    calcolati.forEach((x, i) => {
+      const row = document.createElement("div");
+      row.className = "row";
+      const left = document.createElement("div");
+      const b = document.createElement("b");
+      const tot = x.r.nettoFinale + x.r.costoPdc * 10;
+      b.textContent = x.nome + (tot === minTot && calcolati.length > 1 ? " ✓" : "");
+      const sm = document.createElement("small");
+      sm.textContent = x.r.taglia + " kW · SCOP " + nf1.format(x.r.scop) + " · " + eur(x.r.nettoFinale) + " netti · " + eur(x.r.costoPdc) + "/anno";
+      left.append(b, sm);
+      const mid = document.createElement("div");
+      const smm = document.createElement("small");
+      smm.textContent = eur(tot) + " in 10 anni";
+      mid.append(smm);
+      const del = document.createElement("button");
+      del.type = "button"; del.className = "del"; del.title = "Elimina " + x.nome;
+      del.setAttribute("aria-label", "Elimina lo scenario " + x.nome);
+      del.textContent = "✕";
+      del.addEventListener("click", () => {
+        const a = leggiScenari();
+        a.splice(i, 1);
+        scriviScenari(a);
+        renderScenari();
+      });
+      row.append(left, mid, del);
+      lista.append(row);
+    });
+  }
+
+  $("scnSalva").addEventListener("click", () => {
+    const campo = $("scnNome");
+    const s = leggi();
+    if (!(s.mq >= 15)) { campo.placeholder = "Compila prima i metri quadri"; campo.focus(); return; }
+    const nome = campo.value.trim() || ("Scenario " + (leggiScenari().length + 1));
+    const a = leggiScenari();
+    a.unshift({ nome, s });
+    scriviScenari(a);
+    campo.value = "";
+    renderScenari();
+  });
+  $("scnNome").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("scnSalva").click(); } });
+
+  // ---------- tab ----------
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  function apri(id) {
+    tabs.forEach((t) => {
+      const on = t.id === id;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      const pan = $(t.getAttribute("aria-controls"));
+      if (pan) pan.classList.toggle("on", on);
+    });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => apri(t.id));
+    t.addEventListener("keydown", (e) => {
+      const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      const next = tabs[(i + d + tabs.length) % tabs.length];
+      apri(next.id); next.focus();
+    });
+  });
+
+  // ---------- eventi ----------
+  const campi = Array.from(document.querySelectorAll(".panel input, .panel select"));
+  campi.forEach((c) => {
+    c.addEventListener("input", () => {
+      // cambiando terminali o zona, riallinea lo SCOP suggerito
+      if (c.name === "term" || c.id === "zona") $("scop").value = scopSuggerito(leggi());
+      rendi();
+    });
+    c.addEventListener("change", rendi);
+    c.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && c.tagName === "INPUT") { e.preventDefault(); c.blur(); }
+      if (e.key === "Escape" && c.tagName === "INPUT" && c.type === "number") { c.blur(); }
+    });
+  });
+
+  ripristina();
+  if (!localStorage.getItem(KEY)) $("scop").value = scopSuggerito(leggi());
+  rendi();
+})();
+</script>
+</body>
+</html>

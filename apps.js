@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 82,
+  "count": 83,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,66 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa una Pompa di Calore",
+      "slug": "2026-12-03-quanto-costa-pompa-di-calore",
+      "date": "2026-12-03",
+      "description": "Calcola la potenza in kW e il costo reale di una pompa di calore: preventivo voce per voce, incentivi e confronto con la caldaia a gas.",
+      "category": "casa-cucina",
+      "tags": [
+        "pompa di calore",
+        "riscaldamento",
+        "bollette",
+        "casa"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "tabs",
+        "palette": "verde-menta",
+        "font": "serif-editoriale"
+      },
+      "business": {
+        "keyword": "quanto costa una pompa di calore",
+        "keywords": [
+          "prezzo pompa di calore installata",
+          "quanti kw di pompa di calore servono",
+          "conviene la pompa di calore o la caldaia a gas",
+          "incentivi pompa di calore 2026"
+        ],
+        "intent": "Sta per buttare giù la caldaia a gas e vuole una cifra credibile voce per voce, i kW che servono davvero alla sua casa e il confronto onesto in bolletta, senza lasciare il numero di telefono a un installatore.",
+        "target": "Proprietari di casa 35-65 anni che ristrutturano o hanno la caldaia a fine vita, da telefono.",
+        "edge": "Nessun contatto da lasciare: i kW calcolati dai dati della casa (non copiati dalla caldaia), preventivo voce per voce con la regola dei beni significativi sull'IVA, terminali e aumento di potenza del contatore, e il confronto sul costo del kWh di calore utile con lo SCOP di soglia.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto su 10 anni",
+          "Scenari a confronto"
+        ],
+        "affiliate": [
+          {
+            "t": "Misuratore di consumo elettrico da presa",
+            "q": "misuratore consumo elettrico presa kwh"
+          },
+          {
+            "t": "Cronotermostato modulante per pompa di calore",
+            "q": "cronotermostato modulante opentherm wifi"
+          },
+          {
+            "t": "Termoigrometro da stanza",
+            "q": "termometro igrometro ambiente digitale"
+          }
+        ]
+      },
+      "size": 63922
+    },
     {
       "title": "Smaltimento Amianto",
       "slug": "2026-12-02-smaltimento-amianto",
