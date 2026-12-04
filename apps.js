@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 83,
+  "count": 84,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,67 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Consumo Asciugatrice",
+      "slug": "2026-12-04-consumo-asciugatrice",
+      "date": "2026-12-04",
+      "description": "Quanto consuma un'asciugatrice: kWh e costo di un ciclo dai dati della tua etichetta, con la spesa al mese, all'anno e il confronto con lo stendino.",
+      "category": "casa-cucina",
+      "tags": [
+        "asciugatrice",
+        "bolletta",
+        "consumi",
+        "bucato",
+        "risparmio"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "split",
+        "palette": "azzurro-cielo",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto consuma un'asciugatrice",
+        "keywords": [
+          "consumo asciugatrice kWh",
+          "quanto costa un ciclo di asciugatrice",
+          "asciugatrice pompa di calore consumi",
+          "asciugatrice o stendino conviene"
+        ],
+        "intent": "Chi sta per comprare un'asciugatrice o la usa gia e vede la bolletta salire d'inverno vuole sapere subito quanti kWh e quanti centesimi costa un ciclo con la sua macchina, non leggere che \"dipende dal modello\".",
+        "target": "Famiglie e coppie con lavatrice e asciugatrice in casa, 25-60 anni, da telefono, spesso davanti alla lavanderia o al negozio di elettrodomestici.",
+        "edge": "Parte dai kWh per 100 cicli dell'etichetta nuova (o dai kWh/anno della vecchia) e li ricalibra sul bucato reale: giri della centrifuga, carico, grado di asciugatura. Mostra il confronto onesto con lo stendino contando la deumidificazione invernale, cosa che nessun articolo fa con i numeri.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto tecnologie su 10 anni",
+          "Costo completo del bucato"
+        ],
+        "affiliate": [
+          {
+            "t": "Palline di lana per asciugatrice",
+            "q": "palline lana asciugatrice"
+          },
+          {
+            "t": "Deumidificatore per asciugare il bucato in casa",
+            "q": "deumidificatore asciuga bucato"
+          },
+          {
+            "t": "Stendibiancheria da interno a torre",
+            "q": "stendibiancheria da interno torre"
+          }
+        ]
+      },
+      "size": 49790
+    },
     {
       "title": "Quanto Costa una Pompa di Calore",
       "slug": "2026-12-03-quanto-costa-pompa-di-calore",

@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consumo Asciugatrice: quanto consuma e quanto costa</title>
+<meta name="description" content="Quanto consuma un&#39;asciugatrice: kWh e centesimi di ogni ciclo dai dati della tua etichetta, con la spesa al mese, all&#39;anno e il confronto con lo stendino.">
+<link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-04-consumo-asciugatrice/">
+<meta name="theme-color" content="#eaf4fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#071520" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Quanto consuma un'asciugatrice: kWh e costo di un ciclo">
+<meta property="og:description" content="Metti i kWh dell'etichetta, i giri della centrifuga e i panni nel cestello: litri d'acqua da togliere, kWh del ciclo, costo al mese e all'anno, confronto con lo stendino.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-04-consumo-asciugatrice/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Consumo Asciugatrice",
+  "description": "Calcolatore del consumo e del costo di un ciclo di asciugatrice: dai kWh per 100 cicli dell'etichetta nuova o dai kWh all'anno della vecchia ricava il rendimento reale della macchina, poi calcola i litri d'acqua da evaporare in base ai giri della centrifuga, al carico e al grado di asciugatura, i kWh e i centesimi del ciclo, la spesa al mese e all'anno, il confronto con lo stendino contando la deumidificazione invernale, il confronto fra pompa di calore, condensazione ed evacuazione su dieci anni e il costo completo del bucato lavaggio piu asciugatura.",
+  "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-04-consumo-asciugatrice/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto consuma un'asciugatrice?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dipende quasi solo dalla tecnologia. Una pompa di calore da 9 kg a pieno carico consuma circa 1,1 kWh per ciclo, cioe 35 centesimi con la corrente a 0,32 euro il kWh. Una vecchia a condensazione, con lo stesso bucato, ne consuma 3,5: un euro e 12 centesimi, piu del triplo. Una a evacuazione sta poco sotto, 3,3 kWh, ma butta fuori anche l'aria calda di casa. Il numero da cui partire e sull'etichetta: i kWh per 100 cicli sulle etichette dal luglio 2025, i kWh all'anno su quelle vecchie, dove il consumo e riferito a 160 cicli." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto costa un ciclo di asciugatrice?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Fra 35 e 45 centesimi con una pompa di calore recente a cestello pieno, fra 1,10 e 1,50 euro con una a condensazione di dieci anni, con la corrente a 0,32 euro il kWh. La forbice non la fa il programma: la fa quanta acqua c'e nei panni quando li metti dentro. Lo stesso carico centrifugato a 1600 giri contiene circa 4,1 kg d'acqua, a 1000 giri ne contiene 5,7: un litro e mezzo in piu da far evaporare, cioe un quarto di corrente in piu a ogni ciclo." }
+    },
+    {
+      "@type": "Question",
+      "name": "Conviene l'asciugatrice o lo stendino?",
+      "acceptedAnswer": { "@type": "Answer", "text": "D'estate, o se stendi fuori, lo stendino vince sempre: costa zero. D'inverno in casa il conto cambia, perche i 4 o 5 litri d'acqua dei panni finiscono nell'aria delle stanze e da li devono uscire. Se li togli con un deumidificatore spendi di piu che con una pompa di calore: un deumidificatore domestico estrae 1,6-2,4 litri per kWh, un'asciugatrice a pompa di calore ne estrae 3-4, perche lavora in un circuito chiuso, piccolo e caldo. Se invece arieggi, d'inverno butti fuori aria che hai pagato per scaldare. Lo stendino in casa resta la scelta giusta se la casa e asciutta e ben ventilata, ma non e gratis come sembra." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto costa l'asciugatrice al mese?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Con tre cicli a settimana, quindi 156 all'anno, una pompa di calore da 9 kg a pieno carico costa 4,55 euro al mese e 55 all'anno. Una a condensazione, con gli stessi cicli, costa 14,60 euro al mese e 175 all'anno. In una famiglia di quattro persone che asciuga ogni giorno, la pompa di calore sta intorno agli 11 euro al mese e la condensazione arriva a 34. E il motivo per cui l'asciugatrice e l'elettrodomestico in cui la differenza fra tecnologia vecchia e nuova si vede piu in fretta in bolletta." }
+    },
+    {
+      "@type": "Question",
+      "name": "Conviene usare l'asciugatrice di notte?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Poco, molto meno di quanto si legga. Nelle condizioni di tutela ARERA del 2026 la componente energia della bioraria vale 0,15837 euro il kWh in F1 e 0,15799 in F2 e F3: differenze nell'ordine dei decimi di millesimo, qualche centesimo all'anno. Conviene davvero solo con un'offerta multioraria che differenzia in modo marcato, oppure con il fotovoltaico: in quel caso il ciclo di mezzogiorno in autoconsumo e l'unico che costa quasi zero. Attenzione invece a un uso notturno vero: le asciugatrici vanno fatte partire da sveglio, perche il filtro intasato e la prima causa di surriscaldamento." }
+    },
+    {
+      "@type": "Question",
+      "name": "Il programma antipiega o delicato consuma meno?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Il programma conta meno di quanto si pensi, perche l'energia serve a far evaporare l'acqua e quella e sempre la stessa. Quello che cambia davvero e il grado di asciugatura: fermarsi all'asciutto da stirare lascia circa il 12 per cento di umidita nei panni e taglia il consumo di un quinto rispetto all'asciutto da armadio. Il programma extra asciutto, invece, insiste su panni quasi asciutti, dove l'ultima acqua e la piu difficile da togliere: costa circa il 10 per cento in piu e rovina i tessuti. I programmi delicati o a bassa temperatura consumano a volte di piu, perche allungano il ciclo e il ventilatore gira per ore." }
+    }
+  ]
+}
+</script>
+<style>
+  /* Palette azzurro-cielo, font rounded, layout split: comandi fissi in alto, risultati scorrevoli. */
+  :root {
+    --sf: #ffffff; --bg: #eaf4fb; --bg2: #dceaf5;
+    --ink: #0d2432; --ink2: #456375; --bd: #c3dced;
+    --acc: #0b6fa8; --acc-ink: #ffffff; --acc-soft: #d9ecf8;
+    --caldo: #b45309; --buono: #0f7a52;
+    --r: 26px; --r2: 18px; --r3: 999px;
+    --sh: 0 4px 18px rgba(11, 70, 110, .10);
+    --fnt: "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, "Helvetica Neue", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --sf: #0f2433; --bg: #071520; --bg2: #0b1d2a;
+      --ink: #e6f2fa; --ink2: #93b3c6; --bd: #1e3c50;
+      --acc: #4fb9ec; --acc-ink: #04212f; --acc-soft: #12303f;
+      --caldo: #f0a35a; --buono: #52c99b;
+      --sh: 0 4px 18px rgba(0, 0, 0, .35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fnt);
+    font-size: 1rem; line-height: 1.55; overflow-x: hidden;
+  }
+  a { color: var(--acc); }
+
+  /* ---- intestazione che scorre via ---- */
+  .intro { padding: .9rem 1rem .4rem; max-width: 56rem; margin: 0 auto; }
+  .torna { display: inline-block; font-size: .92rem; text-decoration: none; font-weight: 600; min-height: 44px; line-height: 44px; }
+  h1 { font-size: 1.5rem; line-height: 1.2; margin: .2rem 0 .4rem; letter-spacing: -.02em; }
+  .sotto { margin: 0 0 .6rem; color: var(--ink2); font-size: .97rem; }
+
+  /* ---- pannello comandi fisso (metà alta dello split) ---- */
+  .comandi {
+    position: sticky; top: 0; z-index: 30;
+    background: var(--sf); border-bottom: 1.5px solid var(--bd);
+    box-shadow: var(--sh); border-radius: 0 0 var(--r) var(--r);
+    padding: .55rem .85rem .5rem; max-height: 70dvh; overflow: auto;
+  }
+  .comandi-in { max-width: 56rem; margin: 0 auto; display: grid; gap: .5rem; }
+  .blocco { display: grid; gap: .6rem; }
+  .comandi.chiuso .pieghevole { display: none; }
+  .capo { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  .piega {
+    font: inherit; font-size: .85rem; font-weight: 700; color: var(--acc);
+    background: var(--acc-soft); border: 0; border-radius: var(--r3);
+    min-height: 44px; padding: .2rem .9rem; cursor: pointer; white-space: nowrap;
+  }
+  .piega.apri { display: none; width: 100%; margin-top: .1rem; }
+  .comandi.chiuso .piega.apri { display: block; }
+
+  .seg { display: flex; gap: .3rem; background: var(--bg2); border-radius: var(--r3); padding: .25rem; }
+  .seg button {
+    flex: 1 1 0; font: inherit; font-size: .88rem; font-weight: 650; line-height: 1.15;
+    min-height: 46px; padding: .3rem .25rem; border: 0; border-radius: var(--r3);
+    background: transparent; color: var(--ink2); cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] { background: var(--acc); color: var(--acc-ink); box-shadow: 0 2px 8px rgba(11, 70, 110, .25); }
+
+  .riga-et { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: .4rem; align-items: stretch; }
+  .campo { display: grid; gap: .25rem; min-width: 0; }
+  label, .etich { font-size: .86rem; font-weight: 650; color: var(--ink2); }
+  input[type="text"], select {
+    font: inherit; font-size: 16px; width: 100%; min-height: 48px; padding: .4rem .7rem;
+    border: 1.5px solid var(--bd); border-radius: var(--r2);
+    background: var(--bg); color: var(--ink); -webkit-appearance: none; appearance: none;
+  }
+  select { padding-right: 1.9rem; background-image: none; }
+  input[type="text"]:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+    outline: 3px solid var(--acc); outline-offset: 2px;
+  }
+  .auto {
+    font: inherit; font-size: .88rem; font-weight: 700; color: var(--acc); background: var(--acc-soft);
+    border: 0; border-radius: var(--r2); min-height: 44px; padding: 0 1rem; margin-top: .3rem;
+    justify-self: start; cursor: pointer;
+  }
+  .due { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
+  .slval { display: flex; justify-content: space-between; gap: .4rem; align-items: baseline; }
+  .slval span:last-child { font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+  input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--acc); background: transparent; }
+
+  /* ---- striscia risultato ---- */
+  .esito {
+    display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+    background: var(--acc-soft); border-radius: var(--r2); padding: .6rem .8rem;
+  }
+  .esito .big { font-size: 2.1rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .esito .lato { display: grid; gap: .1rem; font-size: .86rem; color: var(--ink2); }
+  .esito .lato b { color: var(--ink); font-size: .95rem; }
+  .comandi.chiuso .esito { margin-top: .1rem; }
+
+  /* ---- metà bassa: tutto il resto scorre ---- */
+  main { max-width: 56rem; margin: 0 auto; padding: 1rem .85rem 2.5rem; display: grid; gap: 1rem; }
+  .carta { background: var(--sf); border: 1.5px solid var(--bd); border-radius: var(--r); padding: 1rem; box-shadow: var(--sh); }
+  .carta > h2 { font-size: 1.1rem; margin: 0 0 .2rem; }
+  .carta > .nota { margin: 0 0 .8rem; color: var(--ink2); font-size: .9rem; }
+  h2 { letter-spacing: -.01em; }
+
+  .voci { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
+  .voci li { display: flex; justify-content: space-between; gap: .8rem; align-items: baseline; padding: .5rem 0; border-bottom: 1px solid var(--bd); }
+  .voci li:last-child { border-bottom: 0; }
+  .voci li > span { color: var(--ink2); font-size: .92rem; }
+  .voci li > b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .voci li.forte { background: var(--bg2); margin: .3rem -.5rem 0; padding: .6rem .5rem; border-radius: var(--r2); border: 0; }
+  .voci li.forte > span { color: var(--ink); font-weight: 650; }
+  .voci li.forte > b { font-size: 1.1rem; }
+
+  .avviso { background: var(--bg2); border-radius: var(--r2); padding: .65rem .8rem; font-size: .92rem; margin: .8rem 0 0; }
+  .avviso b { color: var(--caldo); }
+  .ok b { color: var(--buono); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips button {
+    font: inherit; font-size: .9rem; font-weight: 650; min-height: 44px; padding: .3rem .9rem;
+    border: 1.5px solid var(--bd); border-radius: var(--r3); background: var(--bg); color: var(--ink2); cursor: pointer;
+  }
+  .chips button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: var(--acc-ink); }
+  .aiuto { font-size: .86rem; color: var(--ink2); }
+
+  .step { display: flex; align-items: center; gap: .3rem; }
+  .step button { font: inherit; font-size: 1.2rem; font-weight: 800; flex: 0 0 52px; min-height: 48px; border: 1.5px solid var(--bd); border-radius: var(--r2); background: var(--bg); color: var(--acc); cursor: pointer; }
+  .step input { text-align: center; }
+
+  .conf { display: grid; gap: .5rem; }
+  .conf .rigo { border: 1.5px solid var(--bd); border-radius: var(--r2); padding: .7rem .8rem; display: grid; gap: .15rem; }
+  .conf .rigo.mia { border-color: var(--acc); background: var(--acc-soft); }
+  .conf .rigo .tit { display: flex; justify-content: space-between; gap: .6rem; font-weight: 700; }
+  .conf .rigo .det { font-size: .88rem; color: var(--ink2); }
+  .conf .rigo b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  section[data-pro] { background: var(--sf); border: 1.5px solid var(--bd); border-radius: var(--r); padding: 1rem; box-shadow: var(--sh); min-height: 13rem; }
+  section[data-pro] > h2 { font-size: 1.1rem; margin: 0 0 .2rem; }
+
+  #guida { background: var(--sf); border: 1.5px solid var(--bd); border-radius: var(--r); padding: 1rem 1rem 1.2rem; }
+  #guida h2 { font-size: 1.22rem; margin: 1.4rem 0 .4rem; }
+  #guida h2:first-of-type { margin-top: .4rem; }
+  #guida h3 { font-size: 1.02rem; margin: 1.1rem 0 .3rem; }
+  #guida p, #guida li { font-size: .97rem; }
+  #guida ul { padding-left: 1.2rem; }
+  #guida .ese { background: var(--bg2); border-radius: var(--r2); padding: .8rem; margin: .7rem 0; }
+
+  footer { max-width: 56rem; margin: 0 auto; padding: 0 .85rem 2.5rem; color: var(--ink2); font-size: .9rem; text-align: center; }
+  footer p { margin: .5rem 0; }
+  footer a { display: inline-block; padding: .15rem 0; }
+
+  @media (min-width: 700px) {
+    h1 { font-size: 2rem; }
+    .comandi { padding: 1rem 1.2rem .8rem; }
+    .comandi-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: end; }
+    .comandi-in .esito { grid-column: 1 / -1; }
+    .intro, main, footer { padding-left: 1.2rem; padding-right: 1.2rem; }
+    .due { gap: .8rem; }
+    .conf { grid-template-columns: repeat(2, 1fr); }
+    .conf .somma { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <p style="margin:0"><a class="torna" href="../../index.html">← Tutte le app</a></p>
+  <h1>Quanto consuma un'asciugatrice</h1>
+  <p class="sotto">Non dipende dal programma: dipende da quanta acqua c'è nei panni quando li metti dentro. Metti i dati della tua etichetta e i giri della centrifuga, e vedi i kWh e i centesimi di ogni ciclo.</p>
+</div>
+
+<div class="comandi" id="comandi">
+  <div class="comandi-in">
+    <div class="campo pieghevole">
+      <div class="capo">
+        <span class="etich" id="lab-tec">Tecnologia</span>
+        <button type="button" class="piega" id="piega" aria-expanded="true" aria-controls="comandi">Comprimi ▲</button>
+      </div>
+      <div class="seg" role="group" aria-labelledby="lab-tec" id="tecnologie"></div>
+    </div>
+
+    <div class="pieghevole due">
+      <div class="campo">
+        <label class="slval" for="giri"><span>Centrifuga</span><span id="giri-txt">1400 giri</span></label>
+        <input id="giri" type="range" min="600" max="1800" step="100" value="1400">
+      </div>
+      <div class="campo">
+        <label class="slval" for="carico"><span>Nel cestello</span><span id="carico-txt">9,0 kg</span></label>
+        <input id="carico" type="range" min="10" max="100" step="5" value="100">
+      </div>
+    </div>
+
+    <div class="esito">
+      <div class="big" id="e-costo" aria-live="polite">—</div>
+      <div class="lato">
+        <b id="e-kwh">—</b>
+        <span id="e-mese">—</span>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="piega apri" id="piega-apri" hidden>Apri i comandi ▼</button>
+</div>
+
+<main>
+
+  <div class="carta">
+    <h2>La tua macchina</h2>
+    <p class="nota">Si salva sul telefono: la prossima volta ritrovi tutto.</p>
+    <div class="campo">
+      <label for="etich">Consumo dichiarato sull'etichetta</label>
+      <div class="riga-et">
+        <input id="etich" type="text" inputmode="decimal" enterkeyhint="done" value="103" aria-describedby="etich-aiuto">
+        <select id="unita" aria-label="Unità del consumo dichiarato">
+          <option value="100">kWh/100 cicli</option>
+          <option value="160">kWh all'anno</option>
+          <option value="1">kWh di un ciclo</option>
+        </select>
+      </div>
+      <span class="aiuto" id="etich-aiuto">È il numero grande sull'etichetta energetica, accanto al simbolo del cestello.</span>
+      <button type="button" class="auto" id="etich-auto">Non ce l'ho: usa il valore tipico</button>
+    </div>
+    <div class="due" style="margin-top:.7rem">
+      <div class="campo">
+        <label for="cap">Capacità del cestello</label>
+        <input id="cap" type="text" inputmode="decimal" value="9">
+        <span class="aiuto">In kg, come sull'etichetta.</span>
+      </div>
+      <div class="campo">
+        <label for="prezzo">Prezzo della corrente</label>
+        <input id="prezzo" type="text" inputmode="decimal" value="0,32">
+        <span class="aiuto">€/kWh: dalla bolletta, totale diviso i kWh.</span>
+      </div>
+    </div>
+    <div class="campo" style="margin-top:.7rem">
+      <span class="etich" id="lab-grado">Grado di asciugatura</span>
+      <div class="chips" role="group" aria-labelledby="lab-grado" id="gradi"></div>
+      <span class="aiuto" id="grado-aiuto">—</span>
+    </div>
+    <div class="campo" style="margin-top:.7rem">
+      <span class="etich" id="lab-stato">Stato della macchina</span>
+      <div class="chips" role="group" aria-labelledby="lab-stato" id="stati"></div>
+      <span class="aiuto">Filtro e condensatore sporchi sono la prima causa di consumi fuori scala.</span>
+    </div>
+    <div class="campo" style="margin-top:.7rem">
+      <label for="cicli">Cicli a settimana</label>
+      <div class="step">
+        <button type="button" id="cic-giu" aria-label="Meno cicli a settimana">−</button>
+        <input id="cicli" type="text" inputmode="numeric" value="3">
+        <button type="button" id="cic-su" aria-label="Più cicli a settimana">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="carta">
+    <h2>Dove finisce la corrente</h2>
+    <p class="nota" id="spiega">—</p>
+    <ul class="voci" id="dettaglio"></ul>
+    <div class="avviso" id="commento">—</div>
+  </div>
+
+  <div data-ad="top"></div>
+
+  <div class="carta">
+    <h2>Quanto pesa la centrifuga</h2>
+    <p class="nota">Lo stesso bucato, la stessa macchina, solo giri diversi in lavatrice: è la leva più grande che hai e non costa niente.</p>
+    <ul class="voci" id="tab-giri"></ul>
+    <div class="avviso ok" id="consiglio-giri">—</div>
+  </div>
+
+  <div class="carta">
+    <h2>Asciugatrice o stendino?</h2>
+    <p class="nota">D'estate o all'aperto lo stendino vince sempre. D'inverno in casa i litri dei panni finiscono nell'aria e da lì devono uscire: ecco quanto costa toglierli.</p>
+    <ul class="voci" id="tab-stendino"></ul>
+    <div class="avviso" id="nota-stendino">—</div>
+  </div>
+
+  <section data-pro="Confronto tecnologie su 10 anni">
+    <h2>Confronto tecnologie su 10 anni</h2>
+    <p class="nota">Gli stessi cicli, lo stesso bucato, tre macchine diverse: quanto costa tenere la tua e quanto costerebbe cambiarla.</p>
+    <div class="campo" style="margin-bottom:.7rem">
+      <label for="prezzo-pdc">Prezzo di una pompa di calore nuova della tua capacità</label>
+      <input id="prezzo-pdc" type="text" inputmode="numeric" value="600">
+      <span class="aiuto">€, montaggio compreso. Nel 2026 una 9 kg di classe B-C sta fra 500 e 750 euro.</span>
+    </div>
+    <div class="conf" id="tab-tec"></div>
+    <div class="avviso somma" id="rientro">—</div>
+  </section>
+
+  <section data-pro="Costo completo del bucato">
+    <h2>Costo completo del bucato</h2>
+    <p class="nota">Lavaggio più asciugatura: quanto costa un bucato dall'inizio alla fine, e quale delle due macchine pesa di più.</p>
+    <div class="due">
+      <div class="campo">
+        <label for="lav-kwh">kWh del lavaggio</label>
+        <input id="lav-kwh" type="text" inputmode="decimal" value="0,43">
+        <span class="aiuto">kWh per 100 cicli della lavatrice diviso 100.</span>
+      </div>
+      <div class="campo">
+        <label for="lav-litri">Litri del lavaggio</label>
+        <input id="lav-litri" type="text" inputmode="decimal" value="48">
+      </div>
+      <div class="campo">
+        <label for="p-acqua">Prezzo dell'acqua</label>
+        <input id="p-acqua" type="text" inputmode="decimal" value="2,50">
+        <span class="aiuto">€/m³, depurazione e fognatura comprese.</span>
+      </div>
+      <div class="campo">
+        <label for="p-det">Detersivo e additivi</label>
+        <input id="p-det" type="text" inputmode="decimal" value="0,28">
+        <span class="aiuto">€ a lavaggio.</span>
+      </div>
+    </div>
+    <ul class="voci" id="tab-bucato" style="margin-top:.8rem"></ul>
+    <div class="avviso" id="nota-bucato">—</div>
+  </section>
+
+  <div data-affiliate data-title="Per spendere meno a ogni ciclo" data-items='[{"t":"Palline di lana per asciugatrice","q":"palline lana asciugatrice"},{"t":"Deumidificatore per asciugare il bucato in casa","q":"deumidificatore asciuga bucato"},{"t":"Stendibiancheria da interno a torre","q":"stendibiancheria da interno torre"}]'></div>
+
+  <section id="guida">
+    <h2>Come si calcola il consumo di un'asciugatrice</h2>
+    <p>Un'asciugatrice non scalda i panni: fa evaporare l'acqua che hanno dentro. Tutto il conto nasce da lì, e per questo la domanda <em>quanto consuma un'asciugatrice</em> ha una risposta precisa solo se si parte da quanti litri bisogna togliere. Far evaporare un litro d'acqua richiede 0,627 kWh di calore: è una costante fisica, uguale per tutte le macchine del mondo. Quello che cambia da una macchina all'altra è quanta corrente serve per produrre quel calore, e qui la differenza fra tecnologie è enorme.</p>
+    <p>Una resistenza elettrica, che è il cuore delle asciugatrici a condensazione e a evacuazione, trasforma un kWh di corrente in un kWh di calore e non può fare di meglio; una parte di quel calore se ne va col vapore, col cestello e con l'aria calda, così alla fine servono circa 1,3 kWh di corrente per ogni kWh di evaporazione utile. Una pompa di calore non produce calore, lo sposta: prende quello che c'è già nell'aria del circuito e lo riusa, e con un kWh di corrente riesce a far evaporare l'equivalente di tre kWh di calore. È tutta qui la ragione per cui la stessa asciugatura costa 35 centesimi con una macchina e 1,12 € con un'altra.</p>
+    <p>I litri da togliere dipendono da due cose: quanti chili di panni ci sono nel cestello e quanta acqua hanno trattenuto. Dopo una centrifuga a 1400 giri il cotone trattiene circa il 50 per cento del suo peso asciutto; a 1000 giri ne trattiene il 63, a 1600 il 46. Su un carico da 9 kg sono 4,5 litri contro 5,7: più di un litro di differenza, cioè circa un quarto di corrente in più, solo per aver centrifugato più piano. È il motivo per cui il consiglio più utile su un'asciugatrice riguarda la lavatrice.</p>
+
+    <h2>Il numero da cui partire: l'etichetta</h2>
+    <p>Dal 1° luglio 2025 le asciugatrici hanno la nuova etichetta energetica europea, con la scala da A a G e il consumo espresso in <strong>kWh per 100 cicli</strong> sul programma eco, misurato come media fra cestello pieno e mezzo carico. Le etichette precedenti indicavano i kWh all'anno, riferiti a 160 cicli: per confrontarle basta dividere per 160 invece che per 100. Attenzione a una trappola: con il riscalaggio del 2025 le vecchie classi A+++ sono diventate C, D o perfino E, quindi una macchina "classe E" comprata oggi può consumare meno di una "A++" di sei anni fa. La classe serve per confrontare modelli della stessa generazione, i kWh servono per fare il conto.</p>
+    <p>Qualche valore reale per orientarsi su un cestello da 9 kg: una buona pompa di calore in classe B dichiara 92 kWh per 100 cicli, una media 110, una economica in classe E arriva a 155. Un'asciugatrice a condensazione di dieci anni, con la vecchia etichetta, dichiarava intorno ai 560 kWh all'anno, cioè 3,5 kWh per ciclo. Se sulla tua non trovi nessuna etichetta, il bottone "Non lo so" mette il valore tipico della tecnologia che hai scelto, ricavato dalla capacità del cestello.</p>
+
+    <h2>Un esempio con i numeri</h2>
+    <div class="ese">
+      <p style="margin:0 0 .4rem"><strong>Pompa di calore da 9 kg, 103 kWh per 100 cicli, cestello pieno, centrifuga a 1400 giri, asciutto da armadio, corrente a 0,32 €/kWh:</strong></p>
+      <ul style="margin:0">
+        <li>acqua da far evaporare: 9 × (50% − 2%) = <strong>4,3 litri</strong></li>
+        <li>calore necessario: 4,3 × 0,627 = <strong>2,7 kWh</strong></li>
+        <li>corrente assorbita: 2,7 ÷ 2,9 di rendimento + 0,16 di motore e ventola = <strong>1,09 kWh</strong></li>
+        <li>costo del ciclo: 1,09 × 0,32 = <strong>35 centesimi</strong></li>
+        <li>con 3 cicli a settimana: <strong>4,55 € al mese, 55 € all'anno</strong></li>
+      </ul>
+      <p style="margin:.5rem 0 0">La stessa asciugatura su una condensazione da 9 kg: 3,5 kWh, <strong>1,12 €</strong> il ciclo, 14,60 € al mese, 175 € all'anno. Su dieci anni la differenza fa 1.200 euro, cioè il doppio del prezzo di una pompa di calore nuova.</p>
+    </div>
+
+    <h2>Gli errori che fanno salire la bolletta</h2>
+    <ul>
+      <li><strong>Centrifugare piano.</strong> Mettere i panni a 1000 giri invece di 1400 aggiunge più di un litro d'acqua da togliere: l'asciugatrice ci mette mezz'ora in più e consuma un quarto in più. La centrifuga della lavatrice costa pochi centesimi di watt, l'evaporazione costa cara.</li>
+      <li><strong>Riempire a metà.</strong> Un mezzo carico consuma poco più della metà, quindi non è un disastro come in lavatrice, ma il motore, la ventola e il riscaldamento iniziale si pagano uguale: per gli stessi chili di bucato due mezzi carichi costano circa l'8 per cento in più di uno pieno.</li>
+      <li><strong>Usare l'extra asciutto per abitudine.</strong> L'ultima acqua è la più difficile da togliere. Fermarsi all'asciutto da stirare taglia un quinto del consumo e i panni finiscono di asciugarsi sul cesto in dieci minuti; l'extra asciutto costa il 10 per cento in più e consuma i tessuti.</li>
+      <li><strong>Non pulire il filtro e il condensatore.</strong> Il filtro va svuotato a ogni ciclo e il filtro del condensatore, nelle pompe di calore, sciacquato ogni dieci o quindici cicli. Un condensatore intasato può far crescere il consumo del 20 per cento e accorcia la vita del compressore.</li>
+      <li><strong>Infilare i panni annodati.</strong> Lenzuola e federe che si avvolgono su se stesse restano umide dentro e il sensore prolunga il ciclo. Scuoterli prima di caricarli vale qualche centesimo e dieci minuti.</li>
+      <li><strong>Mettere l'asciugatrice in un ripostiglio chiuso.</strong> Le pompe di calore prendono calore dall'aria della stanza: in un ambiente freddo e piccolo il rendimento crolla. Lo spazio ideale è una stanza fra i 15 e i 25 gradi, con un po' di ricambio d'aria.</li>
+    </ul>
+
+    <h2>Domande frequenti</h2>
+
+    <h3>Quanto consuma un'asciugatrice a pompa di calore?</h3>
+    <p>Fra 0,9 e 1,6 kWh per ciclo a cestello pieno su un 8-9 kg, cioè fra 30 e 50 centesimi con la corrente a 0,32 euro il kWh. I modelli nelle prime classi della nuova etichetta stanno sotto il kWh, quelli economici superano 1,5. In un anno, con tre cicli a settimana, si va da 45 a 80 euro.</p>
+
+    <h3>Quanto consuma un'asciugatrice a condensazione?</h3>
+    <p>Da tre a cinque volte di più: fra 3,5 e 5 kWh per ciclo pieno, cioè fra 1,10 e 1,60 euro. Sono macchine che non si vendono quasi più in Europa perché non passano i limiti minimi di efficienza, ma milioni di famiglie le hanno in casa e sono esattamente quelle che vedono la bolletta salire d'inverno.</p>
+
+    <h3>Quanto costa un'ora di asciugatrice?</h3>
+    <p>È la domanda sbagliata, ma la risposta serve lo stesso. Una pompa di calore assorbe pochissimo, in media 350-450 watt, e tiene un ciclo lungo due o tre ore: circa 13 centesimi l'ora. Una condensazione assorbe 2.200-2.800 watt ma lavora un'ora e mezza: circa 75 centesimi l'ora. Guardare i watt della targhetta inganna, perché la pompa di calore consuma poco per molto tempo e l'altra consuma molto per poco tempo: a contare è il totale del ciclo.</p>
+
+    <h3>Conviene comprare l'asciugatrice o portare il bucato in lavanderia?</h3>
+    <p>Una lavanderia self-service chiede fra 4 e 7 euro per un'asciugatura da 10-14 kg. A 5 euro il ciclo, con tre cicli a settimana, sono 780 euro all'anno: una pompa di calore da 600 euro si ripaga in dieci mesi. La lavanderia resta sensata per i piumoni e per chi asciuga due volte al mese.</p>
+
+    <h3>L'asciugatrice fa aumentare l'umidità in casa?</h3>
+    <p>Quelle a pompa di calore e a condensazione no: raccolgono l'acqua in una vaschetta o la mandano allo scarico, e in casa lasciano solo un po' di calore. Quelle a evacuazione invece soffiano fuori l'aria umida attraverso un tubo, e per farlo aspirano aria dalla stanza: d'inverno quell'aria l'hai pagata per scaldarla. Lo stendino in casa è il caso peggiore, perché tutti i litri dei panni restano dentro.</p>
+
+    <h3>Serve una presa o un impianto speciale?</h3>
+    <p>No, una presa normale da 10 o 16 ampere basta per entrambe le tecnologie. Però una condensazione o una evacuazione assorbe 2,5 kW: se è accesa assieme al forno, al microonde o alla piastra a induzione si rischia il distacco del contatore da 3 kW. Una pompa di calore, con i suoi 400 watt, convive con tutto.</p>
+  </section>
+
+  <div data-ad="bottom"></div>
+
+</main>
+
+<footer>
+  <div data-support></div>
+  <p>Altri consumi di casa messi in conto: <a href="../2026-11-29-quanto-costa-una-lavatrice/">quanto costa fare una lavatrice</a>, <a href="../2026-09-20-consumo-condizionatore/">quanto consuma un condizionatore</a> e <a href="../2026-11-23-consumo-stufa-a-pellet/">quanto consuma una stufa a pellet</a>.</p>
+  <p>Questa pagina può contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+</footer>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+(() => {
+  "use strict";
+  /* Modello dati: S tiene la macchina (tecnologia, consumo d'etichetta + unità, capacità, stato),
+     il ciclo (giri di centrifuga, carico in % del cestello, grado di asciugatura), i prezzi e i
+     campi delle due sezioni Pro; tutto in localStorage sotto "consumo-asciugatrice:v1".
+     Il consumo non è una tabella: dal valore d'etichetta si ricava il rendimento vero della
+     macchina (kWh di evaporazione per kWh di corrente), poi si applica ai litri del ciclo reale
+     ricavati da carico × (umidità dopo centrifuga − umidità finale) × 0,627 kWh/litro. */
+
+  const CHIAVE = "consumo-asciugatrice:v1";
+  const LAT = 0.627;        // kWh per far evaporare un litro d'acqua (2260 kJ/kg)
+  const U_RIF = 0.60;       // umidità del carico di prova dell'etichetta
+  const U_ARM = 0.02;       // umidità residua dell'asciutto da armadio
+  const FATT_PIENO = 1.25;  // l'etichetta media pieno e mezzo carico: il ciclo pieno consuma di più
+  const SETT_ANNO = 52;
+  const DEU_LKWH = 1.9;     // litri estratti per kWh da un deumidificatore domestico
+  const GAS_KWH = 0.14;     // €/kWh di calore utile con il metano a ~1,10 €/Smc
+
+  // ov = motore, ventola ed elettronica (kWh a ciclo); tip = kWh di un ciclo pieno per kg di cestello
+  const TEC = [
+    { id: "pdc", lab: "Pompa di calore", breve: "pompa di calore", ov: 0.16, tip: 0.143 },
+    { id: "cond", lab: "Condensazione", breve: "condensazione", ov: 0.10, tip: 0.470 },
+    { id: "evac", lab: "Evacuazione", breve: "evacuazione", ov: 0.08, tip: 0.440 },
+  ];
+  const GRADI = [
+    { id: "stiro", lab: "Da stirare", uf: 0.12, m: 1.00, nota: "Lascia circa il 12% di umidità: i panni finiscono sul cesto e tu risparmi un quinto di corrente." },
+    { id: "arm", lab: "Da armadio", uf: U_ARM, m: 1.00, nota: "È il grado del programma eco e dell'etichetta: panni pronti da piegare." },
+    { id: "extra", lab: "Extra asciutto", uf: 0.00, m: 1.08, nota: "L'ultima acqua è la più costosa da togliere: +10% di consumo e tessuti che durano meno." },
+  ];
+  const STATI = [
+    { id: "n", lab: "Nuova", m: 1.00 },
+    { id: "m", lab: "Qualche anno", m: 1.06 },
+    { id: "v", lab: "Oltre 8 anni o filtro sporco", m: 1.18 },
+  ];
+  const GIRI_CONF = [1000, 1200, 1400, 1600];
+
+  const S = {
+    tec: "pdc", etich: 103, unita: 100, cap: 9, stato: "n",
+    giri: 1400, carico: 100, grado: "arm",
+    prezzo: 0.32, cicli: 3, prezzoPdc: 600,
+    lavKwh: 0.43, lavLitri: 48, pAcqua: 2.50, pDet: 0.28,
+    chiuso: false,
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const num = (v, d = 2) => v.toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const eur = (v) => (v < 1 ? Math.round(v * 100) + " cent" : num(v, 2) + " €");
+  const eur0 = (v) => num(Math.round(v), 0) + " €";
+  const leggi = (el, def) => {
+    const v = parseFloat(String(el.value).replace(/\./g, "").replace(",", "."));
+    return Number.isFinite(v) && v > 0 ? v : def;
+  };
+
+  const tec = () => TEC.find(t => t.id === S.tec) || TEC[0];
+  const grado = () => GRADI.find(g => g.id === S.grado) || GRADI[1];
+  const stato = () => STATI.find(s => s.id === S.stato) || STATI[0];
+
+  // umidità trattenuta dal cotone dopo la centrifuga, in frazione del peso asciutto
+  const umidita = (giri) => 0.50 * Math.pow(1400 / Math.max(giri, 300), 0.7);
+
+  // rendimento reale: kWh di evaporazione per kWh di corrente, ricavato dal valore d'etichetta
+  function rendimento(kwhCicloPieno, t, cap) {
+    const latRif = cap * (U_RIF - U_ARM) * LAT;
+    return latRif / Math.max(kwhCicloPieno - t.ov, 0.05);
+  }
+  // kWh di un ciclo reale, data la macchina (rendimento + overhead) e le condizioni
+  function ciclo(eff, t, cap, kg, litri, degrado) {
+    const lat = litri * LAT;
+    const quota = 0.55 + 0.45 * Math.min(kg / Math.max(cap, 0.1), 1);
+    return (lat / Math.max(eff, 0.05) + t.ov * quota) * degrado;
+  }
+
+  // Tutto il conto in un posto: restituisce i numeri usati da ogni sezione.
+  function calcola() {
+    const t = tec(), g = grado(), st = stato();
+    const cap = Math.min(Math.max(S.cap, 2), 16);
+    const kg = cap * S.carico / 100;
+    const u = umidita(S.giri);
+    const litri = Math.max(kg * (u - g.uf), 0.05) * g.m;
+    // valore d'etichetta → kWh di un ciclo pieno nelle condizioni di prova
+    const pieno = S.unita === 1 ? S.etich : (S.etich / S.unita) * FATT_PIENO;
+    const eff = rendimento(pieno, t, cap);
+    const kwh = ciclo(eff, t, cap, kg, litri, st.m);
+    const costo = kwh * S.prezzo;
+    const anno = costo * S.cicli * SETT_ANNO;
+    return { t, g, st, cap, kg, u, litri, pieno, eff, kwh, costo, anno, mese: anno / 12, cicliAnno: S.cicli * SETT_ANNO };
+  }
+
+  // kWh del ciclo per una tecnologia di riferimento nuova, a parità di bucato
+  function cicloTipo(t, r) {
+    const eff = rendimento(t.tip * r.cap, t, r.cap);
+    return ciclo(eff, t, r.cap, r.kg, r.litri, 1);
+  }
+
+  // ---------- interfaccia ----------
+  function chips(host, voci, attivo, onPick) {
+    host.replaceChildren();
+    for (const v of voci) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = v.lab;
+      b.setAttribute("aria-pressed", String(v.id === attivo));
+      b.addEventListener("click", () => { onPick(v.id); });
+      host.append(b);
+    }
+  }
+  function voce(host, testo, valore, forte) {
+    const li = document.createElement("li");
+    if (forte) li.className = "forte";
+    const s = document.createElement("span"); s.textContent = testo;
+    const b = document.createElement("b"); b.textContent = valore;
+    li.append(s, b);
+    host.append(li);
+  }
+
+  function disegna() {
+    const r = calcola();
+
+    // striscia fissa
+    $("e-costo").textContent = eur(r.costo);
+    $("e-kwh").textContent = num(r.kwh, 2) + " kWh il ciclo";
+    $("e-mese").textContent = `${num(r.mese, 2)} € al mese · ${eur0(r.anno)} all'anno`;
+    $("giri-txt").textContent = S.giri + " giri";
+    $("carico-txt").textContent = num(r.kg, 1) + " kg";
+    $("grado-aiuto").textContent = r.g.nota;
+
+    // dettaglio
+    $("spiega").textContent = `Con ${num(r.kg, 1)} kg di cotone centrifugati a ${S.giri} giri restano ${num(r.litri, 1)} litri d'acqua nei panni: è quella l'acqua che paghi per far evaporare.`;
+    const d = $("dettaglio"); d.replaceChildren();
+    voce(d, "Acqua da far evaporare", num(r.litri, 1) + " litri");
+    voce(d, "Calore necessario (0,627 kWh al litro)", num(r.litri * LAT, 2) + " kWh");
+    voce(d, `Rendimento della macchina (${r.t.breve})`, num(r.eff, 2) + "×");
+    voce(d, "Motore, ventola ed elettronica", num(r.t.ov, 2) + " kWh");
+    if (r.st.m > 1) voce(d, "Maggiorazione per età e filtri", "+" + Math.round((r.st.m - 1) * 100) + "%");
+    voce(d, "Corrente assorbita dal ciclo", num(r.kwh, 2) + " kWh");
+    voce(d, `Costo del ciclo a ${num(S.prezzo, 2)} €/kWh`, eur(r.costo), true);
+    voce(d, `${r.cicliAnno} cicli all'anno`, eur0(r.anno));
+
+    const perKg = r.costo / Math.max(r.kg, 0.1);
+    const altre = TEC.filter(x => x.id !== r.t.id).map(x => ({ x, k: cicloTipo(x, r) }));
+    const mig = altre.filter(a => a.k < r.kwh).sort((a, b) => a.k - b.k)[0];
+    let msg = `Sono ${eur(perKg)} per ogni chilo di bucato asciugato. `;
+    if (r.t.id === "pdc" && r.kwh / Math.max(r.kg, 0.1) < 0.14) {
+      msg += "Il rendimento della tua macchina è fra i migliori in circolazione: su questo ciclo non c'è molto da togliere, se non partire da una centrifuga più veloce.";
+    } else if (mig) {
+      const risp = (r.costo - mig.k * S.prezzo) * r.cicliAnno;
+      msg += `Lo stesso bucato in una macchina a ${mig.x.breve} nuova costerebbe ${eur(mig.k * S.prezzo)}: <b>${eur0(risp)} all'anno di differenza</b>.`;
+    } else {
+      msg += "Nessuna delle altre tecnologie farebbe meglio su questo ciclo.";
+    }
+    $("commento").innerHTML = msg;
+
+    // tabella centrifuga
+    const tg = $("tab-giri"); tg.replaceChildren();
+    const eff = r.eff;
+    let base = null;
+    for (const gr of GIRI_CONF) {
+      const li = Math.max(r.kg * (umidita(gr) - r.g.uf), 0.05) * r.g.m;
+      const k = ciclo(eff, r.t, r.cap, r.kg, li, r.st.m);
+      if (gr === 1400) base = k;
+      voce(tg, `${gr} giri · ${num(li, 1)} litri da togliere`, `${eur(k * S.prezzo)} · ${num(k, 2)} kWh`, gr === GIRI_CONF.find(x => x === Math.round(S.giri / 100) * 100));
+    }
+    const k1000 = ciclo(eff, r.t, r.cap, r.kg, Math.max(r.kg * (umidita(1000) - r.g.uf), 0.05) * r.g.m, r.st.m);
+    const k1600 = ciclo(eff, r.t, r.cap, r.kg, Math.max(r.kg * (umidita(1600) - r.g.uf), 0.05) * r.g.m, r.st.m);
+    $("consiglio-giri").innerHTML = `Passare da 1000 a 1600 giri in lavatrice taglia ${num((k1000 - k1600) / k1000 * 100, 0)}% del consumo di ogni asciugatura: <b>${eur0((k1000 - k1600) * S.prezzo * r.cicliAnno)} all'anno</b> senza comprare niente. La centrifuga in più costa qualche millesimo di kWh e ruba un minuto.`;
+
+    // stendino
+    const ts = $("tab-stendino"); ts.replaceChildren();
+    const kDeu = r.litri / DEU_LKWH;
+    const m3 = r.litri * 1000 / 5;
+    const kAria = m3 * 1.2 * 1.005 * 15 / 3600;
+    voce(ts, `Asciugatrice (${r.t.breve}), questo ciclo`, eur(r.costo), true);
+    voce(ts, "Stendino fuori, o in casa d'estate", "0 €");
+    voce(ts, `Stendino in casa con il deumidificatore (${num(kDeu, 1)} kWh)`, eur(kDeu * S.prezzo));
+    voce(ts, `Stendino in casa arieggiando d'inverno (${num(kAria, 1)} kWh di calore)`, eur(kAria * GAS_KWH));
+    const diff = kDeu * S.prezzo - r.costo;
+    $("nota-stendino").innerHTML = diff > 0
+      ? `Sorpresa: togliere quegli stessi ${num(r.litri, 1)} litri con un deumidificatore costa <b>${eur(diff)} in più</b> del ciclo di asciugatrice. Un deumidificatore domestico estrae circa ${num(DEU_LKWH, 1)} litri per kWh, la tua macchina ne estrae ${num(r.litri / r.kwh, 1)}: lavora in un circuito chiuso, piccolo e caldo, e per questo è più efficiente di una stanza intera.`
+      : `Con questa macchina il deumidificatore costa meno del ciclo di asciugatrice: ci vogliono però dalle 10 alle 24 ore e il bucato resta in giro per casa. La via dell'arieggiare, d'inverno, significa buttare fuori ${num(kAria, 1)} kWh di calore che hai pagato per produrre.`;
+
+    // Pro: confronto tecnologie
+    const tt = $("tab-tec"); tt.replaceChildren();
+    const righe = [{ lab: `La tua (${r.t.breve}${r.st.m > 1 ? ", " + r.st.lab.toLowerCase() : ""})`, k: r.kwh, prezzo: 0, mia: true }];
+    for (const x of TEC) righe.push({ lab: `${x.lab} nuova`, k: cicloTipo(x, r), prezzo: x.id === "pdc" ? S.prezzoPdc : 0, mia: false });
+    for (const rg of righe) {
+      const an = rg.k * S.prezzo * r.cicliAnno;
+      const div = document.createElement("div");
+      div.className = "rigo" + (rg.mia ? " mia" : "");
+      const tit = document.createElement("div"); tit.className = "tit";
+      const n1 = document.createElement("span"); n1.textContent = rg.lab;
+      const n2 = document.createElement("b"); n2.textContent = eur0(an) + "/anno";
+      tit.append(n1, n2);
+      const det = document.createElement("div"); det.className = "det";
+      det.textContent = `${num(rg.k, 2)} kWh il ciclo · ${eur(rg.k * S.prezzo)} · corrente di 10 anni ${eur0(an * 10)}`
+        + (rg.prezzo ? ` + ${eur0(rg.prezzo)} d'acquisto = ${eur0(an * 10 + rg.prezzo)}` : "");
+      div.append(tit, det);
+      tt.append(div);
+    }
+    const kPdc = cicloTipo(TEC[0], r);
+    const rispAnno = (r.kwh - kPdc) * S.prezzo * r.cicliAnno;
+    $("rientro").innerHTML = rispAnno > 5
+      ? `Cambiando con una pompa di calore da ${eur0(S.prezzoPdc)} risparmi <b>${eur0(rispAnno)} all'anno</b>: si ripaga in <b>${num(S.prezzoPdc / rispAnno, 1)} anni</b> e su dieci anni resti in tasca ${eur0(rispAnno * 10 - S.prezzoPdc)}. Vale solo se fai davvero ${r.cicliAnno} cicli all'anno: con la metà, gli anni di rientro raddoppiano.`
+      : `La tua macchina consuma quanto una pompa di calore nuova${rispAnno > 0.5 ? ` (${eur0(rispAnno)} all'anno di differenza)` : ""}: cambiarla non si ripagherebbe mai, perché ${eur0(S.prezzoPdc)} di spesa non tornerebbero indietro. Su questo ciclo le due leve che restano sono gratis: alzare la centrifuga e tenere puliti filtro e condensatore.`;
+
+    // Pro: costo completo del bucato
+    const cLav = S.lavKwh * S.prezzo + (S.lavLitri / 1000) * S.pAcqua + S.pDet;
+    const tot = cLav + r.costo;
+    const tb = $("tab-bucato"); tb.replaceChildren();
+    voce(tb, `Lavaggio (${num(S.lavKwh, 2)} kWh, ${num(S.lavLitri, 0)} litri, detersivo)`, eur(cLav));
+    voce(tb, `Asciugatura (${num(r.kwh, 2)} kWh)`, eur(r.costo));
+    voce(tb, "Un bucato dall'inizio alla fine", eur(tot), true);
+    voce(tb, "Per chilo di bucato", eur(tot / Math.max(r.kg, 0.1)));
+    voce(tb, `${r.cicliAnno} bucati: al mese e all'anno`, `${eur0(tot * r.cicliAnno / 12)} · ${eur0(tot * r.cicliAnno)}`);
+    const quota = r.costo / tot * 100;
+    $("nota-bucato").innerHTML = quota > 55
+      ? `L'asciugatura è <b>il ${num(quota, 0)}% del costo del bucato</b>: più di lavaggio, acqua e detersivo messi assieme. È il pezzo su cui vale la pena intervenire.`
+      : `L'asciugatura è il ${num(quota, 0)}% del costo del bucato: il resto sono acqua, corrente del lavaggio e soprattutto detersivo, che su un ciclo eco è spesso la voce più grossa di tutte.`;
+
+    // chips e stato dei controlli
+    chips($("tecnologie"), TEC, S.tec, (id) => { S.tec = id; autoEtichetta(); aggiorna(); });
+    chips($("gradi"), GRADI, S.grado, (id) => { S.grado = id; aggiorna(); });
+    chips($("stati"), STATI, S.stato, (id) => { S.stato = id; aggiorna(); });
+    $("etich-aiuto").textContent = S.unita === 1
+      ? "Il consumo di un ciclo a cestello pieno, letto dal contatore o dall'app della macchina."
+      : `È il numero grande sull'etichetta energetica, accanto al simbolo del cestello. Qui vale ${num(r.pieno, 2)} kWh per un ciclo pieno.`;
+  }
+
+  function autoEtichetta() {
+    const t = tec();
+    const cap = Math.min(Math.max(S.cap, 2), 16);
+    S.unita = 100;
+    S.etich = Math.round(rendimento(t.tip * cap, t, cap) > 0 ? (t.tip * cap / FATT_PIENO) * 100 : 100);
+    $("etich").value = String(S.etich);
+    $("unita").value = "100";
+  }
+
+  function salva() {
+    try { localStorage.setItem(CHIAVE, JSON.stringify(S)); } catch (_) { /* storage bloccato */ }
+  }
+  function aggiorna() { disegna(); salva(); }
+
+  // ---------- eventi ----------
+  function collega(id, campo, def, dec) {
+    const el = $(id);
+    el.addEventListener("input", () => { S[campo] = leggi(el, def); disegna(); });
+    el.addEventListener("blur", () => {
+      S[campo] = leggi(el, def);
+      el.value = dec === 0 ? String(Math.round(S[campo])) : num(S[campo], dec);
+      aggiorna();
+    });
+  }
+
+  function avvia() {
+    try {
+      const salvato = JSON.parse(localStorage.getItem(CHIAVE) || "null");
+      if (salvato && typeof salvato === "object") Object.assign(S, salvato);
+    } catch (_) { /* dati vecchi o illeggibili */ }
+
+    $("etich").value = String(S.etich);
+    $("unita").value = String(S.unita);
+    $("cap").value = num(S.cap, 1);
+    $("prezzo").value = num(S.prezzo, 2);
+    $("cicli").value = String(S.cicli);
+    $("giri").value = String(S.giri);
+    $("carico").value = String(S.carico);
+    $("prezzo-pdc").value = String(Math.round(S.prezzoPdc));
+    $("lav-kwh").value = num(S.lavKwh, 2);
+    $("lav-litri").value = num(S.lavLitri, 0);
+    $("p-acqua").value = num(S.pAcqua, 2);
+    $("p-det").value = num(S.pDet, 2);
+    if (S.chiuso) chiudi(true);
+
+    collega("cap", "cap", 9, 1);
+    collega("prezzo", "prezzo", 0.32, 2);
+    collega("prezzo-pdc", "prezzoPdc", 600, 0);
+    collega("lav-kwh", "lavKwh", 0.43, 2);
+    collega("lav-litri", "lavLitri", 48, 0);
+    collega("p-acqua", "pAcqua", 2.50, 2);
+    collega("p-det", "pDet", 0.28, 2);
+
+    const et = $("etich");
+    et.addEventListener("input", () => { S.etich = leggi(et, 103); disegna(); });
+    et.addEventListener("blur", () => { S.etich = leggi(et, 103); et.value = num(S.etich, S.unita === 1 ? 2 : 0); aggiorna(); });
+    et.addEventListener("keydown", (ev) => { if (ev.key === "Enter") et.blur(); });
+    $("unita").addEventListener("change", (ev) => {
+      S.unita = parseInt(ev.target.value, 10) || 100;
+      if (S.unita === 1 && S.etich > 15) S.etich = Math.round(S.etich / 100 * FATT_PIENO * 100) / 100;
+      if (S.unita !== 1 && S.etich < 15) S.etich = Math.round(S.etich / FATT_PIENO * 100);
+      et.value = num(S.etich, S.unita === 1 ? 2 : 0);
+      aggiorna();
+    });
+    $("etich-auto").addEventListener("click", () => { autoEtichetta(); aggiorna(); });
+
+    for (const [id, campo] of [["giri", "giri"], ["carico", "carico"]]) {
+      $(id).addEventListener("input", () => { S[campo] = parseInt($(id).value, 10); disegna(); });
+      $(id).addEventListener("change", salva);
+    }
+
+    const cic = $("cicli");
+    const setCicli = (v) => { S.cicli = Math.min(Math.max(v, 1), 21); cic.value = String(S.cicli); aggiorna(); };
+    cic.addEventListener("input", () => { S.cicli = Math.min(Math.max(Math.round(leggi(cic, 3)), 1), 21); disegna(); });
+    cic.addEventListener("blur", () => setCicli(Math.round(leggi(cic, 3))));
+    cic.addEventListener("keydown", (ev) => { if (ev.key === "Enter") cic.blur(); });
+    $("cic-giu").addEventListener("click", () => setCicli(S.cicli - 1));
+    $("cic-su").addEventListener("click", () => setCicli(S.cicli + 1));
+
+    for (const el of document.querySelectorAll('input[type="text"]')) {
+      el.addEventListener("keydown", (ev) => { if (ev.key === "Enter") el.blur(); });
+    }
+
+    $("piega").addEventListener("click", () => chiudi(true, true));
+    $("piega-apri").addEventListener("click", () => chiudi(false, true));
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && !S.chiuso && document.activeElement && document.activeElement.closest(".comandi")) {
+        document.activeElement.blur();
+      }
+    });
+
+    disegna();
+  }
+
+  function chiudi(v, scrivi) {
+    S.chiuso = !!v;
+    $("comandi").classList.toggle("chiuso", S.chiuso);
+    $("piega").setAttribute("aria-expanded", String(!S.chiuso));
+    $("piega-apri").hidden = !S.chiuso;
+    if (scrivi) salva();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avvia); else avvia();
+})();
+</script>
+</body>
+</html>
