@@ -1,0 +1,25 @@
+{
+  "title": "Congedo Parentale",
+  "slug": "2026-12-05-congedo-parentale",
+  "date": "2026-12-05",
+  "description": "Quanto si prende con il congedo parentale: indennità all'80% e al 30% mese per mese, netto in busta paga e perdita reale sullo stipendio.",
+  "category": "finanza-personale",
+  "tags": ["congedo parentale", "inps", "busta paga", "genitori", "indennità"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "card-stack", "palette": "rosa-cipria", "font": "serif-editoriale" },
+  "business": {
+    "keyword": "quanto si prende con il congedo parentale",
+    "keywords": ["congedo parentale 80 per cento calcolo", "indennità congedo parentale quanto spetta", "congedo parentale 30 per cento stipendio", "congedo parentale quanti mesi spettano"],
+    "intent": "Chi ha appena avuto un figlio, o ne ha uno piccolo, deve decidere quanti mesi stare a casa e vuole sapere adesso quanto gli arriva in busta paga quel mese e quanto perde sullo stipendio pieno, non leggere una circolare INPS.",
+    "target": "Genitori lavoratori dipendenti, 25-45 anni, da telefono, spesso la sera dopo aver messo a letto il bambino.",
+    "competitors": ["Circolari e schede INPS: corrette ma scritte per gli addetti ai lavori, senza un calcolo", "Patronati e CGIL/INCA: guide buone che però rimandano all'appuntamento in sede", "Blog e magazine per genitori (Nostrofiglio, mammawriter): articoli che ripetono le percentuali senza fare il conto", "Calcolatori generici che restituiscono solo l'80% del lordo, ignorando contributi e ratei"],
+    "edge": "È l'unico che dice il numero vero: l'indennità non paga il 9,19% di contributi e la base comprende i ratei, quindi un mese all'80% costa circa 70 euro netti, non 400. Dà il prospetto mese per mese, i limiti di coppia, la soglia dei 14 anni e le detrazioni recuperate a conguaglio.",
+    "monetization": ["adsense", "pro", "support"],
+    "pro": ["Confronto fra due strategie di coppia", "Calendario con le date e riepilogo stampabile"],
+    "affiliate": []
+  }
+}
