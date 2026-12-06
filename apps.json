@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 85,
+  "count": 86,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,53 @@
     ]
   },
   "apps": [
+    {
+      "title": "Ascensore in Condominio",
+      "slug": "2026-12-06-ascensore-in-condominio",
+      "date": "2026-12-06",
+      "description": "Quanto costa installare un ascensore in condominio: impianto, opere murarie, pratiche, detrazione 2026 e la quota di ogni appartamento.",
+      "category": "casa-cucina",
+      "tags": [
+        "ascensore",
+        "condominio",
+        "millesimi",
+        "detrazioni",
+        "preventivo"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "single-column",
+        "palette": "grigio-carta",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa installare un ascensore in condominio",
+        "keywords": [
+          "costo ascensore condominio",
+          "prezzo ascensore 4 piani",
+          "ripartizione spese ascensore millesimi",
+          "ascensore condominio detrazione 2026"
+        ],
+        "intent": "Chi in assemblea si trova davanti un preventivo da cinquantamila euro e vuole sapere adesso se quel numero è plausibile, quanto tocca al suo appartamento e quanto ne recupera con la detrazione.",
+        "target": "Condomini e amministratori di palazzine senza ascensore, 40-70 anni, spesso da telefono la sera prima dell'assemblea.",
+        "edge": "È il solo che somma le quattro voci vere (impianto, opere murarie, accessori, pratiche), dice la verità fiscale del 2026 (il 75% è scaduto il 31/12/2025: vale il 50%/36%) e ripartisce la spesa con il criterio giusto per l'installazione ex novo, l'art. 1123, non l'art. 1124 che tutti citano.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Ripartizione della spesa fra i condomini",
+          "Confronto fune, oleodinamico e piattaforma su 15 anni"
+        ],
+        "affiliate": []
+      },
+      "size": 69628
+    },
     {
       "title": "Congedo Parentale",
       "slug": "2026-12-05-congedo-parentale",
