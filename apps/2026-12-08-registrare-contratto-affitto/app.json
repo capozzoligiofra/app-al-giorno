@@ -1,0 +1,25 @@
+{
+  "title": "Registrare un Contratto di Affitto",
+  "slug": "2026-12-08-registrare-contratto-affitto",
+  "date": "2026-12-08",
+  "description": "Imposta di registro, bollo e quota di proprietario e inquilino: quanto costa davvero registrare un contratto di affitto.",
+  "category": "finanza-personale",
+  "tags": ["affitto", "locazione", "imposte", "registro", "bollo"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "dashboard", "palette": "blu-notte", "font": "serif-editoriale" },
+  "business": {
+    "keyword": "quanto costa registrare un contratto di affitto",
+    "keywords": ["imposta di registro contratto locazione", "calcolo imposta registro affitto", "chi paga la registrazione del contratto di affitto", "imposta di bollo contratto di locazione"],
+    "intent": "Ha appena firmato (o sta per firmare) un contratto di locazione, sa di avere trenta giorni per registrarlo e vuole sapere adesso quanto deve versare e quanto tocca alla controparte.",
+    "target": "Piccoli proprietari che affittano una casa e inquilini che vogliono verificare quanto gli viene chiesto, 25-65 anni, da telefono.",
+    "competitors": ["Agenzia delle Entrate (guida in burocratese, nessun calcolatore del totale)", "miolegale.it e numica.it (calcolatori che si fermano al registro)", "idealista.it e money.it (articoli lunghi senza calcolo)", "agenzie e servizi online che vendono la registrazione senza dire quanto costa l'imposta"],
+    "edge": "Somma i tre pezzi che nessuno somma insieme: registro con minimo e abbattimento del 30%, bollo calcolato sulle facciate E sulle righe, ripartizione a metà fra le parti. Più la scadenza dei trenta giorni, lo sconto reale dell'unica soluzione e i codici F24. Offline, senza registrazione.",
+    "monetization": ["adsense", "pro", "support"],
+    "pro": ["Piano delle annualità e confronto con l'unica soluzione", "Riepilogo stampabile con quote e codici F24"],
+    "affiliate": []
+  }
+}
