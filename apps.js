@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 87,
+  "count": 88,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,70 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Chiudere un Balcone",
+      "slug": "2026-12-09-chiudere-un-balcone",
+      "date": "2026-12-09",
+      "description": "Quanto costa chiudere un balcone: metri quadri di vetro, IVA reale, permesso necessario, detrazione e imposte in più per sempre.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "casa",
+        "veranda",
+        "edilizia",
+        "preventivo"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "wizard",
+        "palette": "rosso-mattone",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa chiudere un balcone",
+        "keywords": [
+          "chiudere balcone con vetrata prezzi",
+          "quanto costa una veranda sul balcone",
+          "chiudere il balcone permessi",
+          "vetrate panoramiche amovibili prezzo al mq"
+        ],
+        "intent": "Chi guarda il balcone d'inverno e pensa che con una vetrata diventerebbe una stanza in più, e vuole sapere adesso quanto costa e se può farlo senza finire nell'abuso edilizio.",
+        "target": "Proprietari di appartamento 35-65 anni, spesso in condominio, che stanno per chiedere il primo preventivo a un serramentista.",
+        "edge": "Conta i metri quadri reali di vetrata, l'IVA vera con la regola dei beni significativi, il titolo edilizio corretto e le maggiori IMU e TARI per sempre. Nessun concorrente somma queste voci, e qui non si chiedono dati personali.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto a dieci anni fra vetrata amovibile, alluminio e PVC",
+          "Stima della nuova rendita catastale con IMU e TARI annue"
+        ],
+        "affiliate": [
+          {
+            "t": "Deumidificatore per ambienti",
+            "q": "deumidificatore ambiente 12 litri"
+          },
+          {
+            "t": "Termometro igrometro digitale",
+            "q": "termometro igrometro digitale ambiente"
+          },
+          {
+            "t": "Tenda a rullo filtrante per vetrate",
+            "q": "tenda a rullo filtrante vetrata"
+          },
+          {
+            "t": "Guarnizioni adesive contro gli spifferi",
+            "q": "guarnizioni adesive spifferi finestre"
+          }
+        ]
+      },
+      "size": 70215
+    },
     {
       "title": "Registrare un Contratto di Affitto",
       "slug": "2026-12-08-registrare-contratto-affitto",
