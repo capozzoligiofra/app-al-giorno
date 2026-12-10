@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 88,
+  "count": 89,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,52 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Si Prende in Malattia",
+      "slug": "2026-12-10-quanto-si-prende-in-malattia",
+      "date": "2026-12-10",
+      "description": "Carenza, 50% e 66,66% dell'INPS, integrazione del contratto: quanto si prende in malattia al netto, giorno per giorno, con i giorni di comporto.",
+      "category": "finanza-personale",
+      "tags": [
+        "malattia",
+        "inps",
+        "busta paga",
+        "comporto"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "split",
+        "palette": "verde-bosco",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto si prende in malattia",
+        "keywords": [
+          "calcolo indennità malattia inps",
+          "chi paga i primi 3 giorni di malattia",
+          "malattia in busta paga quanto si perde",
+          "quanti giorni di malattia paga l'inps"
+        ],
+        "intent": "Chi ha appena ritirato il certificato del medico e vuole sapere subito con quanti soldi tornerà a casa quel mese, senza leggere circolari INPS né prendere appuntamento in un patronato.",
+        "target": "Lavoratori dipendenti privati, 25-60 anni, da telefono, spesso il giorno stesso del certificato.",
+        "edge": "È l'unico che mette insieme le tre cose che decidono la cifra: la scala INPS con carenza e ricaduta, l'integrazione del CCNL impostabile fascia per fascia e il netto reale (indennità INPS esente dal 9,19% di contributi). Niente registrazione, risultato in trenta secondi.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra netto con e senza integrazione del contratto",
+          "Calendario del comporto e giorni residui"
+        ],
+        "affiliate": []
+      },
+      "size": 65252
+    },
     {
       "title": "Chiudere un Balcone",
       "slug": "2026-12-09-chiudere-un-balcone",

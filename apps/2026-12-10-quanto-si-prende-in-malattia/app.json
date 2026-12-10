@@ -1,0 +1,25 @@
+{
+  "title": "Quanto Si Prende in Malattia",
+  "slug": "2026-12-10-quanto-si-prende-in-malattia",
+  "date": "2026-12-10",
+  "description": "Carenza, 50% e 66,66% dell'INPS, integrazione del contratto: quanto si prende in malattia al netto, giorno per giorno, con i giorni di comporto.",
+  "category": "finanza-personale",
+  "tags": ["malattia", "inps", "busta paga", "comporto"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "split", "palette": "verde-bosco", "font": "rounded" },
+  "business": {
+    "keyword": "quanto si prende in malattia",
+    "keywords": ["calcolo indennità malattia inps", "chi paga i primi 3 giorni di malattia", "malattia in busta paga quanto si perde", "quanti giorni di malattia paga l'inps"],
+    "intent": "Chi ha appena ritirato il certificato del medico e vuole sapere subito con quanti soldi tornerà a casa quel mese, senza leggere circolari INPS né prendere appuntamento in un patronato.",
+    "target": "Lavoratori dipendenti privati, 25-60 anni, da telefono, spesso il giorno stesso del certificato.",
+    "competitors": ["Circolari e pagine INPS (spiegano le regole ma non fanno il conto)", "Siti di patronati e studi che invitano a prendere appuntamento", "calcolo.tools e calcolapro (calcolo solo sulla quota INPS, nessuna integrazione CCNL)", "Articoli di blog che rispondono \"dal 50% al 66%\" senza arrivare al netto"],
+    "edge": "È l'unico che mette insieme le tre cose che decidono la cifra: la scala INPS con carenza e ricaduta, l'integrazione del CCNL impostabile fascia per fascia e il netto reale (indennità INPS esente dal 9,19% di contributi). Niente registrazione, risultato in trenta secondi.",
+    "monetization": ["adsense", "pro", "support"],
+    "pro": ["Confronto fra netto con e senza integrazione del contratto", "Calendario del comporto e giorni residui"],
+    "affiliate": []
+  }
+}
