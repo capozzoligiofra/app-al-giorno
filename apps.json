@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 89,
+  "count": 90,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,52 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa un Architetto",
+      "slug": "2026-12-11-quanto-costa-un-architetto",
+      "date": "2026-12-11",
+      "description": "La parcella del tecnico voce per voce: progetto, direzione lavori, pratica edilizia e catasto, con cassa, IVA e detrazione.",
+      "category": "finanza-personale",
+      "tags": [
+        "ristrutturazione",
+        "casa",
+        "parcella",
+        "detrazioni"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "list-detail",
+        "palette": "terracotta",
+        "font": "sans-geometrico"
+      },
+      "business": {
+        "keyword": "quanto costa un architetto",
+        "keywords": [
+          "parcella architetto ristrutturazione",
+          "quanto costa un architetto per ristrutturare casa",
+          "percentuale architetto direzione lavori",
+          "quanto costa il progetto di un architetto"
+        ],
+        "intent": "Chi ha deciso di ristrutturare, ha in mano il preventivo dell'impresa e scopre che prima dei muratori deve pagare un tecnico: vuole sapere quanto, e se il preventivo che gli hanno fatto è alto.",
+        "target": "Proprietari di casa 30-60 anni che stanno per aprire un cantiere, da telefono, spesso mentre confrontano due preventivi.",
+        "edge": "Scompone la parcella nei sette incarichi reali invece di dare una percentuale piatta, usa scaglioni decrescenti senza salti, aggiunge cassa e IVA che tutti dimenticano e mostra il vincolo vero della detrazione: il tetto di 96.000 euro è condiviso con i lavori.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto percentuale e forfait con punto di pareggio",
+          "Preventivo stampabile voce per voce con la detrazione"
+        ],
+        "affiliate": []
+      },
+      "size": 67379
+    },
     {
       "title": "Quanto Si Prende in Malattia",
       "slug": "2026-12-10-quanto-si-prende-in-malattia",
