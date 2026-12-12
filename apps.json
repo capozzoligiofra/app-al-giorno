@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 90,
+  "count": 91,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,54 @@
     ]
   },
   "apps": [
+    {
+      "title": "Costo Partita IVA",
+      "slug": "2026-12-12-costo-partita-iva",
+      "date": "2026-12-12",
+      "description": "Quanto costa aprire una partita IVA e tenerla aperta: apertura una volta sola, costi fissi annui anche a fatturato zero, fatturato minimo.",
+      "category": "finanza-personale",
+      "tags": [
+        "partita iva",
+        "contributi",
+        "inps",
+        "apertura",
+        "forfettario"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "tabs",
+        "palette": "giallo-senape",
+        "font": "mono-tecnico"
+      },
+      "business": {
+        "keyword": "quanto costa aprire una partita iva",
+        "keywords": [
+          "quanto costa una partita iva all'anno",
+          "costi fissi partita iva forfettaria",
+          "quanto costa tenere aperta una partita iva",
+          "quanto si paga di partita iva senza fatturare",
+          "conviene aprire la partita iva"
+        ],
+        "intent": "Chi sta per mettersi in proprio e vuole sapere prima di aprire quanto esce di tasca: una volta sola all'apertura e poi ogni anno, anche nei mesi in cui non fattura niente.",
+        "target": "Freelance alle prime fatture, artigiani e piccoli commercianti che aprono la prima ditta individuale, 22-45 anni, da telefono.",
+        "edge": "Risponde alla domanda che gli altri evitano: quanto paghi anche a fatturato zero. Separa l'apertura (una volta sola) dai costi fissi annui, mette il minimale INPS 2026 al centro e calcola il fatturato minimo sotto il quale ci rimetti.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto gestione separata e artigiani con il pareggio",
+          "Piano di cassa mensile con le scadenze"
+        ],
+        "affiliate": []
+      },
+      "size": 72574
+    },
     {
       "title": "Quanto Costa un Architetto",
       "slug": "2026-12-11-quanto-costa-un-architetto",
