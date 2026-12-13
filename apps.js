@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 91,
+  "count": 92,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,54 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Passaggio di Proprieta",
+      "slug": "2026-12-13-passaggio-di-proprieta",
+      "date": "2026-12-13",
+      "description": "Quanto costa il passaggio di proprieta: 101,20 euro di voci fisse piu l'IPT sui kW, con la maggiorazione della tua provincia.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "auto",
+        "ipt",
+        "burocrazia",
+        "usato",
+        "province"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "sheet",
+        "palette": "nero-neon",
+        "font": "sans-geometrico"
+      },
+      "business": {
+        "keyword": "quanto costa il passaggio di proprieta",
+        "keywords": [
+          "calcolo passaggio di proprieta auto",
+          "costo passaggio di proprieta 2026",
+          "quanto costa il passaggio di proprieta di una moto",
+          "ipt passaggio di proprieta calcolo kw",
+          "passaggio di proprieta quanto costa in agenzia"
+        ],
+        "intent": "Chi ha trovato l'auto usata e scopre che al prezzo pattuito si aggiunge una cifra che nessun annuncio dichiara: vuole il numero esatto, subito, prima di andare in agenzia.",
+        "target": "Chi compra o vende un'auto o una moto usata fra privati, 20-60 anni, quasi sempre da telefono mentre tratta il prezzo.",
+        "edge": "Mette insieme cio che gli altri saltano: la maggiorazione reale di tutte le 107 province, la tariffa sopra i 53 kW calcolata su tutti i kW e i casi che ribaltano il totale (ultratrentennali, legge 104, atto con IVA, agenzia contro sportello). Nessun form, risultato in dieci secondi.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto del costo fra piu province",
+          "Riepilogo stampabile e scadenza dei 60 giorni"
+        ],
+        "affiliate": []
+      },
+      "size": 63727
+    },
     {
       "title": "Costo Partita IVA",
       "slug": "2026-12-12-costo-partita-iva",
