@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 92,
+  "count": 93,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,55 @@
     ]
   },
   "apps": [
+    {
+      "title": "Donare Casa al Figlio",
+      "slug": "2026-12-14-donare-casa-al-figlio",
+      "date": "2026-12-14",
+      "description": "Quanto costa donare una casa al figlio: imposte ipotecaria e catastale, bolli e notaio calcolati sul valore catastale, non sul prezzo di mercato.",
+      "category": "finanza-personale",
+      "tags": [
+        "donazione",
+        "casa",
+        "notaio",
+        "eredita",
+        "imposte"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "single-column",
+        "palette": "grigio-carta",
+        "font": "serif-editoriale"
+      },
+      "business": {
+        "keyword": "quanto costa donare una casa al figlio",
+        "keywords": [
+          "donazione casa ai figli costi",
+          "quanto costa l'atto di donazione dal notaio",
+          "imposta di donazione immobile figlio",
+          "intestare casa al figlio quanto costa",
+          "conviene donare o lasciare in eredita la casa"
+        ],
+        "intent": "Il genitore che vuole intestare la casa al figlio adesso e cerca una cifra prima di telefonare al notaio: vuole sapere quanto paga di imposte e di onorario, e se gli conviene davvero.",
+        "target": "Genitori fra i 55 e i 80 anni e figli adulti che li aiutano a informarsi, quasi sempre da telefono, spesso dopo una discussione in famiglia.",
+        "edge": "Arriva al totale partendo dalla sola rendita catastale e tiene insieme cio che gli altri separano: franchigia da un milione, ipotecaria e catastale con il minimo di 200 euro, riserva di usufrutto e donazioni precedenti. Nessun form da compilare.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra donare, vendere al figlio e lasciare in eredità",
+          "Quote di legittima degli altri eredi",
+          "Riepilogo stampabile per il notaio"
+        ],
+        "affiliate": []
+      },
+      "size": 63946
+    },
     {
       "title": "Passaggio di Proprieta",
       "slug": "2026-12-13-passaggio-di-proprieta",
