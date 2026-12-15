@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 93,
+  "count": 94,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,52 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Si Prende di Cassa Integrazione",
+      "slug": "2026-12-15-cassa-integrazione-quanto-si-prende",
+      "date": "2026-12-15",
+      "description": "L'80% sulle sole ore sospese, il massimale INPS 2026 e la riduzione del 5,84%: quanto si prende davvero di cassa integrazione, al netto.",
+      "category": "finanza-personale",
+      "tags": [
+        "cassa integrazione",
+        "inps",
+        "busta paga",
+        "lavoro"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "wizard",
+        "palette": "viola-elettrico",
+        "font": "mono-tecnico"
+      },
+      "business": {
+        "keyword": "quanto si prende di cassa integrazione",
+        "keywords": [
+          "calcolo cassa integrazione 2026",
+          "massimale cassa integrazione 2026",
+          "cassa integrazione quanto si perde in busta paga",
+          "cassa integrazione a zero ore quanto si prende"
+        ],
+        "intent": "Chi ha appena ricevuto la comunicazione delle ore sospese e vuole sapere stasera, non dopo il patronato, con quanti soldi chiude il mese.",
+        "target": "Lavoratori dipendenti di aziende in difficoltà, 25-60 anni, da telefono, spesso il giorno stesso dell'accordo sindacale.",
+        "edge": "Mette in fila le quattro cose che decidono la cifra: l'80% sulle sole ore sospese e non sullo stipendio, la riduzione del 5,84% che porta la percentuale reale al 75,33%, il massimale orario 2026 con la soglia oltre cui scatta, e il netto (sulla CIG niente contributi 9,19%, solo IRPEF).",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra CIG a zero ore e CIG parziale",
+          "Calendario dei mesi sospesi e totale annuo"
+        ],
+        "affiliate": []
+      },
+      "size": 53526
+    },
     {
       "title": "Donare Casa al Figlio",
       "slug": "2026-12-14-donare-casa-al-figlio",
