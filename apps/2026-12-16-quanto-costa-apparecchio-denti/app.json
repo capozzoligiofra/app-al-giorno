@@ -1,0 +1,74 @@
+{
+  "title": "Quanto Costa l'Apparecchio ai Denti",
+  "slug": "2026-12-16-quanto-costa-apparecchio-denti",
+  "date": "2026-12-16",
+  "description": "Il costo vero di un apparecchio ortodontico: mesi, diagnosi, igiene, contenzione finale e la detrazione del 19% che nessun preventivo calcola.",
+  "category": "finanza-personale",
+  "tags": [
+    "denti",
+    "ortodonzia",
+    "preventivo",
+    "detrazione",
+    "salute"
+  ],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": {
+    "layout": "card-stack",
+    "palette": "verde-menta",
+    "font": "rounded"
+  },
+  "business": {
+    "keyword": "quanto costa l'apparecchio ai denti",
+    "keywords": [
+      "prezzo apparecchio ortodontico adulti",
+      "quanto costa l'apparecchio fisso",
+      "quanto costa invisalign",
+      "apparecchio denti detrazione 730"
+    ],
+    "intent": "Chi ha appena deciso di raddrizzare i denti, o ha un preventivo in mano, e vuole sapere stasera quanto costa davvero prima di tornare in studio a firmare.",
+    "target": "Adulti 25-45 anni che mettono l'apparecchio da grandi e genitori di ragazzi in cura, da telefono, spesso la sera dopo la prima visita.",
+    "competitors": [
+      "Siti delle catene odontoiatriche con il form «richiedi un preventivo gratuito» al posto del prezzo",
+      "money.it e simili: articoli che danno 500-7.000 euro senza separare le voci",
+      "miodottore.it: risposte di dentisti nei forum, cifre singole senza contesto né durata",
+      "Portali che rivendono il contatto alle cliniche"
+    ],
+    "edge": "Separa la quota di applicazione dal costo mensile dei controlli, che è ciò che muove davvero il prezzo, somma le quattro voci tenute fuori dai preventivi (diagnosi, igiene, riparazioni, contenzione) e calcola la detrazione del 19% con franchigia, tracciabilità e capienza IRPEF.",
+    "monetization": [
+      "adsense",
+      "affiliate",
+      "pro",
+      "support"
+    ],
+    "pro": [
+      "Confronto fra tutti i tipi di apparecchio sugli stessi mesi",
+      "Piano di pagamento rateale con la detrazione anno per anno"
+    ],
+    "affiliate": [
+      {
+        "t": "Scovolini interdentali per apparecchio",
+        "q": "scovolini interdentali apparecchio ortodontico"
+      },
+      {
+        "t": "Idropulsore dentale",
+        "q": "idropulsore dentale ortodonzia"
+      },
+      {
+        "t": "Cera ortodontica per attacchi",
+        "q": "cera ortodontica"
+      },
+      {
+        "t": "Spazzolino ortodontico a V",
+        "q": "spazzolino ortodontico setole a v"
+      },
+      {
+        "t": "Custodia per mascherine e retainer",
+        "q": "custodia mascherine ortodontiche"
+      }
+    ]
+  }
+}

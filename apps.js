@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 94,
+  "count": 95,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,75 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa l'Apparecchio ai Denti",
+      "slug": "2026-12-16-quanto-costa-apparecchio-denti",
+      "date": "2026-12-16",
+      "description": "Il costo vero di un apparecchio ortodontico: mesi, diagnosi, igiene, contenzione finale e la detrazione del 19% che nessun preventivo calcola.",
+      "category": "finanza-personale",
+      "tags": [
+        "denti",
+        "ortodonzia",
+        "preventivo",
+        "detrazione",
+        "salute"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "card-stack",
+        "palette": "verde-menta",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto costa l'apparecchio ai denti",
+        "keywords": [
+          "prezzo apparecchio ortodontico adulti",
+          "quanto costa l'apparecchio fisso",
+          "quanto costa invisalign",
+          "apparecchio denti detrazione 730"
+        ],
+        "intent": "Chi ha appena deciso di raddrizzare i denti, o ha un preventivo in mano, e vuole sapere stasera quanto costa davvero prima di tornare in studio a firmare.",
+        "target": "Adulti 25-45 anni che mettono l'apparecchio da grandi e genitori di ragazzi in cura, da telefono, spesso la sera dopo la prima visita.",
+        "edge": "Separa la quota di applicazione dal costo mensile dei controlli, che è ciò che muove davvero il prezzo, somma le quattro voci tenute fuori dai preventivi (diagnosi, igiene, riparazioni, contenzione) e calcola la detrazione del 19% con franchigia, tracciabilità e capienza IRPEF.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra tutti i tipi di apparecchio sugli stessi mesi",
+          "Piano di pagamento rateale con la detrazione anno per anno"
+        ],
+        "affiliate": [
+          {
+            "t": "Scovolini interdentali per apparecchio",
+            "q": "scovolini interdentali apparecchio ortodontico"
+          },
+          {
+            "t": "Idropulsore dentale",
+            "q": "idropulsore dentale ortodonzia"
+          },
+          {
+            "t": "Cera ortodontica per attacchi",
+            "q": "cera ortodontica"
+          },
+          {
+            "t": "Spazzolino ortodontico a V",
+            "q": "spazzolino ortodontico setole a v"
+          },
+          {
+            "t": "Custodia per mascherine e retainer",
+            "q": "custodia mascherine ortodontiche"
+          }
+        ]
+      },
+      "size": 51283
+    },
     {
       "title": "Quanto Si Prende di Cassa Integrazione",
       "slug": "2026-12-15-cassa-integrazione-quanto-si-prende",
