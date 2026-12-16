@@ -1,587 +1,587 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "generated": "2026-12-16",
  "source": "MIMIT – Osservaprezzi carburanti, prezzi self service comunicati dai gestori (open data)",
  "note": "Medie aritmetiche dei prezzi self service comunicati; €/litro (metano €/kg).",
- "stations": 40527,
+ "stations": 40535,
  "italia": {
-  "benzina": 1.883,
-  "diesel": 2.157,
+  "benzina": 1.88,
+  "diesel": 2.149,
   "metano": 2.102,
   "gpl": 0.835
  },
  "regioni": {
   "Abruzzo": {
-   "benzina": 1.89,
-   "diesel": 2.162,
+   "benzina": 1.888,
+   "diesel": 2.157,
    "gpl": 0.874
   },
   "Basilicata": {
-   "benzina": 1.909,
-   "diesel": 2.172,
-   "gpl": 0.84
+   "benzina": 1.907,
+   "diesel": 2.162,
+   "gpl": 0.86
   },
   "Calabria": {
-   "benzina": 1.891,
-   "diesel": 2.167,
+   "benzina": 1.888,
+   "diesel": 2.16,
    "gpl": 0.839
   },
   "Campania": {
-   "benzina": 1.88,
-   "diesel": 2.147,
+   "benzina": 1.876,
+   "diesel": 2.14,
    "metano": 2.021,
-   "gpl": 0.816
+   "gpl": 0.813
   },
   "Emilia-Romagna": {
-   "benzina": 1.88,
-   "diesel": 2.159,
-   "gpl": 0.841,
+   "benzina": 1.877,
+   "diesel": 2.151,
+   "gpl": 0.838,
    "metano": 2.081
   },
   "Friuli-Venezia Giulia": {
-   "benzina": 1.888,
-   "diesel": 2.168,
+   "benzina": 1.886,
+   "diesel": 2.161,
    "gpl": 0.811
   },
   "Lazio": {
-   "benzina": 1.887,
-   "diesel": 2.156,
+   "benzina": 1.884,
+   "diesel": 2.149,
    "gpl": 0.824,
    "metano": 2.122
   },
   "Liguria": {
-   "benzina": 1.884,
-   "diesel": 2.157
+   "benzina": 1.88,
+   "diesel": 2.15
   },
   "Lombardia": {
-   "benzina": 1.873,
-   "diesel": 2.152,
+   "benzina": 1.87,
+   "diesel": 2.143,
    "metano": 1.985,
    "gpl": 0.822
   },
   "Marche": {
-   "benzina": 1.884,
-   "diesel": 2.155,
+   "benzina": 1.881,
+   "diesel": 2.15,
    "metano": 2.119
   },
   "Molise": {
-   "benzina": 1.903,
-   "diesel": 2.174
+   "benzina": 1.902,
+   "diesel": 2.168
   },
   "Piemonte": {
-   "benzina": 1.879,
-   "diesel": 2.156,
+   "benzina": 1.875,
+   "diesel": 2.149,
    "metano": 2.132,
-   "gpl": 0.811
+   "gpl": 0.818
   },
   "Puglia": {
-   "benzina": 1.889,
-   "diesel": 2.155,
+   "benzina": 1.886,
+   "diesel": 2.148,
    "gpl": 0.792
   },
   "Sardegna": {
-   "benzina": 1.891,
-   "diesel": 2.165
+   "benzina": 1.888,
+   "diesel": 2.157
   },
   "Sicilia": {
-   "benzina": 1.888,
-   "diesel": 2.157,
+   "benzina": 1.885,
+   "diesel": 2.152,
    "gpl": 0.844
   },
   "Toscana": {
-   "benzina": 1.886,
-   "diesel": 2.16,
+   "benzina": 1.884,
+   "diesel": 2.152,
    "metano": 2.074,
    "gpl": 0.843
   },
   "Trentino-Alto Adige (Bolzano)": {
-   "benzina": 1.899,
-   "diesel": 2.177,
+   "benzina": 1.895,
+   "diesel": 2.169,
    "gpl": 0.896
   },
   "Trentino-Alto Adige (Trento)": {
-   "benzina": 1.882,
-   "diesel": 2.162
+   "benzina": 1.88,
+   "diesel": 2.156
   },
   "Umbria": {
-   "benzina": 1.895,
-   "diesel": 2.164,
+   "benzina": 1.892,
+   "diesel": 2.157,
    "metano": 2.125
   },
   "Valle d'Aosta": {
-   "benzina": 1.897,
-   "diesel": 2.171
+   "benzina": 1.893,
+   "diesel": 2.164
   },
   "Veneto": {
-   "benzina": 1.874,
-   "diesel": 2.152,
-   "gpl": 0.851,
+   "benzina": 1.871,
+   "diesel": 2.145,
+   "gpl": 0.85,
    "metano": 2.211
   }
  },
  "province": {
   "AG": {
-   "benzina": 1.903,
-   "diesel": 2.171,
+   "benzina": 1.9,
+   "diesel": 2.164,
    "gpl": 0.869
   },
   "AL": {
-   "benzina": 1.873,
-   "diesel": 2.15,
+   "benzina": 1.87,
+   "diesel": 2.143,
    "gpl": 0.848
   },
   "AN": {
-   "benzina": 1.88,
-   "diesel": 2.152
+   "benzina": 1.877,
+   "diesel": 2.147
   },
   "AO": {
-   "benzina": 1.897,
-   "diesel": 2.171
-  },
-  "AP": {
    "benzina": 1.893,
-   "diesel": 2.161
-  },
-  "AQ": {
-   "benzina": 1.899,
    "diesel": 2.164
   },
-  "AR": {
-   "benzina": 1.889,
-   "diesel": 2.166
+  "AP": {
+   "benzina": 1.89,
+   "diesel": 2.155
   },
-  "AT": {
-   "benzina": 1.865,
-   "diesel": 2.14
-  },
-  "AV": {
-   "benzina": 1.908,
+  "AQ": {
+   "benzina": 1.896,
    "diesel": 2.158
   },
+  "AR": {
+   "benzina": 1.887,
+   "diesel": 2.157
+  },
+  "AT": {
+   "benzina": 1.858,
+   "diesel": 2.13
+  },
+  "AV": {
+   "benzina": 1.902,
+   "diesel": 2.153
+  },
   "BA": {
-   "benzina": 1.883,
-   "diesel": 2.148,
+   "benzina": 1.88,
+   "diesel": 2.142,
    "gpl": 0.776
   },
   "BG": {
-   "benzina": 1.871,
-   "diesel": 2.153,
+   "benzina": 1.868,
+   "diesel": 2.144,
    "metano": 2.017
   },
   "BI": {
-   "benzina": 1.88,
-   "diesel": 2.155
+   "benzina": 1.877,
+   "diesel": 2.146
   },
   "BL": {
-   "benzina": 1.881,
-   "diesel": 2.157
+   "benzina": 1.878,
+   "diesel": 2.15
   },
   "BN": {
-   "benzina": 1.899,
-   "diesel": 2.162
+   "benzina": 1.895,
+   "diesel": 2.156
   },
   "BO": {
-   "benzina": 1.876,
-   "diesel": 2.156,
+   "benzina": 1.873,
+   "diesel": 2.147,
    "metano": 2.033
   },
   "BR": {
-   "benzina": 1.891,
-   "diesel": 2.144
+   "benzina": 1.889,
+   "diesel": 2.137
   },
   "BS": {
-   "benzina": 1.879,
-   "diesel": 2.156
+   "benzina": 1.877,
+   "diesel": 2.148
   },
   "BT": {
-   "benzina": 1.866,
-   "diesel": 2.138
+   "benzina": 1.859,
+   "diesel": 2.127
   },
   "BZ": {
-   "benzina": 1.899,
-   "diesel": 2.177,
+   "benzina": 1.895,
+   "diesel": 2.169,
    "gpl": 0.896
   },
   "CA": {
-   "benzina": 1.874,
-   "diesel": 2.148
+   "benzina": 1.869,
+   "diesel": 2.137
   },
   "CB": {
-   "benzina": 1.901,
-   "diesel": 2.18
+   "benzina": 1.899,
+   "diesel": 2.173
   },
   "CE": {
-   "benzina": 1.875,
-   "diesel": 2.138,
-   "gpl": 0.791
+   "benzina": 1.871,
+   "diesel": 2.131,
+   "gpl": 0.783
   },
   "CH": {
-   "benzina": 1.893,
-   "diesel": 2.164,
+   "benzina": 1.891,
+   "diesel": 2.16,
    "gpl": 0.912
   },
   "CL": {
-   "benzina": 1.889,
-   "diesel": 2.158
+   "benzina": 1.887,
+   "diesel": 2.152
   },
   "CN": {
-   "benzina": 1.886,
-   "diesel": 2.161,
+   "benzina": 1.881,
+   "diesel": 2.154,
    "gpl": 0.828
   },
   "CO": {
-   "benzina": 1.865,
-   "diesel": 2.153
+   "benzina": 1.862,
+   "diesel": 2.146
   },
   "CR": {
-   "benzina": 1.87,
-   "diesel": 2.145
+   "benzina": 1.866,
+   "diesel": 2.135
   },
   "CS": {
-   "benzina": 1.89,
-   "diesel": 2.168,
+   "benzina": 1.888,
+   "diesel": 2.161,
    "gpl": 0.825
   },
   "CT": {
-   "benzina": 1.88,
-   "diesel": 2.145,
+   "benzina": 1.876,
+   "diesel": 2.139,
    "gpl": 0.92
   },
   "CZ": {
-   "benzina": 1.893,
-   "diesel": 2.166
+   "benzina": 1.887,
+   "diesel": 2.159
   },
   "EN": {
-   "benzina": 1.889,
-   "diesel": 2.153
+   "benzina": 1.884,
+   "diesel": 2.145
   },
   "FC": {
-   "benzina": 1.874,
-   "diesel": 2.156
+   "benzina": 1.869,
+   "diesel": 2.146
   },
   "FE": {
-   "benzina": 1.887,
-   "diesel": 2.16,
+   "benzina": 1.883,
+   "diesel": 2.154,
    "metano": 1.874
   },
   "FG": {
-   "benzina": 1.901,
-   "diesel": 2.17,
+   "benzina": 1.898,
+   "diesel": 2.164,
    "gpl": 0.816
   },
   "FI": {
-   "benzina": 1.879,
-   "diesel": 2.153
+   "benzina": 1.878,
+   "diesel": 2.146
   },
   "FM": {
-   "benzina": 1.884,
-   "diesel": 2.163
+   "benzina": 1.881,
+   "diesel": 2.158
   },
   "FR": {
-   "benzina": 1.891,
-   "diesel": 2.158
+   "benzina": 1.888,
+   "diesel": 2.153
   },
   "GE": {
-   "benzina": 1.88,
-   "diesel": 2.156
-  },
-  "GO": {
-   "benzina": 1.875,
-   "diesel": 2.162
-  },
-  "GR": {
-   "benzina": 1.894,
-   "diesel": 2.158
-  },
-  "IM": {
-   "benzina": 1.889,
-   "diesel": 2.162
-  },
-  "IS": {
-   "benzina": 1.909,
-   "diesel": 2.16
-  },
-  "KR": {
-   "benzina": 1.892,
-   "diesel": 2.181
-  },
-  "LC": {
-   "benzina": 1.868,
-   "diesel": 2.154
-  },
-  "LE": {
-   "benzina": 1.895,
-   "diesel": 2.161
-  },
-  "LI": {
-   "benzina": 1.9,
-   "diesel": 2.165
-  },
-  "LO": {
-   "benzina": 1.87,
+   "benzina": 1.877,
    "diesel": 2.148
   },
+  "GO": {
+   "benzina": 1.874,
+   "diesel": 2.154
+  },
+  "GR": {
+   "benzina": 1.892,
+   "diesel": 2.15
+  },
+  "IM": {
+   "benzina": 1.887,
+   "diesel": 2.157
+  },
+  "IS": {
+   "benzina": 1.908,
+   "diesel": 2.156
+  },
+  "KR": {
+   "benzina": 1.891,
+   "diesel": 2.169
+  },
+  "LC": {
+   "benzina": 1.863,
+   "diesel": 2.141
+  },
+  "LE": {
+   "benzina": 1.892,
+   "diesel": 2.155
+  },
+  "LI": {
+   "benzina": 1.898,
+   "diesel": 2.158
+  },
+  "LO": {
+   "benzina": 1.862,
+   "diesel": 2.138
+  },
   "LT": {
-   "benzina": 1.886,
-   "diesel": 2.159,
+   "benzina": 1.882,
+   "diesel": 2.15,
    "gpl": 0.824
   },
   "LU": {
-   "benzina": 1.885,
-   "diesel": 2.16
+   "benzina": 1.882,
+   "diesel": 2.152
   },
   "MB": {
-   "benzina": 1.869,
-   "diesel": 2.149
+   "benzina": 1.863,
+   "diesel": 2.14
   },
   "MC": {
-   "benzina": 1.888,
-   "diesel": 2.157
+   "benzina": 1.885,
+   "diesel": 2.152
   },
   "ME": {
-   "benzina": 1.902,
-   "diesel": 2.172
+   "benzina": 1.901,
+   "diesel": 2.168
   },
   "MI": {
-   "benzina": 1.875,
-   "diesel": 2.155,
+   "benzina": 1.872,
+   "diesel": 2.145,
    "metano": 2.091
   },
   "MN": {
-   "benzina": 1.874,
-   "diesel": 2.156
+   "benzina": 1.871,
+   "diesel": 2.15
   },
   "MO": {
-   "benzina": 1.88,
-   "diesel": 2.158,
+   "benzina": 1.876,
+   "diesel": 2.15,
    "metano": 2.192
   },
   "MS": {
-   "benzina": 1.886,
-   "diesel": 2.166
+   "benzina": 1.884,
+   "diesel": 2.16
   },
   "MT": {
-   "benzina": 1.898,
-   "diesel": 2.165
+   "benzina": 1.896,
+   "diesel": 2.155
   },
   "NA": {
-   "benzina": 1.865,
-   "diesel": 2.137,
+   "benzina": 1.862,
+   "diesel": 2.128,
    "gpl": 0.808
   },
   "NO": {
-   "benzina": 1.88,
-   "diesel": 2.157
+   "benzina": 1.877,
+   "diesel": 2.148
   },
   "NU": {
-   "benzina": 1.913,
-   "diesel": 2.188
+   "benzina": 1.911,
+   "diesel": 2.182
   },
   "OR": {
-   "benzina": 1.889,
-   "diesel": 2.16
+   "benzina": 1.885,
+   "diesel": 2.151
   },
   "PA": {
-   "benzina": 1.881,
-   "diesel": 2.156,
+   "benzina": 1.878,
+   "diesel": 2.15,
    "gpl": 0.778
   },
   "PC": {
-   "benzina": 1.875,
-   "diesel": 2.156
+   "benzina": 1.873,
+   "diesel": 2.146
   },
   "PD": {
-   "benzina": 1.864,
-   "diesel": 2.145
+   "benzina": 1.86,
+   "diesel": 2.136
   },
   "PE": {
-   "benzina": 1.878,
-   "diesel": 2.157
+   "benzina": 1.875,
+   "diesel": 2.151
   },
   "PG": {
-   "benzina": 1.896,
-   "diesel": 2.163,
+   "benzina": 1.892,
+   "diesel": 2.156,
    "metano": 2.125
   },
   "PI": {
-   "benzina": 1.879,
-   "diesel": 2.154
+   "benzina": 1.876,
+   "diesel": 2.144
   },
   "PN": {
-   "benzina": 1.886,
-   "diesel": 2.165,
+   "benzina": 1.884,
+   "diesel": 2.157,
    "gpl": 0.832
   },
   "PO": {
-   "benzina": 1.887,
-   "diesel": 2.164
+   "benzina": 1.882,
+   "diesel": 2.15
   },
   "PR": {
-   "benzina": 1.893,
-   "diesel": 2.168
+   "benzina": 1.89,
+   "diesel": 2.161
   },
   "PT": {
-   "benzina": 1.886,
-   "diesel": 2.164
-  },
-  "PU": {
-   "benzina": 1.882,
-   "diesel": 2.151
-  },
-  "PV": {
-   "benzina": 1.88,
+   "benzina": 1.883,
    "diesel": 2.156
   },
+  "PU": {
+   "benzina": 1.879,
+   "diesel": 2.145
+  },
+  "PV": {
+   "benzina": 1.877,
+   "diesel": 2.148
+  },
   "PZ": {
-   "benzina": 1.914,
-   "diesel": 2.175,
-   "gpl": 0.84
+   "benzina": 1.913,
+   "diesel": 2.166,
+   "gpl": 0.86
   },
   "RA": {
-   "benzina": 1.876,
-   "diesel": 2.158
+   "benzina": 1.872,
+   "diesel": 2.149
   },
   "RC": {
-   "benzina": 1.89,
-   "diesel": 2.166
+   "benzina": 1.887,
+   "diesel": 2.158
   },
   "RE": {
-   "benzina": 1.882,
-   "diesel": 2.16,
+   "benzina": 1.878,
+   "diesel": 2.152,
    "metano": 2.263
   },
   "RG": {
-   "benzina": 1.884,
-   "diesel": 2.157,
+   "benzina": 1.881,
+   "diesel": 2.15,
    "gpl": 0.786
   },
   "RI": {
-   "benzina": 1.914,
-   "diesel": 2.167
+   "benzina": 1.912,
+   "diesel": 2.162
   },
   "RM": {
-   "benzina": 1.884,
-   "diesel": 2.153,
+   "benzina": 1.881,
+   "diesel": 2.146,
    "gpl": 0.842
   },
   "RN": {
-   "benzina": 1.882,
-   "diesel": 2.162,
+   "benzina": 1.879,
+   "diesel": 2.153,
    "metano": 2.102
   },
   "RO": {
-   "benzina": 1.874,
-   "diesel": 2.151
+   "benzina": 1.87,
+   "diesel": 2.145
   },
   "SA": {
-   "benzina": 1.891,
-   "diesel": 2.163,
-   "gpl": 0.851
+   "benzina": 1.888,
+   "diesel": 2.155,
+   "gpl": 0.844
   },
   "SI": {
-   "benzina": 1.892,
-   "diesel": 2.167
+   "benzina": 1.891,
+   "diesel": 2.159
   },
   "SO": {
-   "benzina": 1.812,
-   "diesel": 2.039
+   "benzina": 1.809,
+   "diesel": 2.022
   },
   "SP": {
-   "benzina": 1.882,
-   "diesel": 2.156
+   "benzina": 1.879,
+   "diesel": 2.149
   },
   "SR": {
-   "benzina": 1.887,
-   "diesel": 2.155
+   "benzina": 1.886,
+   "diesel": 2.149
   },
   "SS": {
-   "benzina": 1.896,
-   "diesel": 2.169
-  },
-  "SU": {
-   "benzina": 1.887,
-   "diesel": 2.164
-  },
-  "SV": {
-   "benzina": 1.887,
-   "diesel": 2.157
-  },
-  "TA": {
-   "benzina": 1.888,
-   "diesel": 2.155
-  },
-  "TE": {
-   "benzina": 1.889,
+   "benzina": 1.894,
    "diesel": 2.163
   },
+  "SU": {
+   "benzina": 1.884,
+   "diesel": 2.157
+  },
+  "SV": {
+   "benzina": 1.884,
+   "diesel": 2.15
+  },
+  "TA": {
+   "benzina": 1.886,
+   "diesel": 2.147
+  },
+  "TE": {
+   "benzina": 1.885,
+   "diesel": 2.156
+  },
   "TN": {
-   "benzina": 1.882,
-   "diesel": 2.162
+   "benzina": 1.88,
+   "diesel": 2.156
   },
   "TO": {
-   "benzina": 1.879,
-   "diesel": 2.157,
+   "benzina": 1.875,
+   "diesel": 2.15,
    "metano": 2.143,
-   "gpl": 0.798
+   "gpl": 0.8
   },
   "TP": {
-   "benzina": 1.893,
-   "diesel": 2.165,
+   "benzina": 1.891,
+   "diesel": 2.162,
    "gpl": 0.866
   },
   "TR": {
-   "benzina": 1.894,
-   "diesel": 2.166
+   "benzina": 1.891,
+   "diesel": 2.159
   },
   "TS": {
-   "benzina": 1.912,
-   "diesel": 2.204
+   "benzina": 1.911,
+   "diesel": 2.195
   },
   "TV": {
-   "benzina": 1.871,
-   "diesel": 2.152,
+   "benzina": 1.868,
+   "diesel": 2.144,
    "gpl": 0.848,
    "metano": 2.174
   },
   "UD": {
-   "benzina": 1.887,
-   "diesel": 2.166
+   "benzina": 1.885,
+   "diesel": 2.16
   },
   "VA": {
-   "benzina": 1.879,
-   "diesel": 2.156
+   "benzina": 1.876,
+   "diesel": 2.148
   },
   "VB": {
-   "benzina": 1.901,
-   "diesel": 2.176
+   "benzina": 1.897,
+   "diesel": 2.167
   },
   "VC": {
    "benzina": 1.874,
-   "diesel": 2.157
+   "diesel": 2.152
   },
   "VE": {
-   "benzina": 1.873,
-   "diesel": 2.148,
-   "gpl": 0.852
+   "benzina": 1.872,
+   "diesel": 2.143,
+   "gpl": 0.849
   },
   "VI": {
-   "benzina": 1.879,
-   "diesel": 2.158,
+   "benzina": 1.877,
+   "diesel": 2.15,
    "gpl": 0.855
   },
   "VR": {
-   "benzina": 1.878,
-   "diesel": 2.155,
+   "benzina": 1.875,
+   "diesel": 2.148,
    "metano": 2.259,
    "gpl": 0.854
   },
   "VT": {
-   "benzina": 1.895,
-   "diesel": 2.165
+   "benzina": 1.892,
+   "diesel": 2.159
   },
   "VV": {
-   "benzina": 1.89,
-   "diesel": 2.163
+   "benzina": 1.887,
+   "diesel": 2.157
   }
  },
  "regioneDiProvincia": {
