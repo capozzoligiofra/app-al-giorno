@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 95,
+  "count": 96,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,68 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Fare Testamento",
+      "slug": "2026-12-17-quanto-costa-fare-testamento",
+      "date": "2026-12-17",
+      "description": "Costo del testamento olografo, pubblico e segreto: quanto paghi oggi, quanto pagheranno gli eredi e di quanto puoi disporre.",
+      "category": "finanza-personale",
+      "tags": [
+        "testamento",
+        "eredita",
+        "notaio",
+        "legittima",
+        "successione"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "dashboard",
+        "palette": "blu-notte",
+        "font": "serif-editoriale"
+      },
+      "business": {
+        "keyword": "quanto costa fare testamento",
+        "keywords": [
+          "quanto costa fare testamento dal notaio",
+          "costo testamento olografo",
+          "testamento pubblico quanto costa",
+          "calcolo quota legittima",
+          "quota disponibile testamento"
+        ],
+        "intent": "Chi ha capito che senza testamento la casa va divisa per legge e vuole sapere subito quanto costa metterlo nero su bianco, prima di telefonare a uno studio notarile.",
+        "target": "Over 50 con una casa e dei figli, vedovi, conviventi senza matrimonio, genitori con figli di unioni diverse. Da telefono, spesso la sera.",
+        "edge": "Separa il costo di oggi da quello che pagheranno gli eredi, cosa che nessun articolo fa, e nella stessa pagina dice se il testamento che hai in mente regge: calcola la quota disponibile e avvisa quando il lascito lede la legittima.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra olografo, pubblico e donazione in vita",
+          "Scheda riepilogativa da stampare o copiare"
+        ],
+        "affiliate": [
+          {
+            "t": "Codice Civile aggiornato",
+            "q": "codice civile 2026 edizione aggiornata"
+          },
+          {
+            "t": "Cassetta portavalori ignifuga",
+            "q": "cassetta di sicurezza ignifuga documenti"
+          },
+          {
+            "t": "Raccoglitore per documenti importanti",
+            "q": "raccoglitore documenti importanti archivio casa"
+          }
+        ]
+      },
+      "size": 67878
+    },
     {
       "title": "Quanto Costa l'Apparecchio ai Denti",
       "slug": "2026-12-16-quanto-costa-apparecchio-denti",
