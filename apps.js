@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 96,
+  "count": 97,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,68 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Aprire una SRL",
+      "slug": "2026-12-18-quanto-costa-aprire-una-srl",
+      "date": "2026-12-18",
+      "description": "Notaio, imposte, capitale e costi di ogni anno di una SRL, con il punto in cui conviene davvero rispetto alla ditta individuale.",
+      "category": "finanza-personale",
+      "tags": [
+        "srl",
+        "impresa",
+        "tasse",
+        "notaio",
+        "partita iva"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "tabs",
+        "palette": "rosso-mattone",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa aprire una srl",
+        "keywords": [
+          "quanto costa aprire una srl semplificata",
+          "costi annuali srl",
+          "conviene aprire una srl o ditta individuale",
+          "quanto costa il notaio per aprire una srl",
+          "capitale sociale minimo srl"
+        ],
+        "intent": "Chi ha una ditta individuale che inizia a fatturare sul serio, o due soci che stanno per partire insieme, e vuole sapere prima di telefonare al notaio quanto esce il primo giorno e quanto ogni anno.",
+        "target": "Artigiani e professionisti sopra gli 85.000 euro di ricavi, soci che avviano un'attivita insieme, chi ha paura di rispondere con il patrimonio personale. Da telefono, spesso la sera.",
+        "edge": "Separa le tre cose che nessuno separa: l'apertura una volta sola, il costo di ogni anno che segue, e il capitale sociale che non e un costo ma va versato. E dice da quale utile in poi la SRL costa meno della ditta individuale, con il punto di pareggio calcolato sui tuoi numeri.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra SRL, SRLS, forfettario e ditta ordinaria",
+          "Piano di cassa dei primi 24 mesi con le scadenze"
+        ],
+        "affiliate": [
+          {
+            "t": "Libro delle decisioni dei soci",
+            "q": "libro decisioni soci srl registro numerato"
+          },
+          {
+            "t": "Codice civile aggiornato",
+            "q": "codice civile 2026 edizione aggiornata"
+          },
+          {
+            "t": "Timbro personalizzato per la societa",
+            "q": "timbro autoinchiostrante personalizzato azienda"
+          }
+        ]
+      },
+      "size": 69907
+    },
     {
       "title": "Quanto Costa Fare Testamento",
       "slug": "2026-12-17-quanto-costa-fare-testamento",
