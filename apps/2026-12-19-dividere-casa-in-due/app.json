@@ -1,0 +1,29 @@
+{
+  "title": "Dividere Casa in Due",
+  "slug": "2026-12-19-dividere-casa-in-due",
+  "date": "2026-12-19",
+  "description": "Calcola quanto costa dividere una casa in due appartamenti: tecnico e pratiche, opere e impianti, IMU e TARI in più, e in quanti anni rientri.",
+  "category": "casa-cucina",
+  "tags": ["frazionamento", "casa", "ristrutturazione", "affitto"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "split", "palette": "arancio-caldo", "font": "sans-geometrico" },
+  "business": {
+    "keyword": "quanto costa dividere una casa in due appartamenti",
+    "keywords": ["frazionamento appartamento costi", "dividere casa in due unità abitative", "quanto costa frazionare un appartamento", "frazionamento immobiliare quanto costa"],
+    "intent": "Chi si ritrova una casa troppo grande, per eredità o perché i figli se ne sono andati, e vuole sapere prima di chiamare il tecnico quanto costa ricavarne un secondo appartamento e in quanti anni l'affitto ripaga i lavori.",
+    "target": "Proprietari 45-70 anni di case grandi in città, eredi, genitori che vogliono dare un'unità a un figlio.",
+    "competitors": ["Siti di imprese edili con form 'sopralluogo gratuito'", "Articoli di idealista e cosedicasa che rispondono 'dipende dai lavori'", "Forum e preventivatori generici tipo Habitissimo che rivendono il contatto"],
+    "edge": "Separa i tre blocchi che nessuno separa (professionisti e burocrazia, opere e impianti, IMU e TARI dopo), calcola il tempo di rientro con l'affitto e fa verificare i requisiti minimi di altezza, superficie e finestre prima di spendere un euro dal tecnico. Nessun form, nessun contatto rivenduto.",
+    "monetization": ["adsense", "affiliate", "pro", "support"],
+    "pro": ["Confronto fra frazionare, affittare intera e vendere la seconda unità", "Verifica dei requisiti minimi stanza per stanza"],
+    "affiliate": [
+      { "t": "Metro laser per misurare le stanze", "q": "metro laser distanziometro 40 metri" },
+      { "t": "Pannelli fonoisolanti per la parete divisoria", "q": "pannelli fonoisolanti parete cartongesso" },
+      { "t": "Porta blindata classe 3", "q": "porta blindata classe 3 ingresso appartamento" }
+    ]
+  }
+}
