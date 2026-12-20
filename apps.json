@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 98,
+  "count": 99,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,67 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Vivere da Soli",
+      "slug": "2026-12-20-quanto-costa-vivere-da-soli",
+      "date": "2026-12-20",
+      "description": "Calcola quanto costa vivere da soli: affitto, bollette, spesa, le voci annuali dimenticate e il netto minimo che ti serve per farcela.",
+      "category": "finanza-personale",
+      "tags": [
+        "affitto",
+        "budget",
+        "spese",
+        "single",
+        "casa"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "wizard",
+        "palette": "azzurro-cielo",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto costa vivere da soli",
+        "keywords": [
+          "quanto costa andare a vivere da soli",
+          "quanto stipendio serve per vivere da soli",
+          "spese mensili per vivere da soli",
+          "budget per vivere da soli"
+        ],
+        "intent": "Chi sta per firmare il primo contratto di affitto, o dopo una separazione deve capire se con un solo stipendio ce la fa, e vuole una cifra vera prima di impegnarsi per quattro anni.",
+        "target": "25-40 anni che escono di casa o tornano single, e genitori che aiutano un figlio a fare il conto. Quasi sempre da telefono.",
+        "edge": "Separa i tre blocchi che nessun articolo separa: le fisse, le variabili e le spese annuali che fanno saltare il budget. Poi dice il netto minimo, l'incidenza dell'affitto sul reddito e quanto serve in banca prima di firmare. Nessuna registrazione, risultato in due minuti.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra da solo, in coabitazione e in famiglia",
+          "Budget dei primi dodici mesi"
+        ],
+        "affiliate": [
+          {
+            "t": "Kit di pentole per monolocale",
+            "q": "set pentole cucina 7 pezzi induzione"
+          },
+          {
+            "t": "Aspirapolvere senza filo compatto",
+            "q": "aspirapolvere senza filo compatto casa piccola"
+          },
+          {
+            "t": "Scatole e sacchi per il trasloco",
+            "q": "scatole trasloco robuste set"
+          }
+        ]
+      },
+      "size": 61249
+    },
     {
       "title": "Dividere Casa in Due",
       "slug": "2026-12-19-dividere-casa-in-due",
