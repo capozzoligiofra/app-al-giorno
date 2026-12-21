@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 99,
+  "count": 100,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,68 @@
     ]
   },
   "apps": [
+    {
+      "title": "Assicurazione Neopatentati",
+      "slug": "2026-12-21-assicurazione-neopatentati",
+      "date": "2026-12-21",
+      "description": "Calcola il premio RC di un neopatentato: provincia, classe di merito, legge Bersani, eta, auto, garanzie e imposte, voce per voce.",
+      "category": "finanza-personale",
+      "tags": [
+        "assicurazione",
+        "auto",
+        "neopatentati",
+        "rc auto",
+        "bersani"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "list-detail",
+        "palette": "giallo-senape",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa l'assicurazione auto per neopatentati",
+        "keywords": [
+          "assicurazione neopatentati quanto costa",
+          "rc auto neopatentati prezzo",
+          "legge bersani neopatentati",
+          "classe di merito 14 quanto costa"
+        ],
+        "intent": "Chi ha appena preso la patente, o il genitore che gli compra la prima auto, e vuole una cifra prima di chiamare un'agenzia o lasciare il numero a un comparatore.",
+        "target": "Ragazzi fra i 18 e i 24 anni e genitori fra i 45 e i 60. Quasi sempre da telefono, spesso seduti in concessionaria.",
+        "edge": "Nessun dato personale, nessuna targa, nessun telefono. Separa i cinque fattori che decidono il premio e mostra quanto pesa ognuno, imposte provinciali comprese. Soprattutto risponde alla domanda vera: conviene intestare l'auto al genitore o al figlio con la legge Bersani, con il conto a sei anni.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra le tre strade",
+          "Simulazione di un sinistro con colpa",
+          "Scheda del preventivo da salvare"
+        ],
+        "affiliate": [
+          {
+            "t": "Adesivo P per neopatentati omologato",
+            "q": "adesivo P neopatentati magnetico omologato"
+          },
+          {
+            "t": "Dashcam full HD per auto",
+            "q": "dashcam auto full hd grandangolo"
+          },
+          {
+            "t": "Kit triangolo e gilet omologato",
+            "q": "kit triangolo gilet alta visibilita omologato auto"
+          }
+        ]
+      },
+      "size": 72269
+    },
     {
       "title": "Quanto Costa Vivere da Soli",
       "slug": "2026-12-20-quanto-costa-vivere-da-soli",
