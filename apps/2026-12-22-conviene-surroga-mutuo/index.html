@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conviene la surroga del mutuo? Calcolo del risparmio</title>
+<meta name="description" content="Conviene la surroga del mutuo? Inserisci capitale residuo, rate che mancano e i due tassi: rata nuova, risparmio al mese e totale, interessi e pareggio.">
+<link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-22-conviene-surroga-mutuo/">
+<meta name="theme-color" content="#eef3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1410" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Conviene la surroga del mutuo? Calcolo del risparmio">
+<meta property="og:description" content="Capitale residuo, rate che mancano, tasso vecchio e tasso nuovo: quanto scende la rata e quanti interessi eviti davvero. Senza lasciare il numero di telefono.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-22-conviene-surroga-mutuo/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Conviene la Surroga del Mutuo",
+  "description": "Calcolatore della convenienza della surroga del mutuo. Dal capitale residuo, dalle rate che mancano e dalla differenza fra il TAN attuale e quello offerto dalla nuova banca ricava la rata nuova, il risparmio mensile, gli interessi residui prima e dopo e il risparmio totale sulle rate che restano. Gestisce il cambio di durata, che e la trappola principale (rata piu bassa ma piu interessi), i costi una tantum con il tempo di pareggio, il confronto affiancato fra restare e due offerte diverse, il piano di ammortamento residuo anno per anno e la simulazione di un rialzo del tasso variabile con il punto di indifferenza.",
+  "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-22-conviene-surroga-mutuo/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quando conviene la surroga del mutuo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Conviene quando il nuovo TAN e piu basso di almeno mezzo punto e quando mancano ancora molti anni. Su 148.000 euro di capitale residuo e 23 anni di rate, passare dal 4,30 al 2,95 per cento fa scendere la rata da 845 a 739 euro e fa risparmiare 29.283 euro di interessi. Sulla stessa differenza di tasso, ma con 38.000 euro residui e quattro anni di rate, il risparmio totale scende a circa 1.100 euro, perche le ultime rate sono quasi tutte capitale e di interessi ne resta poco da tagliare. La regola pratica e guardare gli interessi residui, non la rata." }
+    },
+    {
+      "@type": "Question",
+      "name": "La surroga del mutuo ha dei costi?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Per legge no. Il decreto legge 7/2007, il cosiddetto decreto Bersani, convertito nella legge 40/2007 e oggi confluito nell'articolo 120-quater del Testo unico bancario, vieta di addebitare al cliente penali, spese di istruttoria e spese notarili per la surroga: l'atto lo paga la banca subentrante e non si versa di nuovo l'imposta sostitutiva, gia pagata sul mutuo originario. In pratica puo restare qualche spesa indiretta, come la perizia sull'immobile se la nuova banca la richiede e non la assorbe, o la voltura della polizza incendio e scoppio. Sono poche centinaia di euro al massimo: nel calcolatore si inseriscono nel campo dei costi una tantum." }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual e la differenza fra surroga, rinegoziazione e sostituzione del mutuo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "La surroga sposta il mutuo che hai a un'altra banca lasciando invariati il debito residuo e la garanzia ipotecaria: cambiano il tasso e, se vuoi, la durata, ma non puoi chiedere un euro in piu. La rinegoziazione e un accordo con la stessa banca, non costa nulla ma la banca non e obbligata ad accettarla. La sostituzione e un mutuo nuovo che ne estingue un altro: permette di chiedere liquidita aggiuntiva, ma essendo un contratto nuovo comporta notaio, imposta sostitutiva e istruttoria a carico tuo, quindi qualche migliaio di euro. Se ti serve solo un tasso piu basso, la strada giusta e quasi sempre la surroga." }
+    },
+    {
+      "@type": "Question",
+      "name": "Con la surroga posso allungare la durata del mutuo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Si, la nuova banca puo concedere una durata diversa da quella residua, e quasi sempre la propone perche fa apparire la rata molto piu bassa. Attenzione, pero: e qui che si perde il vantaggio. Sugli stessi 148.000 euro al 2,95 per cento, tenere i 23 anni residui costa 56.019 euro di interessi, mentre allungare a 30 anni porta la rata da 739 a 620 euro ma gli interessi a 75.196 euro. Risparmi 119 euro al mese e ne paghi 19.177 in piu alla fine. Allungare ha senso solo se la rata di oggi e davvero insostenibile, non per far quadrare meglio il conto." }
+    },
+    {
+      "@type": "Question",
+      "name": "La banca puo rifiutare la surroga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "La vecchia banca no: non puo opporsi ne rallentare il trasferimento, e la legge le impone di collaborare. La nuova banca invece puo benissimo dire di no, perche sta valutando una pratica di credito a tutti gli effetti: guarda reddito, contratto di lavoro, eta, rate gia in corso e rapporto fra debito residuo e valore attuale della casa. Le surroghe saltano soprattutto quando il richiedente nel frattempo ha cambiato lavoro, ha aperto altri finanziamenti o ha avuto ritardi nei pagamenti. Fino a quando la nuova banca non delibera, il vecchio mutuo resta in piedi e continui a pagare le tue rate: non rischi di restare senza mutuo." }
+    },
+    {
+      "@type": "Question",
+      "name": "Conviene surrogare da variabile a fisso o da fisso a variabile?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sono due decisioni diverse e non vanno confrontate guardando solo il numero piu basso. Passando a fisso compri certezza: la rata che vedi e quella che pagherai fino all'ultima scadenza, e il confronto con il tuo mutuo attuale e affidabile. Passando a variabile compri una rata piu bassa oggi in cambio del rischio di domani: lo spread resta fermo per tutta la durata, ma l'indice Euribor si muove e la rata con lui. Per questo nel calcolatore c'e una simulazione dedicata che mostra la rata se il tasso risale di mezzo punto, di uno o di due, e soprattutto il punto di indifferenza, cioe di quanto puo salire prima che la nuova rata torni uguale a quella che paghi adesso." }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#eef3ec; --card:#ffffff; --ink:#14231a; --muted:#5a6b5f; --line:#cedbce;
+  --acc:#1d6b3c; --acc-ink:#ffffff; --soft:#e2f0e5;
+  --good:#1d6b3c; --bad:#9d3526; --warn:#7f5d10;
+  --r:4px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0c1410; --card:#151f19; --ink:#e3ece4; --muted:#95ab9c; --line:#27372c;
+    --acc:#52bd79; --acc-ink:#07140c; --soft:#16291d;
+    --good:#52bd79; --bad:#e08270; --warn:#d6ad4e;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size:16px; line-height:1.65; overflow-x:hidden;
+}
+.wrap{max-width:720px; margin:0 auto; padding:0 16px 3rem; padding-bottom:calc(3rem + env(safe-area-inset-bottom))}
+a{color:var(--acc)}
+.su{display:inline-block; min-height:44px; line-height:44px; text-decoration:none; font-size:14px; letter-spacing:.04em}
+h1{font-size:1.45rem; line-height:1.3; margin:.2rem 0 .4rem; letter-spacing:-.01em}
+h2{font-size:1.1rem; margin:1.6rem 0 .5rem; letter-spacing:-.005em}
+h3{font-size:1rem; margin:1.1rem 0 .3rem}
+.occhiello{margin:0 0 1.2rem; color:var(--muted); font-size:15px}
+.etichetta{font-size:14px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 .5rem}
+
+/* ---- pannello dati ---- */
+.pannello{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:14px; margin:0 0 1rem}
+.campo{margin:0 0 14px}
+.campo:last-child{margin-bottom:0}
+.campo > label, .gruppo > legend{display:block; font-size:14px; color:var(--muted); margin:0 0 4px; letter-spacing:.03em}
+.aiuto{display:block; font-size:14px; color:var(--muted); margin-top:4px; line-height:1.4}
+input[type=number], input[type=text]{
+  width:100%; font:inherit; font-size:17px; min-height:48px; padding:8px 12px;
+  background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:var(--r);
+}
+input:focus-visible, button:focus-visible, .chip input:focus-visible + span{outline:2px solid var(--acc); outline-offset:2px}
+input:disabled{opacity:.5}
+.duetti{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.duetti > div{display:flex; flex-direction:column; justify-content:flex-end}
+.unita{position:relative}
+.unita input{padding-right:52px}
+.unita .sigla{position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:14px; color:var(--muted); pointer-events:none}
+fieldset.gruppo{border:0; padding:0; margin:0 0 14px; min-width:0}
+.chips{display:flex; flex-wrap:wrap; gap:8px}
+.chip{flex:1 1 0; min-width:120px}
+.chip input{position:absolute; opacity:0; width:1px; height:1px}
+.chip span{
+  display:flex; align-items:center; justify-content:center; min-height:46px; padding:4px 10px;
+  border:1px solid var(--line); border-radius:var(--r); background:var(--bg); cursor:pointer;
+  font-size:15px; text-align:center;
+}
+.chip input:checked + span{background:var(--acc); color:var(--acc-ink); border-color:var(--acc); font-weight:700}
+.interruttore{display:flex; align-items:center; gap:10px; min-height:44px; cursor:pointer; font-size:15px; color:var(--muted)}
+.interruttore input{width:22px; height:22px; accent-color:var(--acc); flex:0 0 auto}
+.nascosto{display:none}
+.mostra{display:block; margin-top:10px}
+.etichetta.sep{margin-top:1.4rem}
+.strada dt{margin:0}
+
+/* ---- plancia ---- */
+.verdetto{
+  border-left:5px solid var(--acc); background:var(--card); border-radius:var(--r);
+  padding:12px 14px; margin:0 0 10px;
+}
+.verdetto b{display:block; font-size:1.15rem; line-height:1.3; margin-bottom:.25rem}
+.verdetto p{margin:0; font-size:15px; color:var(--muted); line-height:1.5}
+.verdetto.si{border-left-color:var(--good)}
+.verdetto.forse{border-left-color:var(--warn)}
+.verdetto.no{border-left-color:var(--bad)}
+.verdetto.si b{color:var(--good)} .verdetto.forse b{color:var(--warn)} .verdetto.no b{color:var(--bad)}
+.plancia{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0 0 10px}
+.tile{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:12px 10px}
+.tile.larga{grid-column:1 / -1; background:var(--soft); border-color:var(--acc)}
+.tile .k{display:block; font-size:14px; color:var(--muted); letter-spacing:.04em; line-height:1.3}
+.tile .v{display:block; font-size:clamp(1.5rem, 8.5vw, 2.1rem); font-weight:700; letter-spacing:-.02em; line-height:1.15; margin-top:2px; font-variant-numeric:tabular-nums}
+.tile.larga .v{font-size:clamp(1.9rem, 11vw, 2.7rem); color:var(--acc)}
+.tile .n{display:block; font-size:14px; color:var(--muted); margin-top:2px; line-height:1.35}
+.vuoto{background:var(--card); border:1px dashed var(--line); border-radius:var(--r); padding:22px 14px; text-align:center; color:var(--muted); font-size:15px}
+.nota{font-size:14px; color:var(--muted); line-height:1.5; margin:.5rem 0 1.2rem}
+
+/* ---- pro ---- */
+section[data-pro]{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:14px; margin:1.2rem 0}
+section[data-pro] h2{margin-top:0}
+.strade{display:grid; gap:8px}
+.strada{border:1px solid var(--line); border-radius:var(--r); padding:10px 12px; background:var(--bg)}
+.strada.vince{border-color:var(--acc); background:var(--soft)}
+.strada h3{margin:0 0 .25rem; font-size:15px; letter-spacing:.03em}
+.strada .big{font-size:1.5rem; font-weight:700; font-variant-numeric:tabular-nums; line-height:1.2}
+.strada dl{margin:.4rem 0 0; font-size:14px; color:var(--muted)}
+.strada dl div{display:flex; justify-content:space-between; gap:10px; padding:1px 0}
+.strada dd{margin:0; font-variant-numeric:tabular-nums; color:var(--ink)}
+.strada .tag{display:inline-block; font-size:14px; background:var(--acc); color:var(--acc-ink); padding:0 8px; border-radius:var(--r); margin-top:.4rem}
+.anni{list-style:none; margin:.6rem 0 0; padding:0; font-size:14px}
+.anni li{display:grid; grid-template-columns:1fr auto; gap:2px 10px; align-items:baseline; padding:8px 0; border-top:1px solid var(--line); font-variant-numeric:tabular-nums}
+.anni li .a{font-size:15px}
+.anni li .d{text-align:right; font-weight:700; color:var(--good)}
+.anni li .r{grid-column:1 / -1; color:var(--muted); font-size:14px; line-height:1.4}
+.anni li.tot{border-top-width:2px; border-top-color:var(--acc)}
+.scala{list-style:none; margin:.6rem 0 0; padding:0; font-size:15px}
+.scala li{display:flex; justify-content:space-between; gap:10px; align-items:baseline; padding:9px 0; border-top:1px solid var(--line); font-variant-numeric:tabular-nums}
+.scala li b{font-weight:700}
+.scala li.sotto b{color:var(--bad)}
+.azioni{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+button.az{
+  font:inherit; font-size:15px; min-height:46px; padding:8px 16px; cursor:pointer;
+  background:var(--acc); color:var(--acc-ink); border:1px solid var(--acc); border-radius:var(--r); font-weight:700;
+}
+button.az.lieve{background:transparent; color:var(--ink); border-color:var(--line); font-weight:400}
+.esito{font-size:14px; color:var(--muted); min-height:1.3em; margin:.4rem 0 0}
+
+/* ---- guida ---- */
+#guida{margin-top:2rem}
+#guida p, #guida li{font-size:16px; line-height:1.7}
+#guida ul{padding-left:1.1rem}
+#guida li{margin-bottom:.4rem}
+.tabellina{list-style:none; margin:.6rem 0 1.2rem; padding:0; border-top:1px solid var(--line)}
+.tabellina li{display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid var(--line); font-size:15px; font-variant-numeric:tabular-nums}
+.tabellina li span:last-child{font-weight:700; text-align:right}
+footer{margin-top:2rem; padding-top:1rem; border-top:1px solid var(--line); font-size:14px; color:var(--muted)}
+footer p{margin:.4rem 0}
+
+@media (min-width:700px){
+  .wrap{padding:0 24px 4rem}
+  h1{font-size:2rem}
+  .plancia{grid-template-columns:repeat(3,1fr); gap:10px}
+  .tile.larga{grid-column:1 / -1}
+  .strade{grid-template-columns:repeat(3,1fr)}
+  .pannello{padding:20px}
+  .duetti{gap:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="su" href="../../index.html">&larr; Tutte le app</a>
+
+<h1>Conviene la surroga del mutuo?</h1>
+<p class="occhiello">Tre numeri e lo sai: quanto ti resta da pagare, quante rate mancano, di quanto scende il tasso. Niente registrazione, niente numero di telefono.</p>
+
+<section class="pannello" aria-label="I dati del tuo mutuo">
+  <p class="etichetta">Il mutuo che hai adesso</p>
+
+  <div class="campo">
+    <label for="capitale">Capitale residuo</label>
+    <div class="unita">
+      <input id="capitale" type="text" inputmode="decimal" placeholder="148.000" enterkeyhint="next" autocomplete="off">
+      <span class="sigla">&euro;</span>
+    </div>
+    <span class="aiuto">Quanto devi ancora alla banca, non la cifra che hai chiesto all'inizio. La trovi nel conteggio estintivo o nell'ultimo piano di ammortamento.</span>
+  </div>
+
+  <fieldset class="gruppo">
+    <legend>Rate che mancano</legend>
+    <div class="duetti">
+      <div class="unita">
+        <input id="anni" type="number" inputmode="numeric" min="0" max="50" step="1" placeholder="23" enterkeyhint="next" autocomplete="off" aria-label="Anni che mancano">
+        <span class="sigla">anni</span>
+      </div>
+      <div class="unita">
+        <input id="mesi" type="number" inputmode="numeric" min="0" max="11" step="1" placeholder="0" enterkeyhint="next" autocomplete="off" aria-label="Mesi che mancano">
+        <span class="sigla">mesi</span>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="campo">
+    <label for="tanVecchio">TAN che paghi oggi</label>
+    <div class="unita">
+      <input id="tanVecchio" type="text" inputmode="decimal" placeholder="4,30" enterkeyhint="next" autocomplete="off">
+      <span class="sigla">%</span>
+    </div>
+    <label class="interruttore" for="nonLoSo"><input id="nonLoSo" type="checkbox"> Non lo conosco: ricavalo dalla rata</label>
+    <div id="boxRata" class="nascosto">
+      <label for="rataOggi">Rata che paghi oggi</label>
+      <div class="unita">
+        <input id="rataOggi" type="text" inputmode="decimal" placeholder="845" enterkeyhint="next" autocomplete="off">
+        <span class="sigla">&euro;</span>
+      </div>
+      <span class="aiuto" id="tanRicavato">Dalla rata, dal capitale residuo e dalle rate che mancano si ricava il tasso.</span>
+    </div>
+  </div>
+
+  <fieldset class="gruppo">
+    <legend>Il tuo tasso e</legend>
+    <div class="chips">
+      <label class="chip"><input type="radio" name="tipoVecchio" value="fisso" checked><span>Fisso</span></label>
+      <label class="chip"><input type="radio" name="tipoVecchio" value="variabile"><span>Variabile</span></label>
+    </div>
+  </fieldset>
+
+  <p class="etichetta sep">L'offerta della nuova banca</p>
+
+  <div class="campo">
+    <label for="tanNuovo">TAN offerto</label>
+    <div class="unita">
+      <input id="tanNuovo" type="text" inputmode="decimal" placeholder="2,95" enterkeyhint="next" autocomplete="off">
+      <span class="sigla">%</span>
+    </div>
+    <span class="aiuto">Il TAN, non il TAEG: il TAEG include spese che nella surroga non paghi tu.</span>
+  </div>
+
+  <fieldset class="gruppo">
+    <legend>Il tasso offerto e</legend>
+    <div class="chips">
+      <label class="chip"><input type="radio" name="tipoNuovo" value="fisso" checked><span>Fisso</span></label>
+      <label class="chip"><input type="radio" name="tipoNuovo" value="variabile"><span>Variabile</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="gruppo">
+    <legend>Durata del nuovo mutuo</legend>
+    <div class="chips">
+      <label class="chip"><input type="radio" name="durata" value="stessa" checked><span>La stessa</span></label>
+      <label class="chip"><input type="radio" name="durata" value="altra"><span>Diversa</span></label>
+    </div>
+    <div id="boxDurata" class="nascosto">
+      <div class="unita">
+        <input id="anniNuovi" type="number" inputmode="numeric" min="1" max="50" step="1" placeholder="30" autocomplete="off" aria-label="Durata del nuovo mutuo in anni">
+        <span class="sigla">anni</span>
+      </div>
+      <span class="aiuto">Allungare fa scendere la rata ma quasi sempre fa salire gli interessi totali: qui sotto vedi di quanto.</span>
+    </div>
+  </fieldset>
+
+  <div class="campo">
+    <label for="costi">Costi una tantum (se ce ne sono)</label>
+    <div class="unita">
+      <input id="costi" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+      <span class="sigla">&euro;</span>
+    </div>
+    <span class="aiuto">Per legge la surroga e gratuita: niente penali, istruttoria o notaio a carico tuo. Restano al massimo la perizia, se la nuova banca la addebita, e la voltura della polizza incendio.</span>
+  </div>
+</section>
+
+<div id="risultato" aria-live="polite"></div>
+
+<div data-ad="top"></div>
+
+<section data-pro="Confronto fra due offerte e restare" aria-labelledby="pro1">
+  <h2 id="pro1">Due offerte e il restare, affiancati</h2>
+  <p class="nota">Quasi nessuno surroga sulla prima proposta. Metti qui la seconda offerta che hai in mano e guarda le tre strade una accanto all'altra. Occhio a una cosa: se le durate sono diverse, la colonna con meno interessi non e per forza la migliore, perche una durata piu corta costa meno ma impegna una rata piu alta. Guarda sempre rata e interessi insieme.</p>
+  <div class="duetti">
+    <div>
+      <label class="aiuto" for="tanB">Seconda offerta (TAN)</label>
+      <div class="unita">
+        <input id="tanB" type="text" inputmode="decimal" placeholder="3,10" autocomplete="off">
+        <span class="sigla">%</span>
+      </div>
+    </div>
+    <div>
+      <label class="aiuto" for="anniB">Durata (anni)</label>
+      <div class="unita">
+        <input id="anniB" type="number" inputmode="numeric" min="1" max="50" step="1" placeholder="23" autocomplete="off">
+        <span class="sigla">anni</span>
+      </div>
+    </div>
+  </div>
+  <div id="strade" class="strade"></div>
+  <div class="azioni">
+    <button class="az lieve" type="button" id="copiaStrade">Copia il confronto</button>
+  </div>
+  <p class="esito" id="esitoStrade"></p>
+</section>
+
+<section data-pro="Piano di ammortamento residuo" aria-labelledby="pro2">
+  <h2 id="pro2">Anno per anno, quanti interessi eviti</h2>
+  <p class="nota">Il risparmio non arriva tutto insieme: nei primi anni la rata e quasi tutta interessi, ed e li che la surroga taglia di piu. Ogni riga confronta gli interessi che pagheresti restando con quelli del nuovo mutuo.</p>
+  <ul id="pianoAnni" class="anni"></ul>
+  <div class="azioni">
+    <button class="az lieve" type="button" id="copiaPiano">Copia il piano</button>
+  </div>
+  <p class="esito" id="esitoPiano"></p>
+</section>
+
+<section data-pro="Se il variabile risale" aria-labelledby="pro3">
+  <h2 id="pro3">Se il tasso risale</h2>
+  <p class="nota">Vale per chi passa a variabile, o ci resta. Lo spread della banca non cambia mai, ma l'indice si muove: ecco la rata se il tasso sale, e il punto oltre il quale la nuova rata torna uguale a quella di oggi.</p>
+  <ul id="scala" class="scala"></ul>
+  <p class="esito" id="indifferenza"></p>
+</section>
+
+<section id="guida">
+  <h2>Come si calcola se conviene la surroga del mutuo</h2>
+  <p>La surroga non e un mutuo nuovo: e il tuo mutuo che cambia banca. Il debito residuo resta identico al centesimo, l'ipoteca sulla casa viene trasferita invece di essere cancellata e riscritta, e la sola cosa che cambia davvero e il tasso, piu la durata se decidi di toccarla. Per questo il conto della convenienza e una sottrazione, non una previsione: hai gia tutti i numeri che servono.</p>
+  <p>I numeri sono tre, e il primo e quello che quasi tutti sbagliano. Il primo e il <strong>capitale residuo</strong>, cioe quanto devi ancora alla banca oggi, che non ha niente a che vedere con la cifra che hai chiesto il giorno del rogito: su un mutuo da 200.000 euro acceso nel 2021 il residuo oggi puo essere 170.000, e la surroga lavora su quei 170.000. Il secondo sono le <strong>rate che mancano</strong>, perche il risparmio si accumula una rata alla volta e chi e a tre anni dalla fine ha poco da guadagnare qualunque sia il tasso. Il terzo e la <strong>differenza fra il TAN che paghi e quello che ti offrono</strong>: attenzione a confrontare TAN con TAN, perche il TAEG della nuova offerta include costi che nella surroga non paghi tu e rende il confronto piu brutto di quello che e.</p>
+  <p>Con questi tre dati la rata si ottiene con l'ammortamento alla francese, lo stesso che usano tutte le banche italiane: rata costante, quota di interessi che scende mese dopo mese e quota di capitale che sale. Il calcolatore qui sopra la applica due volte, al vecchio tasso e al nuovo, e poi fa la differenza. Il dato su cui decidere pero non e la rata: e la riga <em>interessi che eviti</em>, perche quella tiene conto anche di un eventuale cambio di durata e non si lascia ingannare da una rata piu bassa ottenuta allungando il debito.</p>
+
+  <h2>Un esempio con i numeri veri</h2>
+  <p>Mutuo acceso nel 2023, quando il fisso stava sopra il quattro per cento. Oggi il capitale residuo e di 148.000 euro, mancano 23 anni di rate e il TAN e il 4,30 per cento: la rata e di 845 euro e gli interessi che ti restano da pagare sono 85.302 euro. La nuova banca offre il 2,95 per cento sulla stessa durata residua.</p>
+  <ul class="tabellina">
+    <li><span>Rata di oggi, al 4,30%</span><span>845 &euro;</span></li>
+    <li><span>Rata dopo la surroga, al 2,95%</span><span>739 &euro;</span></li>
+    <li><span>Risparmio ogni mese</span><span>106 &euro;</span></li>
+    <li><span>Interessi residui restando</span><span>85.302 &euro;</span></li>
+    <li><span>Interessi residui surrogando</span><span>56.019 &euro;</span></li>
+    <li><span>Risparmio totale</span><span>29.283 &euro;</span></li>
+  </ul>
+  <p>Quasi trentamila euro, senza spendere nulla e senza mettere mano a un notaio. Ora lo stesso identico salto di tasso, ma su un mutuo quasi finito: 38.000 euro di residuo e quattro anni di rate. La rata scende da 863 a 840 euro e il risparmio totale e di circa 1.100 euro. Non e che la surroga sia diventata meno conveniente: e che nelle ultime rate di interessi ce n'e pochissimo, perche stai restituendo soprattutto capitale, e dove non ci sono interessi non c'e niente da tagliare.</p>
+
+  <h2>La surroga e gratis: lo dice una legge</h2>
+  <p>E la cosa che la rende diversa da qualunque altra operazione bancaria, e che quasi nessuno sa con precisione. Il decreto legge 7/2007, il decreto Bersani, convertito nella legge 40/2007 e oggi scritto nell'articolo 120-quater del Testo unico bancario, vieta di mettere a carico del cliente penali di estinzione anticipata, spese di istruttoria e spese notarili per la surroga. L'atto di surrogazione lo paga la banca che subentra, l'imposta sostitutiva non si versa di nuovo perche era gia stata pagata sul mutuo originario, e la vecchia banca non puo opporsi ne prendere tempo. Il vero costo quindi non si misura in euro ma in settimane di istruttoria e nel rischio che la nuova banca dica di no.</p>
+  <p>Quello che puo restare sono poche centinaia di euro di voci indirette: la perizia sull'immobile, se la nuova banca la richiede e non la assorbe nella promozione, e la voltura o la riemissione della polizza incendio e scoppio, che per legge e obbligatoria. Se ti vengono chieste, mettile nel campo dei costi una tantum: il calcolatore ti dice in quanti mesi le recuperi con il risparmio sulla rata.</p>
+
+  <h2>L'errore che annulla il vantaggio: allungare la durata</h2>
+  <p>Quando la nuova banca propone la surroga, quasi sempre propone anche una durata piu lunga, perche mostra una rata molto piu bassa e il cliente firma piu volentieri. Sui nostri 148.000 euro al 2,95 per cento, tenere i 23 anni residui significa 739 euro di rata e 56.019 euro di interessi. Allungare a 30 anni porta la rata a 620 euro, cioe 119 euro in meno al mese, ma gli interessi salgono a 75.196 euro: paghi 19.177 euro in piu di quanto pagheresti tenendo la durata. Hai comprato respiro mensile a un prezzo molto alto. Allungare ha senso solo se la rata di oggi e davvero fuori portata, mai per far quadrare meglio un conto che quadra gia.</p>
+
+  <h2>Gli altri errori che si vedono piu spesso</h2>
+  <ul>
+    <li><strong>Usare il capitale iniziale invece del residuo.</strong> Gonfia il risparmio di migliaia di euro e rende il risultato inservibile. Il residuo e nel conteggio estintivo, che la banca deve darti gratis.</li>
+    <li><strong>Confrontare il TAN vecchio con il TAEG nuovo.</strong> Sono due misure diverse e il confronto esce distorto. TAN contro TAN, sempre.</li>
+    <li><strong>Mettere a confronto un fisso e un variabile come se fossero la stessa cosa.</strong> Un variabile piu basso oggi non e un'offerta migliore: e un'offerta diversa, con il rischio a tuo carico. La simulazione qui sopra serve esattamente a questo.</li>
+    <li><strong>Smettere di pagare le vecchie rate appena si presenta la domanda.</strong> Fino alla delibera e alla firma dell'atto il vecchio mutuo e in piedi a tutti gli effetti, e un ritardo nei pagamenti e il modo piu rapido per farsi rifiutare la pratica.</li>
+    <li><strong>Surrogare per cifre minime.</strong> Sotto i tre decimi di punto di differenza, e con pochi anni davanti, il risparmio non ripaga i mesi di pratica: in quel caso conviene prima provare a rinegoziare con la banca che hai.</li>
+  </ul>
+
+  <h2>Domande frequenti</h2>
+  <h3>Di quanto deve scendere il tasso perche convenga?</h3>
+  <p>Non esiste una soglia buona per tutti, perche dipende da quanto capitale residuo hai e da quanti anni mancano: mezzo punto su 180.000 euro e vent'anni vale decine di migliaia di euro, mezzo punto su 30.000 euro e tre anni vale qualche centinaio. Come indicazione pratica, sopra il mezzo punto di differenza la surroga quasi sempre conviene, fra tre decimi e mezzo punto va guardata caso per caso, sotto i tre decimi raramente ripaga il tempo che richiede.</p>
+  <h3>Posso surrogare piu di una volta?</h3>
+  <p>Si, la legge non pone limiti al numero di surroghe e non c'e un tempo minimo da rispettare. In pratica le banche guardano con sospetto una pratica arrivata pochi mesi dopo la precedente, e qualcuna chiede che sia trascorso almeno un anno dall'ultimo trasferimento. Chi ha surrogato nel 2024 e oggi vede tassi ancora piu bassi puo riprovare senza problemi.</p>
+  <h3>Quanto tempo ci vuole?</h3>
+  <p>Fra la presentazione della domanda e la firma dell'atto passano di solito dai trenta ai sessanta giorni, a seconda di quanto e veloce la nuova banca a istruire la pratica e a fare la perizia. La legge fissa in trenta giorni lavorativi il termine entro cui la vecchia banca deve collaborare al trasferimento, e prevede un risarcimento a carico suo se fa ritardare l'operazione.</p>
+  <h3>Che documenti servono?</h3>
+  <p>Quelli di una normale pratica di mutuo piu quelli del mutuo in corso: documento e codice fiscale, ultime due buste paga o gli ultimi due modelli unici se sei autonomo, modello CU, atto di acquisto e atto del mutuo originario, conteggio estintivo aggiornato rilasciato dalla vecchia banca, visura e planimetria catastale, e l'ultima quietanza di pagamento della rata.</p>
+  <h3>Con la surroga posso anche chiedere soldi in piu?</h3>
+  <p>No, ed e il limite principale di questa strada: la surroga trasferisce esattamente il debito residuo, non un euro in piu. Se oltre a un tasso migliore ti serve anche liquidita, per esempio per ristrutturare, l'operazione si chiama sostituzione con liquidita ed e un mutuo nuovo, quindi con notaio, imposta sostitutiva e istruttoria a carico tuo: qualche migliaio di euro che il calcolatore qui sopra non considera, perche fa un altro conto.</p>
+  <h3>Conviene se il mio mutuo e gia a tasso variabile?</h3>
+  <p>Dipende da cosa cerchi. Se vuoi solo pagare meno, su un variabile il confronto va fatto fra lo spread che hai e quello offerto, perche l'indice e lo stesso per tutti. Se invece quello che ti pesa e l'incertezza, la surroga e il modo normale per passare a fisso e bloccare la rata: in quel caso la domanda non e solo quanto risparmi, ma quanto sei disposto a pagare per smettere di controllare l'Euribor ogni mese.</p>
+</section>
+
+<div data-ad="bottom"></div>
+<div data-support></div>
+
+<footer>
+  <p>I calcoli usano l'ammortamento alla francese a rata costante, lo stesso schema dei piani di ammortamento delle banche italiane. Il risultato e una stima su dati che inserisci tu: l'offerta vincolante e sempre quella del prospetto informativo della banca.</p>
+  <p>Altri conti sul mutuo: <a href="../2026-09-21-rata-mutuo/">calcolo della rata del mutuo</a> e <a href="../2026-10-23-quanto-mutuo-posso-chiedere/">quanto mutuo posso chiedere</a>.</p>
+  <p><a href="../../index.html">&larr; Tutte le app</a></p>
+  <p>Questa pagina pu&ograve; contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+</footer>
+</div>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+/* Modello dati: un mutuo residuo e { C: capitale residuo, n: rate che mancano, tan: TAN annuo }.
+ * rataOf() applica l'ammortamento alla francese; da rata, C e n si risale al TAN per bisezione.
+ * Ogni ipotesi (restare, offerta A, offerta B, offerta stressata) diventa uno scenario con rata e
+ * interessi residui: il risparmio e sempre la differenza fra gli interessi di due scenari, meno i costi.
+ */
+(() => {
+  "use strict";
+  const CHIAVE = "conviene-surroga-mutuo:v1";
+  const $ = (id) => document.getElementById(id);
+  const fmt0 = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 0, useGrouping: "always" });
+  const eur = (v) => fmt0.format(Math.round(v)) + "\u00A0\u20AC";
+  const pct = (v) => v.toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "\u00A0%";
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function parseNum(s) {
+    s = String(s == null ? "" : s).trim().replace(/\s/g, "").replace(/[\u20AC%]/g, "");
+    if (!s) return NaN;
+    if (s.indexOf(",") >= 0) s = s.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+    const v = parseFloat(s);
+    return isFinite(v) ? v : NaN;
+  }
+  const val = (id) => parseNum($(id).value);
+  const radio = (name) => {
+    const n = document.querySelector('input[name="' + name + '"]:checked');
+    return n ? n.value : "";
+  };
+
+  // --- ammortamento alla francese ---
+  function rataOf(C, tan, n) {
+    if (!(C > 0) || !(n > 0)) return 0;
+    const r = tan / 100 / 12;
+    if (!(r > 0)) return C / n;
+    return C * r / (1 - Math.pow(1 + r, -n));
+  }
+  const interessiOf = (C, tan, n) => Math.max(0, rataOf(C, tan, n) * n - C);
+
+  // TAN ricavato da rata, capitale e numero di rate (bisezione: la rata cresce col tasso).
+  function tanDaRata(C, rata, n) {
+    if (!(C > 0) || !(n > 0) || !(rata > 0)) return NaN;
+    if (rata * n <= C) return 0;
+    if (rata >= C) return NaN;
+    let lo = 0, hi = 30;
+    if (rataOf(C, hi, n) < rata) return NaN;
+    for (let k = 0; k < 90; k++) {
+      const mid = (lo + hi) / 2;
+      if (rataOf(C, mid, n) > rata) hi = mid; else lo = mid;
+    }
+    return (lo + hi) / 2;
+  }
+
+  // Quanti punti deve salire il tasso perche la nuova rata torni uguale a quella di oggi.
+  function puntiDiIndifferenza(C, tanN, nN, rataObiettivo) {
+    if (!(C > 0) || !(nN > 0) || !(rataObiettivo > 0)) return NaN;
+    if (rataOf(C, tanN, nN) >= rataObiettivo) return 0;
+    let lo = 0, hi = 20;
+    if (rataOf(C, tanN + hi, nN) < rataObiettivo) return NaN;
+    for (let k = 0; k < 90; k++) {
+      const mid = (lo + hi) / 2;
+      if (rataOf(C, tanN + mid, nN) > rataObiettivo) hi = mid; else lo = mid;
+    }
+    return (lo + hi) / 2;
+  }
+
+  // Interessi e capitale residuo aggregati per anno solare di piano.
+  function pianoAnnuale(C, tan, n) {
+    const r = tan / 100 / 12, rata = rataOf(C, tan, n), out = [];
+    let residuo = C, accI = 0;
+    for (let m = 1; m <= n; m++) {
+      const i = residuo * r;
+      const k = Math.min(rata - i, residuo);
+      accI += i;
+      residuo = Math.max(0, residuo - k);
+      if (m % 12 === 0 || m === n) { out.push({ interessi: accI, residuo: residuo }); accI = 0; }
+    }
+    return out;
+  }
+
+  // --- lettura dello stato ---
+  function leggi() {
+    const C = val("capitale");
+    const anni = val("anni") || 0, mesi = val("mesi") || 0;
+    const n = Math.round(anni * 12 + mesi);
+    const daRata = $("nonLoSo").checked;
+    const tanV = daRata ? tanDaRata(C, val("rataOggi"), n) : val("tanVecchio");
+    const tanN = val("tanNuovo");
+    const stessa = radio("durata") === "stessa";
+    const nN = stessa ? n : Math.round((val("anniNuovi") || 0) * 12);
+    const costi = Math.max(0, val("costi") || 0);
+    return {
+      C: C, n: n, tanV: tanV, tanN: tanN, nN: nN, costi: costi, stessa: stessa, daRata: daRata,
+      tipoV: radio("tipoVecchio"), tipoNuovo: radio("tipoNuovo"),
+    };
+  }
+
+  const vuoto = (t) => '<div class="vuoto">' + esc(t) + "</div>";
+
+  function tile(k, v, n, larga) {
+    return '<div class="tile' + (larga ? " larga" : "") + '"><span class="k">' + esc(k) + '</span>' +
+      '<span class="v">' + esc(v) + '</span>' + (n ? '<span class="n">' + esc(n) + "</span>" : "") + "</div>";
+  }
+
+  function rate(n) {
+    const a = Math.floor(n / 12), m = n % 12;
+    return (a ? a + (a === 1 ? " anno" : " anni") : "") + (a && m ? " e " : "") + (m ? m + (m === 1 ? " mese" : " mesi") : "") || "0 rate";
+  }
+
+  // --- resa ---
+  function calcola() {
+    const s = leggi();
+    const box = $("risultato");
+
+    if ($("nonLoSo").checked) {
+      $("tanRicavato").textContent = isFinite(s.tanV) && s.tanV > 0
+        ? "Tasso ricavato dai tuoi dati: " + pct(s.tanV) + ". Se non somiglia al TAN del contratto, controlla capitale residuo e rate che mancano."
+        : "Inserisci capitale residuo, rate che mancano e rata per ricavare il tasso.";
+    }
+
+    if (!(s.C > 0) || !(s.n > 0)) {
+      box.innerHTML = vuoto("Inserisci il capitale residuo e quante rate ti mancano: il resto lo calcoliamo noi.");
+      svuotaPro("Compila i dati del mutuo qui sopra.");
+      return;
+    }
+    if (!isFinite(s.tanV) || s.tanV < 0) {
+      box.innerHTML = vuoto("Manca il TAN che paghi oggi, oppure la rata da cui ricavarlo.");
+      svuotaPro("Compila i dati del mutuo qui sopra.");
+      return;
+    }
+    if (!isFinite(s.tanN) || s.tanN < 0 || !(s.nN > 0)) {
+      box.innerHTML = vuoto("Inserisci il TAN offerto dalla nuova banca per vedere il confronto.");
+      svuotaPro("Inserisci l'offerta della nuova banca.");
+      return;
+    }
+
+    const rataV = rataOf(s.C, s.tanV, s.n), rataN = rataOf(s.C, s.tanN, s.nN);
+    const iV = interessiOf(s.C, s.tanV, s.n), iN = interessiOf(s.C, s.tanN, s.nN);
+    const risparmioMese = rataV - rataN;
+    const risparmioTot = iV - iN - s.costi;
+    const delta = s.tanV - s.tanN;
+    const pareggio = s.costi > 0 && risparmioMese > 0 ? Math.ceil(s.costi / risparmioMese) : 0;
+
+    let classe = "si", titolo = "", spiega = "";
+    if (!(delta > 0.0001)) {
+      classe = "no";
+      titolo = delta < -0.0001 ? "No: il tasso offerto e piu alto" : "No: il tasso e lo stesso";
+      spiega = "Con un TAN pari o superiore a quello che paghi gia, la surroga non ha senso. Rifai il conto quando hai in mano un'offerta piu bassa.";
+    } else if (risparmioTot <= 0) {
+      classe = "no";
+      titolo = "No: cosi non ci guadagni";
+      spiega = (s.nN > s.n ? "Il tasso scende, ma allungare la durata a " + rate(s.nN) + " fa salire gli interessi totali di " + eur(iN - iV) + ": la rata cala e il debito costa di piu. " : "")
+        + (s.costi > 0 ? "I costi una tantum di " + eur(s.costi) + " si mangiano tutto il vantaggio. " : "")
+        + "Prova tenendo la durata residua.";
+    } else if (delta < 0.3 || risparmioTot < 800) {
+      classe = "forse";
+      titolo = "Forse: il vantaggio c'e ma e piccolo";
+      spiega = "Risparmieresti " + eur(risparmioTot) + " in " + rate(s.nN) + ", cioe " + eur(risparmioTot / (s.nN / 12)) + " all'anno. "
+        + (delta < 0.3 ? "Sotto i tre decimi di punto di differenza spesso conviene prima provare a rinegoziare con la banca che hai gia. " : "")
+        + (s.n < 60 ? "Con poche rate davanti di interessi ne resta poco da tagliare. " : "")
+        + "Valuta se vale un mese o due di pratica.";
+    } else {
+      titolo = "Si: la surroga conviene";
+      spiega = "Eviti " + eur(risparmioTot) + " di interessi e la rata scende di " + eur(risparmioMese) + " al mese"
+        + (s.nN !== s.n ? ", con la durata che passa da " + rate(s.n) + " a " + rate(s.nN) : "")
+        + ". " + (risparmioTot < 2000 ? "Non e una cifra enorme, ma il trasferimento per legge non ti costa nulla." : "Per legge il trasferimento non ti costa nulla.");
+    }
+
+    let html = '<div class="verdetto ' + classe + '"><b>' + esc(titolo) + "</b><p>" + esc(spiega) + "</p></div>";
+    html += '<div class="plancia">';
+    html += tile("Rata di oggi", eur(rataV), "TAN " + pct(s.tanV) + " \u00B7 " + rate(s.n));
+    html += tile("Rata dopo", eur(rataN), "TAN " + pct(s.tanN) + " \u00B7 " + rate(s.nN));
+    html += tile(risparmioTot >= 0 ? "Risparmio totale" : "Costo in piu", eur(Math.abs(risparmioTot)),
+      "interessi che " + (risparmioTot >= 0 ? "eviti" : "pagheresti in piu") + (s.costi > 0 ? ", costi compresi" : ""), true);
+    html += tile(risparmioMese >= 0 ? "Ogni mese" : "Rata in piu", eur(Math.abs(risparmioMese)),
+      risparmioMese >= 0 ? "in meno sul conto" : "la nuova rata e piu alta");
+    html += tile("Pareggio dei costi", s.costi > 0 ? (pareggio ? pareggio + (pareggio === 1 ? " mese" : " mesi") : "mai") : "subito",
+      s.costi > 0 ? "per recuperare " + eur(s.costi) : "nessun costo da recuperare");
+    html += tile("Interessi restando", eur(iV), "sulle rate che mancano");
+    html += tile("Interessi surrogando", eur(iN), s.nN === s.n ? "stessa durata" : "su " + rate(s.nN));
+    html += "</div>";
+
+    const note = [];
+    if (s.nN > s.n) {
+      const iPari = interessiOf(s.C, s.tanN, s.n);
+      const rinuncia = iN - iPari;
+      note.push("Stai allungando la durata di " + rate(s.nN - s.n) + ". Tenendo invece la durata residua (" + rate(s.n) + "), la rata sarebbe di "
+        + eur(rataOf(s.C, s.tanN, s.n)) + " e il risparmio di " + eur(iV - iPari - s.costi) + " invece di " + eur(risparmioTot)
+        + ": allungare ti costa " + eur(rinuncia) + " di interessi in piu. Ha senso solo se la rata di oggi e insostenibile.");
+    }
+    if (s.nN < s.n) note.push("Stai accorciando la durata di " + rate(s.n - s.nN) + ": e il modo piu efficace di usare un tasso basso, ma la rata resta alta. Controlla che sia sostenibile.");
+    if (s.tipoV === "variabile" && s.tipoNuovo === "fisso") note.push("Passi da variabile a fisso: il confronto qui sopra vale sul tasso di oggi. Quello che compri davvero e la certezza che la rata non cambi piu.");
+    if (s.tipoNuovo === "variabile") note.push("L'offerta e a tasso variabile: la rata qui sopra e quella di partenza, non quella garantita. Guarda la simulazione del rialzo prima di decidere.");
+    note.push("Nella surroga non paghi penali, istruttoria ne notaio (d.l. 7/2007, oggi art. 120-quater TUB). Usa il campo dei costi solo per perizia e polizza, se la banca te le addebita.");
+    html += '<p class="nota">' + note.map(esc).join("<br>") + "</p>";
+    box.innerHTML = html;
+
+    rendiStrade(s, rataV, iV);
+    rendiPiano(s, iV, iN);
+    rendiScala(s, rataV, iV);
+  }
+
+  function svuotaPro(msg) {
+    $("strade").innerHTML = vuoto(msg);
+    $("pianoAnni").innerHTML = "";
+    $("scala").innerHTML = "";
+    $("indifferenza").textContent = "";
+  }
+
+  // --- Pro 1: restare contro due offerte ---
+  function rendiStrade(s, rataV, iV) {
+    const tanB = val("tanB");
+    const nB = Math.round((val("anniB") || 0) * 12) || s.nN;
+    const lista = [
+      { t: "Restare dove sei", tan: s.tanV, n: s.n, risparmio: 0 },
+      { t: "Offerta A", tan: s.tanN, n: s.nN, risparmio: iV - interessiOf(s.C, s.tanN, s.nN) - s.costi },
+    ];
+    if (isFinite(tanB) && tanB >= 0) {
+      lista.push({ t: "Offerta B", tan: tanB, n: nB, risparmio: iV - interessiOf(s.C, tanB, nB) - s.costi });
+    }
+    const migliore = lista.reduce((a, b) => (b.risparmio > a.risparmio ? b : a), lista[0]);
+    $("strade").innerHTML = lista.map((v) => {
+      const rata = rataOf(s.C, v.tan, v.n), ints = interessiOf(s.C, v.tan, v.n);
+      return '<div class="strada' + (v === migliore && v.risparmio > 0 ? " vince" : "") + '">' +
+        "<h3>" + esc(v.t) + "</h3>" +
+        '<span class="big">' + esc(eur(rata)) + "</span>" +
+        "<dl>" +
+        "<div><dt>TAN</dt><dd>" + esc(pct(v.tan)) + "</dd></div>" +
+        "<div><dt>Durata</dt><dd>" + esc(rate(v.n)) + "</dd></div>" +
+        "<div><dt>Interessi</dt><dd>" + esc(eur(ints)) + "</dd></div>" +
+        "<div><dt>Risparmio</dt><dd>" + esc(v.risparmio ? eur(v.risparmio) : "\u2014") + "</dd></div>" +
+        "</dl>" +
+        (v === migliore && v.risparmio > 0 ? '<span class="tag">la piu conveniente</span>' : "") +
+        "</div>";
+    }).join("");
+    if (!isFinite(tanB)) $("esitoStrade").textContent = "Aggiungi il TAN della seconda offerta per vedere la terza colonna.";
+    else $("esitoStrade").textContent = "";
+  }
+
+  // --- Pro 2: piano di ammortamento residuo, anno per anno ---
+  function rendiPiano(s, iV, iN) {
+    const pV = pianoAnnuale(s.C, s.tanV, s.n), pN = pianoAnnuale(s.C, s.tanN, s.nN);
+    const righe = [];
+    for (let a = 0; a < Math.max(pV.length, pN.length); a++) {
+      const v = pV[a] ? pV[a].interessi : 0, nn = pN[a] ? pN[a].interessi : 0;
+      const res = pN[a] ? pN[a].residuo : 0;
+      righe.push('<li><span class="a">Anno ' + (a + 1) + "</span>" +
+        '<span class="d">' + esc((v - nn >= 0 ? "\u2212" : "+") + eur(Math.abs(v - nn))) + "</span>" +
+        '<span class="r">' + esc(eur(v)) + " \u2192 " + esc(eur(nn)) +
+        (pN[a] ? " \u00B7 residuo " + esc(eur(res)) : " \u00B7 estinto") + "</span></li>");
+    }
+    righe.push('<li class="tot"><span class="a"><b>Totale</b></span>' +
+      '<span class="d">' + esc((iV - iN >= 0 ? "\u2212" : "+") + eur(Math.abs(iV - iN))) + "</span>" +
+      '<span class="r">' + esc(eur(iV)) + " \u2192 " + esc(eur(iN)) + " di interessi sulle rate che restano</span></li>");
+    $("pianoAnni").innerHTML = righe.join("");
+  }
+
+  // --- Pro 3: e se il tasso risale ---
+  function rendiScala(s, rataV, iV) {
+    const passi = [0, 0.5, 1, 1.5, 2, 3];
+    $("scala").innerHTML = passi.map((x) => {
+      const tan = s.tanN + x, rata = rataOf(s.C, tan, s.nN);
+      const peggio = rata > rataV;
+      return '<li class="' + (peggio ? "sotto" : "") + '"><span>' + (x ? "+" + x.toLocaleString("it-IT") + (x === 1 ? " punto" : " punti") : "oggi") +
+        " \u00B7 TAN " + esc(pct(tan)) + "</span><b>" + esc(eur(rata)) + (peggio ? " \u26A0" : "") + "</b></li>";
+    }).join("");
+    const p = puntiDiIndifferenza(s.C, s.tanN, s.nN, rataV);
+    const parti = [];
+    if (s.tipoNuovo === "fisso") parti.push("Hai scelto un'offerta a tasso fisso: questa rata non si muove. La simulazione serve se stai valutando anche un variabile.");
+    if (isFinite(p) && p > 0) parti.push("Punto di indifferenza: la nuova rata torna uguale a quella che paghi oggi se il tasso sale di " + p.toLocaleString("it-IT", { maximumFractionDigits: 2 }) + " punti, cioe a un TAN del " + pct(s.tanN + p) + ".");
+    else if (isFinite(p)) parti.push("La rata offerta e gia pari o superiore a quella di oggi: non c'e margine da perdere.");
+    if (s.tipoV === "variabile") parti.push("Anche il mutuo che hai adesso e a variabile: se l'indice sale, sale anche la rata che paghi oggi, quindi il vantaggio in euro resta simile.");
+    $("indifferenza").innerHTML = parti.map(esc).join("<br>");
+  }
+
+  // --- copia negli appunti ---
+  async function copia(testo, dove) {
+    try {
+      await navigator.clipboard.writeText(testo);
+      $(dove).textContent = "Copiato negli appunti.";
+    } catch (e) {
+      $(dove).textContent = "Copia non riuscita: seleziona il testo a mano.";
+    }
+    setTimeout(() => { if ($(dove).textContent.indexOf("Copiat") === 0) $(dove).textContent = ""; }, 3000);
+  }
+  const testoDi = (sel) => Array.from(document.querySelectorAll(sel)).map((n) => n.textContent.replace(/\s+/g, " ").trim()).join("\n");
+
+  // --- persistenza ---
+  const CAMPI = ["capitale", "anni", "mesi", "tanVecchio", "rataOggi", "tanNuovo", "anniNuovi", "costi", "tanB", "anniB"];
+  const RADIO = ["tipoVecchio", "tipoNuovo", "durata"];
+  function salva() {
+    try {
+      const d = { nonLoSo: $("nonLoSo").checked };
+      CAMPI.forEach((id) => { d[id] = $(id).value; });
+      RADIO.forEach((n) => { d[n] = radio(n); });
+      localStorage.setItem(CHIAVE, JSON.stringify(d));
+    } catch (e) { /* storage non disponibile: l'app funziona comunque */ }
+  }
+  function ripristina() {
+    let d = null;
+    try { d = JSON.parse(localStorage.getItem(CHIAVE) || "null"); } catch (e) { d = null; }
+    if (!d) return;
+    CAMPI.forEach((id) => { if (typeof d[id] === "string") $(id).value = d[id]; });
+    RADIO.forEach((n) => {
+      const el = document.querySelector('input[name="' + n + '"][value="' + (d[n] || "") + '"]');
+      if (el) el.checked = true;
+    });
+    $("nonLoSo").checked = !!d.nonLoSo;
+  }
+
+  function aggiornaVisibilita() {
+    const daRata = $("nonLoSo").checked;
+    $("boxRata").className = daRata ? "" : "nascosto";
+    $("tanVecchio").disabled = daRata;
+    $("boxDurata").className = radio("durata") === "altra" ? "mostra" : "nascosto";
+    if (radio("durata") === "altra" && !$("anniNuovi").value) {
+      const anni = Math.ceil((val("anni") || 0) + (val("mesi") || 0) / 12);
+      if (anni > 0) $("anniNuovi").value = String(anni);
+    }
+  }
+
+  // --- avvio ---
+  ripristina();
+  aggiornaVisibilita();
+  calcola();
+
+  document.addEventListener("input", (e) => {
+    if (e.target.matches("input")) { salva(); calcola(); }
+  });
+  document.addEventListener("change", (e) => {
+    if (e.target.matches("input")) { aggiornaVisibilita(); salva(); calcola(); }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!e.target.matches("input")) return;
+    if (e.key === "Enter") { e.preventDefault(); e.target.blur(); calcola(); }
+    if (e.key === "Escape" && e.target.type !== "checkbox" && e.target.type !== "radio") { e.target.value = ""; salva(); calcola(); }
+  });
+  $("copiaStrade").addEventListener("click", () => copia("Surroga del mutuo - confronto\n" + testoDi("#strade .strada"), "esitoStrade"));
+  $("copiaPiano").addEventListener("click", () => copia("Surroga del mutuo - interessi anno per anno (restando -> surrogando)\n" + testoDi("#pianoAnni li"), "esitoPiano"));
+})();
+</script>
+</body>
+</html>

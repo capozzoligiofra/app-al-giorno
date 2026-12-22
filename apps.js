@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 100,
+  "count": 101,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,54 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Conviene la Surroga del Mutuo",
+      "slug": "2026-12-22-conviene-surroga-mutuo",
+      "date": "2026-12-22",
+      "description": "Capitale residuo, rate che mancano e i due tassi: rata nuova, risparmio al mese e totale, interessi evitati e pareggio dei costi.",
+      "category": "finanza-personale",
+      "tags": [
+        "mutuo",
+        "surroga",
+        "tassi",
+        "casa",
+        "risparmio"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "dashboard",
+        "palette": "verde-bosco",
+        "font": "mono-tecnico"
+      },
+      "business": {
+        "keyword": "conviene la surroga del mutuo",
+        "keywords": [
+          "calcolo risparmio surroga mutuo",
+          "quando conviene surrogare il mutuo",
+          "surroga mutuo quanto si risparmia",
+          "surroga mutuo costi"
+        ],
+        "intent": "Chi ha acceso il mutuo quando i tassi erano alti, vede le offerte a un punto in meno e vuole sapere in trenta secondi quanto risparmia davvero, senza lasciare il numero di telefono a un comparatore.",
+        "target": "Proprietari di casa fra i 30 e i 55 anni con un mutuo acceso fra il 2022 e il 2024. Quasi sempre da telefono, la sera, con l'estratto conto in mano.",
+        "edge": "Nessun dato personale. Separa i tre numeri che decidono (capitale residuo, rate che mancano, differenza di TAN) e decide sugli interessi residui, non sulla rata: cosi smaschera la trappola della durata allungata, che fa scendere la rata e salire il costo totale.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra due offerte e restare",
+          "Piano di ammortamento residuo",
+          "Se il variabile risale"
+        ],
+        "affiliate": []
+      },
+      "size": 49737
+    },
     {
       "title": "Assicurazione Neopatentati",
       "slug": "2026-12-21-assicurazione-neopatentati",
