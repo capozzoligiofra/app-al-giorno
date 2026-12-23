@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 101,
+  "count": 102,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,54 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Licenziare un Dipendente",
+      "slug": "2026-12-23-quanto-costa-licenziare",
+      "date": "2026-12-23",
+      "description": "Il conto diviso in tre: spettanze dovute comunque, ticket NASpI e rischio di una causa, con il confronto fra licenziamento e accordo.",
+      "category": "finanza-personale",
+      "tags": [
+        "licenziamento",
+        "ticket naspi",
+        "tfr",
+        "lavoro",
+        "impresa"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "single-column",
+        "palette": "grigio-carta",
+        "font": "serif-editoriale"
+      },
+      "business": {
+        "keyword": "quanto costa licenziare un dipendente",
+        "keywords": [
+          "ticket licenziamento calcolo",
+          "costo licenziamento dipendente",
+          "quanto si paga per licenziare",
+          "indennità licenziamento illegittimo calcolo"
+        ],
+        "intent": "Il piccolo imprenditore che ha capito di aver sbagliato assunzione e vuole sapere, prima di chiamare il consulente del lavoro, quanto gli costa davvero chiudere il rapporto.",
+        "target": "Titolari di microimprese, artigiani, negozianti e studi professionali con 1-20 dipendenti, 35-60 anni, che fanno il conto dal telefono.",
+        "edge": "Separa le tre voci che nessuno separa: ciò che è dovuto comunque (TFR, ratei, ferie), il costo vero della decisione (preavviso indennizzato più ticket NASpI al 41% del massimale per mese) e il rischio di causa, col regime giusto per data di assunzione e dimensione.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra le tre strade",
+          "Calendario degli adempimenti",
+          "Prospetto stampabile"
+        ],
+        "affiliate": []
+      },
+      "size": 51075
+    },
     {
       "title": "Conviene la Surroga del Mutuo",
       "slug": "2026-12-22-conviene-surroga-mutuo",
