@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 102,
+  "count": 103,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,54 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Facciata del Condominio",
+      "slug": "2026-12-24-facciata-condominio",
+      "date": "2026-12-24",
+      "description": "Stima il costo di rifacimento della facciata: ponteggio, lavorazioni al mq, professionisti, IVA, e quanto tocca a ogni condomino.",
+      "category": "casa-cucina",
+      "tags": [
+        "condominio",
+        "facciata",
+        "ponteggio",
+        "millesimi",
+        "preventivo"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "sheet",
+        "palette": "terracotta",
+        "font": "mono-tecnico"
+      },
+      "business": {
+        "keyword": "quanto costa rifare la facciata di un condominio",
+        "keywords": [
+          "costo rifacimento facciata condominio al mq",
+          "quanto costa il ponteggio al mq",
+          "ripartizione spese facciata millesimi",
+          "costo tinteggiatura facciata condominio"
+        ],
+        "intent": "Il condomino che ha in mano la convocazione dell'assemblea con il preventivo da approvare e vuole sapere se la cifra e normale e quanto tocca esattamente a lui.",
+        "target": "Condomini e amministratori, 35-70 anni, che leggono la convocazione dal telefono prima dell'assemblea.",
+        "edge": "Separa le tre voci che nessuno separa (ponteggio, lavorazioni al mq, professionisti), calcola IVA 10% e parcelle con cassa e IVA 22% a parte, e arriva alla quota del singolo condomino per millesimi. Nessun contatto da lasciare.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Quota per millesimi e rata mensile",
+          "Confronto con il cappotto termico",
+          "Prospetto stampabile del computo"
+        ],
+        "affiliate": []
+      },
+      "size": 59078
+    },
     {
       "title": "Quanto Costa Licenziare un Dipendente",
       "slug": "2026-12-23-quanto-costa-licenziare",
