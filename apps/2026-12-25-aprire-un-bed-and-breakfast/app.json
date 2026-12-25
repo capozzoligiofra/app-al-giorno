@@ -1,0 +1,33 @@
+{
+  "title": "Quanto Costa Aprire un B&B",
+  "slug": "2026-12-25-aprire-un-bed-and-breakfast",
+  "date": "2026-12-25",
+  "description": "Costi di avvio, spese di gestione e commissioni dei portali di un B&B, con le notti da vendere ogni anno perché il conto torni.",
+  "category": "finanza-personale",
+  "tags": ["bed and breakfast", "ospitalità", "affitti brevi", "costi"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "tabs", "palette": "arancio-caldo", "font": "serif-editoriale" },
+  "business": {
+    "keyword": "quanto costa aprire un bed and breakfast",
+    "keywords": ["quanto costa aprire un b&b", "aprire un bed and breakfast conviene", "costi gestione bed and breakfast", "quanto rende un b&b"],
+    "intent": "Chi ha due stanze libere in casa e vuole sapere, prima di muoversi, quanto deve investire, quanto gli resta in tasca ogni anno e quante notti deve vendere perché il conto torni.",
+    "target": "Proprietari di casa 40-65 anni con stanze inutilizzate, in zone turistiche o di passaggio; spesso da telefono, la sera.",
+    "competitors": ["Qonto / Finom (blog bancari con form 'apri il conto')", "TeamSystem e Smoobu (gestionali per strutture, con prova gratuita)", "SumUp e portali di settore: articoli che rispondono 'dipende dalla regione'"],
+    "edge": "Nessuno dei primi risultati mette una cifra: qui i tre blocchi (avvio, gestione, commissioni) diventano un conto vero, con il pareggio in notti vendute e il confronto onesto con l'affitto 4+4.",
+    "monetization": ["adsense", "affiliate", "pro", "support"],
+    "pro": [
+      "Confronto con agenzia e affitto 4+4",
+      "Pareggio al variare della tariffa media",
+      "Prospetto stampabile"
+    ],
+    "affiliate": [
+      { "t": "Set di biancheria per camere (3 cambi)", "q": "set lenzuola matrimoniali cotone hotel" },
+      { "t": "Set cortesia e bollitore da camera", "q": "set cortesia camera bed and breakfast bollitore" },
+      { "t": "Cassaforte elettronica da camera", "q": "cassaforte elettronica da camera albergo" }
+    ]
+  }
+}
