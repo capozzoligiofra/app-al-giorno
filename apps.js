@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 104,
+  "count": 105,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,53 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Conviene il Fondo Pensione",
+      "slug": "2026-12-26-conviene-il-fondo-pensione",
+      "date": "2026-12-26",
+      "description": "Conviene il fondo pensione o il TFR in azienda? Confronta i due montanti netti, il risparmio fiscale e il rendimento di pareggio.",
+      "category": "finanza-personale",
+      "tags": [
+        "pensione",
+        "tfr",
+        "fondo pensione",
+        "fisco"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "card-stack",
+        "palette": "viola-elettrico",
+        "font": "sans-geometrico"
+      },
+      "business": {
+        "keyword": "conviene il fondo pensione",
+        "keywords": [
+          "tfr in azienda o fondo pensione",
+          "fondo pensione conviene davvero",
+          "quanto rende il fondo pensione",
+          "tassazione fondo pensione"
+        ],
+        "intent": "Chi deve decidere dove mandare il TFR, o se aprire un fondo pensione, e vuole vedere i due montanti netti affiancati senza lasciare il numero di telefono a una banca.",
+        "target": "Lavoratori dipendenti 25-55 anni, da telefono, spesso dopo aver ricevuto la busta arancione o il modulo TFR dal datore di lavoro.",
+        "edge": "Separa i tre pezzi che nessuno separa (deduzione, tassazione finale, rendimento netto dei costi), mostra il rendimento di pareggio e non chiede nessun dato personale.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto affiancato: azienda, fondo negoziale, fondo aperto",
+          "Simulazione dei costi (ISC) e degli anni alla pensione",
+          "Prospetto anno per anno stampabile"
+        ],
+        "affiliate": []
+      },
+      "size": 50663
+    },
     {
       "title": "Quanto Costa Aprire un B&B",
       "slug": "2026-12-25-aprire-un-bed-and-breakfast",
