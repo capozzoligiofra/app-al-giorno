@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tasse sulle criptovalute: calcolo plusvalenza e imposta</title>
+<meta name="description" content="Calcola le tasse sulle criptovalute: plusvalenza operazione per operazione con criterio LIFO, imposta sostitutiva, bollo del 2 per mille e quadro RW. Gratis.">
+<link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-27-tasse-criptovalute/">
+<meta name="theme-color" content="#f4f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Tasse sulle criptovalute: calcolo plusvalenza e imposta">
+<meta property="og:description" content="Inserisci acquisti e vendite: il tool abbina i lotti con il criterio LIFO, compensa le minusvalenze e calcola imposta sostitutiva, bollo del 2 per mille e righe del quadro RT.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-27-tasse-criptovalute/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Tasse sulle Criptovalute",
+  "description": "Calcolatore delle tasse sulle criptovalute in Italia. Si inseriscono gli acquisti e le vendite di ogni cripto-attività e il tool ricostruisce i lotti, abbina ogni cessione con il criterio LIFO previsto dal regime dichiarativo, calcola plusvalenze e minusvalenze operazione per operazione, le compensa fra loro, scomputa le minusvalenze riportate dagli anni precedenti e applica l’imposta sostitutiva dell’anno scelto: 26 per cento sui realizzi fino al 31 dicembre 2025 e 33 per cento su quelli dal 1 gennaio 2026, con la soglia di rilevanza di 2.000 euro ancora valida solo per il 2023 e il 2024. Calcola anche l’imposta del 2 per mille sul valore delle cripto-attività detenute a fine anno, ragguagliata ai giorni di possesso, e indica la minusvalenza residua riportabile nei quattro periodi d’imposta successivi. Funziona offline, senza registrazione e senza caricare la cronologia dell’exchange su un server.",
+  "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-27-tasse-criptovalute/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quante tasse si pagano sulle criptovalute?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sulla plusvalenza netta si paga un’imposta sostitutiva: il 26 per cento se la vendita è avvenuta entro il 31 dicembre 2025, il 33 per cento se è avvenuta dal 1 gennaio 2026 in poi. Conta la data del realizzo, non quella dell’acquisto: una cripto comprata nel 2019 e venduta a marzo 2026 sconta comunque il 33 per cento. La vecchia soglia dei 2.000 euro sotto la quale non si pagava nulla vale solo per il 2023 e il 2024: dal 2025 ogni plusvalenza è tassata dal primo euro. Oltre all’imposta sulla plusvalenza c’è un secondo conto che si paga anche senza aver venduto niente, cioè il 2 per mille sul valore delle cripto detenute a fine anno." }
+    },
+    {
+      "@type": "Question",
+      "name": "Devo dichiarare le criptovalute anche se non ho venduto?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì. Il monitoraggio nel quadro RW (quadro W nei modelli più recenti) scatta sul semplice possesso di cripto-attività su wallet ed exchange, con il codice bene 21, indipendentemente dal fatto che siano state fatte operazioni. Insieme al monitoraggio si versa l’imposta del 2 per mille sul valore a fine anno, ragguagliata ai giorni di possesso, a meno che un intermediario italiano non l’abbia già applicata come imposta di bollo. Chi non vende nulla non compila il quadro RT ma non è esonerato dal quadro RW, ed è proprio da qui che arrivano la maggior parte delle lettere di compliance." }
+    },
+    {
+      "@type": "Question",
+      "name": "Convertire bitcoin in stablecoin e una vendita?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì, è un realizzo a tutti gli effetti. Non costituisce realizzo solo la permuta fra cripto-attività aventi le stesse caratteristiche e funzioni, per esempio uno scambio fra due token sostanzialmente equivalenti. Scambiare bitcoin con una stablecoin, o con un altro token con funzioni diverse, chiude la posizione e fa emergere plusvalenza o minusvalenza, anche se non è mai arrivato un euro sul conto corrente. Lo stesso vale quando si pagano beni o servizi in cripto. È l’errore più frequente e più costoso: chi ha fatto decine di swap senza mai prelevare pensa di non dover dichiarare nulla, e invece ha realizzato ogni volta." }
+    },
+    {
+      "@type": "Question",
+      "name": "Si usa il LIFO o il costo medio ponderato?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dipende dal regime. Nel regime dichiarativo, quello di chi compila da sé il quadro RT, il costo si determina con il criterio LIFO: si considerano cedute per prime le quantità acquistate più di recente. Nel regime del risparmio amministrato, quando un intermediario italiano fa da sostituto d’imposta, si applica invece il costo medio ponderato per ogni categoria omogenea di cripto-attività, come chiarito dalla risposta a interpello 135 del 2025. A parità di vendita i due criteri danno imposte molto diverse: nell’esempio della guida la differenza è di 660 euro su una sola operazione. Il confronto fra i due metodi è disponibile con il Pass Pro." }
+    },
+    {
+      "@type": "Question",
+      "name": "Cosa succede se ho perso gli estratti conto dell’exchange?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Il costo di acquisto va documentato con elementi certi e precisi. Se manca la documentazione, il costo è assunto pari a zero e l’intero corrispettivo incassato diventa plusvalenza tassabile: su una vendita da 10.000 euro significa pagare 3.300 euro invece di qualche centinaio. Per questo il primo passo non è il calcolo ma il recupero dei report: quasi tutti gli exchange permettono ancora di scaricare lo storico completo delle transazioni, e vale la pena farlo prima di chiudere un account. In questo tool le cessioni senza lotti di acquisto corrispondenti vengono segnalate con l’avviso costo non documentato, così si vede subito quanto pesa il buco." }
+    },
+    {
+      "@type": "Question",
+      "name": "Le minusvalenze sulle criptovalute si possono recuperare?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì. Le minusvalenze realizzate nell’anno si compensano con le plusvalenze dello stesso anno e l’eccedenza si riporta in avanti, a scomputo delle plusvalenze dei quattro periodi d’imposta successivi, a condizione di indicarla nella dichiarazione dell’anno in cui è maturata. È un punto che vale soldi veri per chi ha venduto in perdita nel 2022 o nel 2024 e ha guadagnato dopo: la perdita non dichiarata a suo tempo, però, non si recupera. Il tool mostra la minusvalenza residua e l’ultimo anno utile per usarla." }
+    }
+  ]
+}
+</script>
+<style>
+  /* Palette nero-neon, font mono-tecnico, layout list-detail. */
+  :root{
+    --bg:#f4f5f0; --panel:#ffffff; --panel2:#fafbf7; --ink:#15171a; --soft:#5a5f66;
+    --line:#d6dace; --neon:#2f7d00; --neon-ink:#ffffff; --pos:#2f7d00; --neg:#b4231b;
+    --warn:#8a5b00; --r:5px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0b0d; --panel:#131519; --panel2:#0f1115; --ink:#eef1e8; --soft:#99a0a7;
+      --line:#272b31; --neon:#c8ff38; --neon-ink:#0a0b0d; --pos:#c8ff38; --neg:#ff6f61;
+      --warn:#ffc24d;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; padding:0 0 5.5rem; background:var(--bg); color:var(--ink);
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:16px; line-height:1.55; overflow-x:hidden;
+  }
+  .wrap{max-width:62rem; margin:0 auto; padding:0 .9rem}
+  a{color:var(--ink); text-underline-offset:3px}
+  .su{display:inline-flex; align-items:center; min-height:44px; padding:.5rem .1rem; font-size:.9375rem; letter-spacing:.04em; color:var(--soft)}
+  h1{font-size:1.5rem; line-height:1.25; margin:.2rem 0 .5rem; letter-spacing:-.01em}
+  h2{font-size:1.15rem; margin:2rem 0 .5rem; letter-spacing:-.01em}
+  h3{font-size:1rem; margin:1.4rem 0 .35rem}
+  p{margin:.6rem 0}
+  .lead{color:var(--soft); font-size:1rem; margin-bottom:1rem}
+  .kicker{font-size:.875rem; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); margin:0 0 .3rem}
+
+  /* ---- barra anno ---- */
+  .anni{display:flex; gap:.4rem; flex-wrap:wrap; margin:.2rem 0 .9rem}
+  .anni button{
+    flex:1 1 auto; min-width:4.6rem; min-height:46px; padding:.5rem .4rem; cursor:pointer;
+    background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:var(--r);
+    font:inherit; font-size:1rem;
+  }
+  .anni button[aria-pressed="true"]{background:var(--neon); color:var(--neon-ink); border-color:var(--neon); font-weight:700}
+  .regola{font-size:.875rem; color:var(--soft); margin:-.4rem 0 1rem; border-left:2px solid var(--neon); padding-left:.6rem}
+
+  /* ---- list-detail ---- */
+  .ld{display:block}
+  .pane{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:.9rem}
+  .pane+.pane{margin-top:.9rem}
+  .pane>h2{margin-top:0}
+  .ops{list-style:none; margin:.4rem 0 0; padding:0}
+  .ops li{margin:0 0 .5rem}
+  .op{
+    width:100%; text-align:left; cursor:pointer; font:inherit; font-size:1rem; color:var(--ink);
+    background:var(--panel2); border:1px solid var(--line); border-left:3px solid var(--line);
+    border-radius:var(--r); padding:.55rem .6rem; min-height:56px; display:block;
+  }
+  .op[data-t="vendita"]{border-left-color:var(--neon)}
+  .op[aria-current="true"]{outline:2px solid var(--neon); outline-offset:1px}
+  .op .r1{display:flex; justify-content:space-between; gap:.5rem; align-items:baseline}
+  .op .tag{font-size:.875rem; letter-spacing:.1em; text-transform:uppercase; color:var(--soft)}
+  .op .r2{display:flex; justify-content:space-between; gap:.5rem; font-size:.9375rem; color:var(--soft)}
+  .op b{font-weight:700}
+  .esito.pos{color:var(--pos)} .esito.neg{color:var(--neg)}
+  .vuoto{color:var(--soft); font-size:.9375rem; border:1px dashed var(--line); border-radius:var(--r); padding:.9rem; text-align:center}
+  .fuori{font-size:.875rem; color:var(--soft); margin-top:.6rem}
+
+  /* ---- form ---- */
+  .campo{margin:.7rem 0}
+  .campo label{display:block; font-size:.875rem; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); margin-bottom:.25rem}
+  input[type=text],input[type=number],input[type=date],select{
+    width:100%; min-height:48px; padding:.5rem .6rem; font:inherit; font-size:1rem;
+    background:var(--panel2); color:var(--ink); border:1px solid var(--line); border-radius:var(--r);
+  }
+  input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--neon); outline-offset:2px}
+  .seg{display:flex; gap:.4rem}
+  .seg button{
+    flex:1; min-height:48px; font:inherit; font-size:1rem; cursor:pointer; border-radius:var(--r);
+    background:var(--panel2); color:var(--ink); border:1px solid var(--line);
+  }
+  .seg button[aria-pressed="true"]{background:var(--neon); color:var(--neon-ink); border-color:var(--neon); font-weight:700}
+  .due{display:flex; gap:.6rem}
+  .due>*{flex:1; min-width:0}
+  .aiuto{font-size:.875rem; color:var(--soft); margin:.25rem 0 0}
+  .err{font-size:.9375rem; color:var(--neg); margin:.5rem 0 0; min-height:1.2em}
+  .riga-btn{display:flex; gap:.5rem; margin-top:.9rem; flex-wrap:wrap}
+  .btn{
+    min-height:48px; padding:.6rem 1rem; font:inherit; font-size:1rem; cursor:pointer;
+    border-radius:var(--r); border:1px solid var(--line); background:var(--panel2); color:var(--ink);
+  }
+  .btn.primo{background:var(--neon); color:var(--neon-ink); border-color:var(--neon); font-weight:700}
+  .btn.danno{color:var(--neg); border-color:var(--neg)}
+  .btn:disabled{opacity:.5; cursor:default}
+
+  /* ---- risultato ---- */
+  .out{border:1px solid var(--neon); border-radius:var(--r); background:var(--panel); padding:.9rem; margin:.9rem 0}
+  .totale{font-size:2rem; line-height:1.1; font-weight:700; margin:.1rem 0 .2rem; letter-spacing:-.02em}
+  .vociox{list-style:none; margin:.8rem 0 0; padding:.7rem 0 0; border-top:1px dashed var(--line)}
+  .vociox li{display:flex; justify-content:space-between; gap:.8rem; padding:.3rem 0; font-size:1rem; align-items:baseline}
+  .vociox li span:first-child{color:var(--soft)}
+  .vociox li.sep{border-top:1px solid var(--line); margin-top:.4rem; padding-top:.6rem; font-weight:700}
+  .vociox li.sep span:first-child{color:var(--ink)}
+  .nota{font-size:.875rem; color:var(--soft); margin:.8rem 0 0}
+  .avviso{font-size:.9375rem; color:var(--warn); border:1px solid var(--warn); border-radius:var(--r); padding:.55rem .7rem; margin:.7rem 0 0}
+
+  /* ---- barra azione fissa (pollice) ---- */
+  .barra{
+    position:fixed; left:0; right:0; bottom:0; z-index:30; background:var(--panel);
+    border-top:1px solid var(--line); padding:.6rem .9rem calc(.6rem + env(safe-area-inset-bottom));
+  }
+  .barra .btn{width:100%}
+  .barra .due .btn{width:auto}
+
+  /* ---- tabelle/prospetti ---- */
+  .tab{list-style:none; margin:.6rem 0 0; padding:0}
+  .tab li{display:flex; justify-content:space-between; gap:.6rem; padding:.45rem 0; border-bottom:1px dashed var(--line); font-size:.9375rem}
+  .tab li span:first-child{color:var(--soft)}
+  pre.prosp{
+    white-space:pre-wrap; word-break:break-word; font:inherit; font-size:.9375rem;
+    background:var(--panel2); border:1px solid var(--line); border-radius:var(--r); padding:.7rem; margin:.7rem 0 0;
+  }
+  section[data-pro]{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:.9rem; margin:.9rem 0}
+  section[data-pro] h2{margin-top:0; font-size:1.05rem}
+
+  /* ---- guida ---- */
+  #guida{margin-top:2.2rem}
+  #guida p,#guida li{font-size:1rem}
+  #guida ul{padding-left:1.1rem}
+  #guida li{margin:.35rem 0}
+  .fonte{font-size:.875rem; color:var(--soft); border-top:1px solid var(--line); margin-top:2rem; padding-top:.9rem}
+  footer{font-size:.875rem; color:var(--soft); padding:1rem 0 0}
+  footer a{color:var(--soft)}
+  .correlate{list-style:none; margin:.4rem 0 .8rem; padding:0}
+  .correlate a{display:flex; align-items:center; min-height:46px; padding:.4rem .6rem; margin-bottom:.4rem; border:1px solid var(--line); border-radius:var(--r); color:var(--ink); text-decoration:none; font-size:1rem}
+  .correlate a::before{content:"\2192"; color:var(--neon); margin-right:.5rem}
+  .vis-nascosta{display:none}
+
+  @media (min-width:700px){
+    .wrap{padding:0 1.4rem}
+    h1{font-size:2rem}
+    body{padding-bottom:1rem}
+    .barra{position:static; border-top:0; background:transparent; padding:.2rem 0 0}
+    .barra .btn{width:auto; min-width:14rem}
+    .ld{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:.9rem; align-items:start}
+    .pane+.pane{margin-top:0}
+    .vis-nascosta{display:block}
+    .solo-mobile{display:none}
+  }
+  @media print{
+    .barra,.anni,#guida,.su,[data-ad],[data-affiliate],[data-support],.no-print{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="su" href="../../index.html">&larr; Tutte le app</a>
+
+<p class="kicker">Quadro RT e RW</p>
+<h1>Tasse sulle criptovalute: quanto paghi</h1>
+<p class="lead">Inserisci acquisti e vendite: il tool ricostruisce i lotti, abbina ogni cessione con il criterio LIFO e calcola l&rsquo;imposta. I dati restano sul tuo telefono.</p>
+
+<div class="anni" role="group" aria-label="Anno d'imposta">
+  <button type="button" data-anno="2023">2023</button>
+  <button type="button" data-anno="2024">2024</button>
+  <button type="button" data-anno="2025">2025</button>
+  <button type="button" data-anno="2026">2026</button>
+</div>
+<p class="regola" id="regola"></p>
+
+<div class="ld">
+  <div class="pane" id="pane-elenco">
+    <h2>Le tue operazioni</h2>
+    <p class="aiuto">Metti <b>tutti</b> gli acquisti, anche degli anni passati: servono a stabilire il costo. L&rsquo;imposta viene calcolata solo sulle vendite dell&rsquo;anno scelto.</p>
+    <ul class="ops" id="ops"></ul>
+    <div class="vuoto" id="vuoto">
+      Nessuna operazione.<br>Aggiungine una, oppure
+      <button type="button" class="btn" id="esempio" style="margin-top:.6rem">carica un esempio</button>
+    </div>
+    <p class="fuori" id="fuori"></p>
+  </div>
+
+  <div class="pane" id="pane-dettaglio" hidden>
+    <button type="button" class="btn solo-mobile" id="indietro" style="margin-bottom:.6rem">&larr; Elenco</button>
+    <h2 id="titolo-dettaglio">Nuova operazione</h2>
+    <div class="campo">
+      <label id="lbl-tipo">Tipo di operazione</label>
+      <div class="seg" role="group" aria-labelledby="lbl-tipo">
+        <button type="button" data-tipo="acquisto">Acquisto</button>
+        <button type="button" data-tipo="vendita">Vendita</button>
+      </div>
+      <p class="aiuto" id="aiuto-tipo"></p>
+    </div>
+    <div class="due">
+      <div class="campo">
+        <label for="asset">Cripto</label>
+        <input type="text" id="asset" list="assets" placeholder="BTC" autocomplete="off" enterkeyhint="next" maxlength="12">
+        <datalist id="assets">
+          <option value="BTC"></option><option value="ETH"></option><option value="SOL"></option>
+          <option value="XRP"></option><option value="ADA"></option><option value="USDT"></option>
+          <option value="USDC"></option><option value="DOGE"></option><option value="BNB"></option>
+        </datalist>
+      </div>
+      <div class="campo">
+        <label for="data">Data</label>
+        <input type="date" id="data" enterkeyhint="next">
+      </div>
+    </div>
+    <div class="campo">
+      <label for="qta">Quantit&agrave;</label>
+      <input type="text" id="qta" inputmode="decimal" placeholder="0,15" autocomplete="off" enterkeyhint="next">
+    </div>
+    <div class="campo">
+      <label for="euro" id="lbl-euro">Corrispettivo in euro</label>
+      <input type="text" id="euro" inputmode="decimal" placeholder="16500" autocomplete="off" enterkeyhint="done">
+      <p class="aiuto" id="aiuto-euro"></p>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <div class="riga-btn">
+      <button type="button" class="btn primo" id="salva">Salva operazione</button>
+      <button type="button" class="btn danno" id="elimina" hidden>Elimina</button>
+    </div>
+  </div>
+</div>
+
+<div class="barra">
+  <button type="button" class="btn primo" id="azione">+ Aggiungi operazione</button>
+</div>
+
+
+<h2>Il conto</h2>
+<div class="out" id="risultato" aria-live="polite"></div>
+
+<div data-ad="top"></div>
+
+<h2>Giacenza e minusvalenze</h2>
+<p class="aiuto">Servono per l&rsquo;imposta del 2 per mille e per scomputare le perdite degli anni scorsi: cambiandoli il conto qui sopra si aggiorna da solo.</p>
+<div class="pane">
+  <div class="due">
+    <div class="campo">
+      <label for="valore31">Valore al 31 dicembre (&euro;)</label>
+      <input type="text" id="valore31" inputmode="decimal" placeholder="0" autocomplete="off">
+      <p class="aiuto">Tutte le cripto che possiedi a fine anno, al cambio della piattaforma.</p>
+    </div>
+    <div class="campo">
+      <label for="giorni">Giorni di possesso</label>
+      <input type="text" id="giorni" inputmode="numeric" placeholder="365" autocomplete="off">
+      <p class="aiuto">Se hai posseduto cripto tutto l&rsquo;anno, lascia il massimo.</p>
+    </div>
+  </div>
+  <div class="campo">
+    <label for="pregresse">Minusvalenze riportate dagli anni precedenti (&euro;)</label>
+    <input type="text" id="pregresse" inputmode="decimal" placeholder="0" autocomplete="off">
+    <p class="aiuto">Perdite gi&agrave; dichiarate e non ancora utilizzate, maturate al massimo quattro anni prima.</p>
+  </div>
+  <div class="campo">
+    <label for="bollo-no">Imposta di bollo</label>
+    <select id="bollo-no">
+      <option value="0">La devo versare io (wallet o exchange estero)</option>
+      <option value="1">L&rsquo;ha gi&agrave; applicata un intermediario italiano</option>
+    </select>
+  </div>
+</div>
+
+
+<section data-pro="Confronto LIFO e costo medio ponderato">
+  <h2>Confronto LIFO e costo medio ponderato</h2>
+  <p class="aiuto">Lo stesso identico storico, calcolato con i due criteri ammessi: nel regime dichiarativo si usa il LIFO, nel risparmio amministrato il costo medio ponderato. La differenza d&rsquo;imposta non &egrave; mai piccola.</p>
+  <ul class="tab" id="confronto"></ul>
+  <p class="nota" id="confronto-nota"></p>
+</section>
+
+<section data-pro="Prospetto stampabile per quadro RT e RW">
+  <h2>Prospetto per il quadro RT e RW</h2>
+  <p class="aiuto">Le righe da riportare in dichiarazione, con il dettaglio di ogni cessione e dei lotti abbinati: da stampare o salvare in PDF per il commercialista.</p>
+  <div class="riga-btn">
+    <button type="button" class="btn" id="stampa">Stampa il prospetto</button>
+  </div>
+  <pre class="prosp" id="prospetto"></pre>
+</section>
+
+<section data-pro="Esporta il dettaglio operazioni in CSV">
+  <h2>Esporta in CSV</h2>
+  <p class="aiuto">Tutte le operazioni e i risultati riga per riga, da aprire in Excel o Fogli Google e allegare alla documentazione.</p>
+  <div class="riga-btn">
+    <a class="btn" id="csv" download="tasse-criptovalute.csv" href="#" role="button">Scarica il CSV</a>
+  </div>
+</section>
+
+<div data-affiliate data-title="Per mettere al sicuro quello che dichiari" data-items='[{"t":"Hardware wallet Ledger Nano","q":"ledger nano hardware wallet"},{"t":"Hardware wallet Trezor","q":"trezor hardware wallet"},{"t":"Guida alla fiscalit&agrave; delle criptovalute","q":"libro fiscalita criptovalute"}]'></div>
+
+<section id="guida">
+  <h2>Come funziona il calcolo delle tasse sulle criptovalute</h2>
+  <p>Il conto si divide in tre blocchi che quasi nessuna guida separa, ed &egrave; per questo che le cifre che si leggono in giro non tornano mai. Il primo blocco &egrave; la <strong>plusvalenza</strong>: non si calcola sul valore di oggi del portafoglio, ma sulla differenza fra il corrispettivo incassato e il costo di acquisto, operazione per operazione. Il secondo &egrave; l&rsquo;<strong>imposta sostitutiva</strong> che si applica a quella plusvalenza. Il terzo sono le due voci che si pagano anche senza aver venduto nulla: il monitoraggio nel quadro RW e l&rsquo;imposta del 2 per mille sul valore a fine anno. Chi riceve una lettera di compliance, nove volte su dieci, ha sbagliato il terzo blocco, non il primo.</p>
+  <p>Il punto che decide davvero quanto si paga &egrave; un altro ancora: <strong>come si stabilisce il costo di acquisto quando si &egrave; comprato a pi&ugrave; riprese</strong>. Nel regime dichiarativo, quello di chi compila da s&eacute; la dichiarazione, si usa il criterio LIFO: si considerano cedute per prime le quantit&agrave; comprate pi&ugrave; di recente. &Egrave; questo il criterio che il tool applica di base, ricostruendo i lotti in ordine di data.</p>
+
+  <h2>Che cosa conta come vendita</h2>
+  <p>Non serve che arrivino euro sul conto corrente perch&eacute; ci sia un realizzo. Costituiscono cessione: la vendita contro euro o altra valuta avente corso legale, lo scambio con una cripto-attivit&agrave; avente caratteristiche e funzioni diverse (quindi anche la conversione in una stablecoin), e il pagamento di beni o servizi in cripto. Non costituisce realizzo la sola permuta fra cripto-attivit&agrave; con le stesse caratteristiche e funzioni. Chi ha fatto decine di swap senza mai prelevare &egrave; convinto di non dover dichiarare niente: nella maggior parte dei casi ha realizzato a ogni swap.</p>
+
+  <h2>Un esempio con numeri veri</h2>
+  <p>Marco compra 0,20 BTC a giugno 2024 per 11.000 euro e altri 0,10 BTC a febbraio 2025 per 9.500 euro. A marzo 2026 ne vende 0,15 incassando 16.500 euro. Con il LIFO si considerano ceduti prima i 0,10 BTC comprati nel 2025, costati 9.500 euro, e poi 0,05 dei 0,20 del 2024, cio&egrave; 2.750 euro: il costo abbinato &egrave; 12.250 euro e la plusvalenza 4.250 euro. A novembre dello stesso anno vende 2 ETH, comprati a 5.800 euro, incassandone 4.900: una minusvalenza di 900 euro, che si compensa. La plusvalenza netta del 2026 &egrave; quindi 3.350 euro e l&rsquo;imposta sostitutiva al 33 per cento &egrave; <strong>1.105,50 euro</strong>.</p>
+  <p>Se Marco fosse stato nel risparmio amministrato, con il costo medio ponderato il costo dei 0,15 BTC sarebbe stato 10.250 euro (0,30 BTC pagati in tutto 20.500, cio&egrave; 68.333 euro al bitcoin) e la plusvalenza 6.250 anzich&eacute; 4.250. Netto 5.350, imposta 1.765,50 euro: <strong>660 euro di differenza su una sola vendita</strong>, a parit&agrave; di operazioni. Non &egrave; una scelta libera, dipende dal regime, ma sapere quanto pesa aiuta a capire se conviene passare a un intermediario italiano o restare dichiarativi.</p>
+
+  <h2>Aliquota, soglia e scadenze</h2>
+  <ul>
+    <li><strong>26 per cento</strong> sulle plusvalenze realizzate fino al 31 dicembre 2025.</li>
+    <li><strong>33 per cento</strong> su quelle realizzate dal 1&deg; gennaio 2026. Conta la data della vendita, non quella dell&rsquo;acquisto.</li>
+    <li>La <strong>soglia di 2.000 euro</strong>, sotto la quale la plusvalenza non era rilevante, vale solo per il 2023 e il 2024: la legge di bilancio 2025 l&rsquo;ha abolita, quindi dal 2025 si paga dal primo euro.</li>
+    <li>Restano al 26 per cento i token di moneta elettronica denominati in euro conformi al regolamento MiCA e gli ETP o ETN che replicano le cripto.</li>
+    <li>Le plusvalenze si dichiarano nel <strong>quadro RT</strong>, il possesso nel <strong>quadro RW</strong> con il codice bene 21. Le cessioni del 2026 finiscono nel modello Redditi PF 2027.</li>
+  </ul>
+
+  <h2>Le minusvalenze non si buttano</h2>
+  <p>Le minusvalenze si compensano con le plusvalenze dello stesso anno e l&rsquo;eccedenza si riporta a scomputo delle plusvalenze dei quattro periodi d&rsquo;imposta successivi. La condizione &egrave; averla indicata nella dichiarazione dell&rsquo;anno in cui &egrave; maturata: una perdita vera ma mai dichiarata non si recupera. Chi ha venduto in perdita nel 2022 o nel 2024 e ha guadagnato nel 2026 ha spesso diritto a pagare molto meno di quanto gli viene detto.</p>
+
+  <h2>Errori comuni</h2>
+  <ul>
+    <li><strong>Non dichiarare perch&eacute; non si &egrave; venduto.</strong> Il quadro RW e il 2 per mille si devono anche a portafoglio fermo.</li>
+    <li><strong>Considerare gli swap neutri.</strong> Ogni conversione verso un token con funzioni diverse &egrave; un realizzo.</li>
+    <li><strong>Calcolare sul saldo invece che sulle operazioni.</strong> La plusvalenza &egrave; la somma dei risultati di ogni cessione, non la differenza fra il valore di ieri e quello di oggi.</li>
+    <li><strong>Perdere gli estratti.</strong> Senza documentazione certa il costo si assume pari a zero e si tassa l&rsquo;intero incasso.</li>
+    <li><strong>Dimenticare le commissioni.</strong> Vanno sommate al costo di acquisto e sottratte dal corrispettivo di vendita.</li>
+    <li><strong>Usare il costo medio nel regime dichiarativo.</strong> Il criterio previsto &egrave; il LIFO: usarne un altro espone a rettifica.</li>
+  </ul>
+
+  <h2>Domande frequenti</h2>
+  <h3>Quante tasse si pagano sulle criptovalute?</h3>
+  <p>Il 26 per cento sulla plusvalenza netta se la vendita &egrave; del 2025 o prima, il 33 per cento se &egrave; del 2026 in avanti. Dal 2025 non c&rsquo;&egrave; pi&ugrave; nessuna franchigia. A questo si somma il 2 per mille sul valore detenuto a fine anno.</p>
+  <h3>Devo dichiarare le criptovalute anche se non ho venduto?</h3>
+  <p>S&igrave;: il monitoraggio nel quadro RW scatta sul semplice possesso, indipendentemente dalle operazioni, e con esso l&rsquo;imposta del 2 per mille, a meno che un intermediario italiano non l&rsquo;abbia gi&agrave; trattenuta come imposta di bollo.</p>
+  <h3>Convertire bitcoin in stablecoin &egrave; una vendita?</h3>
+  <p>S&igrave;. Solo la permuta fra cripto con le stesse caratteristiche e funzioni &egrave; fiscalmente neutra; lo scambio con una stablecoin chiude la posizione e fa emergere plusvalenza o minusvalenza.</p>
+  <h3>Si usa il LIFO o il costo medio ponderato?</h3>
+  <p>LIFO nel regime dichiarativo, costo medio ponderato per categoria omogenea nel risparmio amministrato, come chiarito dalla risposta a interpello 135 del 2025.</p>
+  <h3>Che succede se non ho pi&ugrave; gli estratti dell&rsquo;exchange?</h3>
+  <p>Il costo va provato con elementi certi e precisi; in mancanza si assume pari a zero e l&rsquo;intero corrispettivo diventa imponibile. Scarica lo storico prima di chiudere un account.</p>
+  <h3>Lo staking come viene tassato?</h3>
+  <p>Le ricompense non sono plusvalenze: sono un reddito a s&eacute; e vanno dichiarate come tali nell&rsquo;anno in cui sono percepite. Questo tool calcola le plusvalenze da cessione, non i proventi da staking: inseriscili a parte.</p>
+</section>
+
+<div data-ad="bottom"></div>
+<div data-support></div>
+
+<p class="fonte">Calcolo svolto secondo gli articoli 67 e 68 del TUIR come modificati dalla legge 197/2022, con la soglia di 2.000 euro abolita dalla legge 207/2024 e l&rsquo;aliquota al 33 per cento sui realizzi dal 1&deg; gennaio 2026. Criteri di determinazione del costo secondo la circolare 30/E del 2023 e la risposta a interpello 135 del 2025. &Egrave; una stima di orientamento: per la dichiarazione fa fede il modello Redditi PF e il parere del tuo commercialista.</p>
+
+<footer>
+  <p>Altri strumenti utili:</p>
+  <ul class="correlate">
+    <li><a href="../2026-10-28-rendimento-btp-netto/index.html">Calcola il rendimento netto dei BTP</a></li>
+    <li><a href="../2026-10-07-tasse-forfettario/index.html">Calcola le tasse in regime forfettario</a></li>
+  </ul>
+  <p>Questa pagina pu&ograve; contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+</footer>
+</div>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+(function () {
+  "use strict";
+  // Modello dati: S = { anno, ops[], valore31, giorni, pregresse, bolloAssolto }.
+  // Ogni operazione e { id, seq, tipo: "acquisto"|"vendita", asset, data: "YYYY-MM-DD", qta, euro }.
+  // Il motore ordina per data (poi per seq), costruisce i lotti di ogni asset e abbina le cessioni
+  // con criterio LIFO oppure a costo medio ponderato: due passate indipendenti, stesso storico.
+
+  var CHIAVE = "tasse-criptovalute:v1";
+
+  // Regole per anno d'imposta: aliquota dell'imposta sostitutiva e soglia di rilevanza.
+  var REGOLE = {
+    2023: { aliquota: 0.26, soglia: 2000, giorni: 365 },
+    2024: { aliquota: 0.26, soglia: 2000, giorni: 366 },
+    2025: { aliquota: 0.26, soglia: 0, giorni: 365 },
+    2026: { aliquota: 0.33, soglia: 0, giorni: 365 }
+  };
+  var ANNO_MIN = 2023, ANNO_MAX = 2026;
+
+  var S = { anno: 2026, ops: [], valore31: 0, giorni: 365, pregresse: 0, bolloAssolto: false };
+  var selId = null;       // operazione aperta nel dettaglio (null = nessuna)
+  var bozza = null;       // { tipo, asset, data, qta, euro } in corso di modifica
+  var seq = 0;
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  // ---- numeri -----------------------------------------------------------------
+  function num(v) {
+    if (typeof v === "number") return isFinite(v) ? v : 0;
+    var t = String(v == null ? "" : v).trim().replace(/\s|\u00a0|€/g, "");
+    if (!t) return NaN;
+    // "1.234,56" -> "1234.56"; "1,5" -> "1.5"; "1234.56" resta
+    if (t.indexOf(",") > -1) t = t.replace(/\./g, "").replace(",", ".");
+    else if ((t.match(/\./g) || []).length > 1) t = t.replace(/\./g, "");
+    var n = parseFloat(t);
+    return isFinite(n) ? n : NaN;
+  }
+  function eur(n) {
+    return (Math.round(n * 100) / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: "always" }) + " \u20ac";
+  }
+  function qty(n) {
+    var d = Math.abs(n) >= 1000 ? 2 : 8;
+    return n.toLocaleString("it-IT", { minimumFractionDigits: 0, maximumFractionDigits: d, useGrouping: "always" });
+  }
+  function clamp(n, a, b) { return n < a ? a : (n > b ? b : n); }
+  function oggiISO() { var d = new Date(); return d.toISOString().slice(0, 10); }
+  function nuovoId() {
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    return "op-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+  }
+
+  // ---- motore di calcolo ------------------------------------------------------
+  // Restituisce { cessioni: [...], giacenza: { ASSET: {qta, costo} } }.
+  function motore(ops, metodo) {
+    var sorted = ops.slice().sort(function (a, b) {
+      if (a.data !== b.data) return a.data < b.data ? -1 : 1;
+      return a.seq - b.seq;
+    });
+    var store = Object.create(null);
+    var cessioni = [];
+    for (var i = 0; i < sorted.length; i++) {
+      var op = sorted[i];
+      var s = store[op.asset] || (store[op.asset] = { lotti: [], qta: 0, costo: 0 });
+      if (op.tipo === "acquisto") {
+        s.lotti.push({ qta: op.qta, cu: op.qta > 0 ? op.euro / op.qta : 0, data: op.data });
+        s.qta += op.qta;
+        s.costo += op.euro;
+        continue;
+      }
+      var costo = 0, scoperta = 0, dettaglio = [];
+      if (metodo === "medio") {
+        var presa = Math.min(op.qta, s.qta);
+        var cu = s.qta > 1e-12 ? s.costo / s.qta : 0;
+        costo = presa * cu;
+        if (presa > 1e-12) dettaglio.push({ qta: presa, cu: cu, data: "medio ponderato" });
+        s.costo = Math.max(0, s.costo - costo);
+        s.qta = Math.max(0, s.qta - presa);
+        scoperta = op.qta - presa;
+      } else {
+        var resto = op.qta;
+        while (resto > 1e-12 && s.lotti.length) {
+          var l = s.lotti[s.lotti.length - 1];
+          var p = Math.min(l.qta, resto);
+          costo += p * l.cu;
+          dettaglio.push({ qta: p, cu: l.cu, data: l.data });
+          l.qta -= p;
+          resto -= p;
+          if (l.qta <= 1e-12) s.lotti.pop();
+        }
+        scoperta = resto;
+        s.qta = Math.max(0, s.qta - (op.qta - resto));
+        s.costo = Math.max(0, s.costo - costo);
+      }
+      cessioni.push({
+        id: op.id, asset: op.asset, data: op.data, qta: op.qta, euro: op.euro,
+        costo: costo, scoperta: scoperta, risultato: op.euro - costo, lotti: dettaglio
+      });
+    }
+    return { cessioni: cessioni, giacenza: store };
+  }
+
+  // Aggrega le cessioni di un anno e applica aliquota, soglia e compensazioni.
+  function conto(cessioni, anno, pregresse) {
+    var r = REGOLE[anno];
+    var pre = String(anno);
+    var dellAnno = cessioni.filter(function (c) { return c.data.slice(0, 4) === pre; });
+    var plus = 0, minus = 0, nonDoc = 0;
+    dellAnno.forEach(function (c) {
+      if (c.risultato >= 0) plus += c.risultato; else minus += -c.risultato;
+      if (c.scoperta > 1e-12) nonDoc++;
+    });
+    var netto = plus - minus;
+    var usate = netto > 0 ? Math.min(pregresse, netto) : 0;
+    var imponibile = Math.max(0, netto - usate);
+    var sottoSoglia = false;
+    if (r.soglia > 0 && imponibile > 0 && imponibile <= r.soglia) { sottoSoglia = true; imponibile = 0; }
+    var imposta = imponibile * r.aliquota;
+    var residuo = (pregresse - usate) + (netto < 0 ? -netto : 0);
+    return {
+      cessioni: dellAnno, altre: cessioni.length - dellAnno.length, nonDoc: nonDoc,
+      plus: plus, minus: minus, netto: netto, usate: usate, imponibile: imponibile,
+      sottoSoglia: sottoSoglia, aliquota: r.aliquota, soglia: r.soglia,
+      imposta: imposta, residuo: residuo
+    };
+  }
+
+  function bollo() {
+    if (S.bolloAssolto) return 0;
+    var g = clamp(S.giorni || 0, 0, REGOLE[S.anno].giorni);
+    return Math.max(0, S.valore31) * 0.002 * (g / REGOLE[S.anno].giorni);
+  }
+
+  // ---- persistenza -------------------------------------------------------------
+  function salva() {
+    try { localStorage.setItem(CHIAVE, JSON.stringify(S)); } catch (e) { /* storage non disponibile */ }
+  }
+  function carica() {
+    var raw = null;
+    try { raw = localStorage.getItem(CHIAVE); } catch (e) { return; }
+    if (!raw) return;
+    try {
+      var o = JSON.parse(raw);
+      if (!o || typeof o !== "object") return;
+      S.anno = clamp(parseInt(o.anno, 10) || 2026, ANNO_MIN, ANNO_MAX);
+      S.valore31 = Math.max(0, num(o.valore31) || 0);
+      S.giorni = clamp(parseInt(o.giorni, 10) || REGOLE[S.anno].giorni, 0, 366);
+      S.pregresse = Math.max(0, num(o.pregresse) || 0);
+      S.bolloAssolto = !!o.bolloAssolto;
+      S.ops = (Array.isArray(o.ops) ? o.ops : []).filter(valida).map(function (op, i) {
+        return {
+          id: String(op.id || nuovoId()), seq: typeof op.seq === "number" ? op.seq : i,
+          tipo: op.tipo === "vendita" ? "vendita" : "acquisto",
+          asset: String(op.asset).toUpperCase().slice(0, 12),
+          data: op.data, qta: num(op.qta), euro: num(op.euro)
+        };
+      });
+      seq = S.ops.reduce(function (m, op) { return Math.max(m, op.seq); }, 0) + 1;
+    } catch (e) { /* dati illeggibili: si riparte da zero */ }
+  }
+  function valida(op) {
+    return op && typeof op === "object" && typeof op.asset === "string" && op.asset.trim() &&
+      /^\d{4}-\d{2}-\d{2}$/.test(op.data || "") && num(op.qta) > 0 && num(op.euro) >= 0;
+  }
+
+  // ---- vista: elenco -----------------------------------------------------------
+  var cacheLifo = null;
+  function cessioniPerId() {
+    var m = Object.create(null);
+    (cacheLifo ? cacheLifo.cessioni : []).forEach(function (c) { m[c.id] = c; });
+    return m;
+  }
+
+  function disegnaElenco() {
+    var ul = $("ops"), vuoto = $("vuoto");
+    ul.textContent = "";
+    var mappa = cessioniPerId();
+    var ordinate = S.ops.slice().sort(function (a, b) {
+      if (a.data !== b.data) return a.data < b.data ? 1 : -1;
+      return b.seq - a.seq;
+    });
+    ordinate.forEach(function (op) {
+      var li = document.createElement("li");
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "op";
+      b.setAttribute("data-t", op.tipo);
+      b.setAttribute("data-id", op.id);
+      if (op.id === selId) b.setAttribute("aria-current", "true");
+
+      var r1 = document.createElement("div");
+      r1.className = "r1";
+      var sx = document.createElement("span");
+      sx.innerHTML = '<span class="tag">' + (op.tipo === "vendita" ? "Vendita" : "Acquisto") + "</span> <b>" + op.asset + "</b>";
+      var dx = document.createElement("span");
+      dx.textContent = qty(op.qta);
+      r1.append(sx, dx);
+
+      var r2 = document.createElement("div");
+      r2.className = "r2";
+      var d = document.createElement("span");
+      d.textContent = op.data.split("-").reverse().join("/");
+      var e = document.createElement("span");
+      var c = mappa[op.id];
+      if (op.tipo === "vendita" && c) {
+        var seg = document.createElement("span");
+        seg.className = "esito " + (c.risultato >= 0 ? "pos" : "neg");
+        seg.textContent = (c.risultato >= 0 ? "+" : "\u2212") + eur(Math.abs(c.risultato));
+        e.append(eur(op.euro) + "  ", seg);
+      } else {
+        e.textContent = eur(op.euro);
+      }
+      r2.append(d, e);
+      b.append(r1, r2);
+
+      if (op.tipo === "vendita" && c && c.scoperta > 1e-12) {
+        var w = document.createElement("div");
+        w.className = "r2";
+        w.innerHTML = '<span style="color:var(--warn)">costo non documentato su ' + qty(c.scoperta) + " " + op.asset + "</span>";
+        b.append(w);
+      }
+      li.append(b);
+      ul.append(li);
+    });
+    vuoto.hidden = S.ops.length > 0;
+    $("esempio").disabled = S.ops.length > 0;
+  }
+
+  // ---- vista: dettaglio ---------------------------------------------------------
+  var mqDesktop = window.matchMedia("(min-width: 700px)");
+
+  // Su desktop il pannello di destra non resta mai vuoto: senza selezione mostra il form in bianco.
+  function sincronizzaLayout() {
+    if (mqDesktop.matches) { if (!bozza) apriDettaglio(null, true); }
+    else $("pane-elenco").classList.remove("vis-nascosta");
+    aggiornaBarra();
+  }
+
+  function apriDettaglio(op, silenzioso) {
+    selId = op ? op.id : null;
+    bozza = op
+      ? { tipo: op.tipo, asset: op.asset, data: op.data, qta: String(op.qta).replace(".", ","), euro: String(op.euro).replace(".", ",") }
+      : { tipo: "acquisto", asset: "", data: oggiISO(), qta: "", euro: "" };
+    $("pane-dettaglio").hidden = false;
+    $("pane-elenco").classList.toggle("vis-nascosta", window.matchMedia("(max-width: 699.98px)").matches);
+    $("titolo-dettaglio").textContent = op ? "Modifica operazione" : "Nuova operazione";
+    $("elimina").hidden = !op;
+    $("asset").value = bozza.asset;
+    $("data").value = bozza.data;
+    $("qta").value = bozza.qta;
+    $("euro").value = bozza.euro;
+    $("err").textContent = "";
+    segmenti();
+    aggiornaBarra();
+    if (silenzioso) return;
+    if (op) { $("pane-dettaglio").scrollIntoView({ block: "start" }); }
+    else { setTimeout(function () { $("asset").focus(); }, 30); }
+  }
+  function chiudiDettaglio() {
+    selId = null; bozza = null;
+    $("pane-dettaglio").hidden = true;
+    $("pane-elenco").classList.remove("vis-nascosta");
+    disegnaElenco();
+    aggiornaBarra();
+    sincronizzaLayout();
+  }
+  function segmenti() {
+    var v = bozza ? bozza.tipo : "acquisto";
+    Array.prototype.forEach.call(document.querySelectorAll("[data-tipo]"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-tipo") === v ? "true" : "false");
+    });
+    $("lbl-euro").textContent = v === "vendita" ? "Corrispettivo incassato (\u20ac)" : "Costo totale pagato (\u20ac)";
+    $("aiuto-euro").textContent = v === "vendita"
+      ? "Quanto hai incassato, al netto delle commissioni di vendita."
+      : "Quanto hai speso in tutto, commissioni di acquisto comprese.";
+    $("aiuto-tipo").textContent = v === "vendita"
+      ? "Vale come vendita anche lo scambio con una stablecoin o il pagamento di beni in cripto."
+      : "Serve a stabilire il costo: inserisci anche gli acquisti degli anni passati.";
+  }
+  function aggiornaBarra() {
+    var b = $("azione");
+    if (bozza && !mqDesktop.matches) { b.textContent = "Salva operazione"; b.setAttribute("data-a", "salva"); }
+    else { b.textContent = "+ Aggiungi operazione"; b.setAttribute("data-a", "nuova"); }
+  }
+
+  function salvaBozza() {
+    var asset = $("asset").value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+    var data = $("data").value;
+    var q = num($("qta").value);
+    var e = num($("euro").value);
+    var err = $("err");
+    if (!asset) { err.textContent = "Scrivi la sigla della cripto, per esempio BTC."; $("asset").focus(); return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data)) { err.textContent = "Inserisci una data valida."; $("data").focus(); return; }
+    var y = parseInt(data.slice(0, 4), 10);
+    if (y < 2009 || y > ANNO_MAX + 1) { err.textContent = "La data deve essere compresa fra il 2009 e il " + (ANNO_MAX + 1) + "."; $("data").focus(); return; }
+    if (!(q > 0)) { err.textContent = "La quantit\u00e0 deve essere maggiore di zero."; $("qta").focus(); return; }
+    if (!(e >= 0) || isNaN(e)) { err.textContent = "Inserisci l'importo in euro (0 se non lo conosci)."; $("euro").focus(); return; }
+    err.textContent = "";
+
+    if (selId) {
+      var op = S.ops.filter(function (o) { return o.id === selId; })[0];
+      if (op) { op.tipo = bozza.tipo; op.asset = asset; op.data = data; op.qta = q; op.euro = e; }
+    } else {
+      S.ops.push({ id: nuovoId(), seq: seq++, tipo: bozza.tipo, asset: asset, data: data, qta: q, euro: e });
+    }
+    salva();
+    chiudiDettaglio();
+    aggiorna();
+    $("risultato").scrollIntoView({ block: "nearest" });
+  }
+
+  function eliminaSel() {
+    S.ops = S.ops.filter(function (o) { return o.id !== selId; });
+    salva();
+    chiudiDettaglio();
+    aggiorna();
+  }
+
+  // ---- risultato ----------------------------------------------------------------
+  function voce(ul, etichetta, valore, classe) {
+    var li = document.createElement("li");
+    if (classe) li.className = classe;
+    var a = document.createElement("span"); a.textContent = etichetta;
+    var b = document.createElement("span"); b.textContent = valore;
+    li.append(a, b);
+    ul.append(li);
+    return li;
+  }
+
+  function disegnaRisultato(c) {
+    var box = $("risultato");
+    box.textContent = "";
+    var imb = bollo();
+
+    if (!S.ops.length) {
+      box.innerHTML = '<p class="nota" style="margin:0">Aggiungi almeno un acquisto e una vendita per vedere il conto. ' +
+        "Se nel " + S.anno + " non hai venduto nulla, compila solo il valore al 31 dicembre: pagherai soltanto il 2 per mille.</p>";
+      return;
+    }
+
+    var tot = c.imposta + imb;
+    var h = document.createElement("p");
+    h.className = "kicker";
+    h.textContent = "Totale dovuto per il " + S.anno;
+    var t = document.createElement("div");
+    t.className = "totale";
+    t.textContent = eur(tot);
+    box.append(h, t);
+
+    var sotto = document.createElement("p");
+    sotto.className = "nota";
+    sotto.style.margin = "0";
+    sotto.textContent = c.cessioni.length
+      ? c.cessioni.length + (c.cessioni.length === 1 ? " cessione" : " cessioni") + " nel " + S.anno + ", criterio LIFO."
+      : "Nessuna cessione nel " + S.anno + ": si paga solo l'imposta sul valore detenuto.";
+    box.append(sotto);
+
+    var ul = document.createElement("ul");
+    ul.className = "vociox";
+    if (!c.cessioni.length) {
+      voce(ul, "Imposta 2\u2030 sul valore a fine anno", eur(imb));
+      voce(ul, "Totale da versare", eur(tot), "sep");
+      box.append(ul);
+      var pz = document.createElement("p");
+      pz.className = "nota";
+      pz.textContent = "Resta comunque l'obbligo di compilare il quadro RW con il codice bene 21: il monitoraggio scatta sul possesso, non sulle vendite.";
+      box.append(pz);
+      if (c.altre > 0) {
+        var pa = document.createElement("p");
+        pa.className = "nota";
+        pa.textContent = c.altre + (c.altre === 1 ? " cessione \u00e8" : " cessioni sono") + " di altri anni: cambia anno d'imposta per vederne il conto.";
+        box.append(pa);
+      }
+      return;
+    }
+    voce(ul, "Plusvalenze lorde", eur(c.plus));
+    voce(ul, "Minusvalenze dell'anno", "\u2212 " + eur(c.minus));
+    voce(ul, "Risultato netto", (c.netto < 0 ? "\u2212 " : "") + eur(Math.abs(c.netto)));
+    if (S.pregresse > 0) voce(ul, "Minusvalenze pregresse usate", "\u2212 " + eur(c.usate));
+    if (c.soglia > 0) voce(ul, "Soglia di rilevanza " + S.anno, eur(c.soglia));
+    voce(ul, "Imponibile", eur(c.imponibile));
+    voce(ul, "Imposta sostitutiva " + Math.round(c.aliquota * 100) + "%", eur(c.imposta));
+    voce(ul, "Imposta 2\u2030 sul valore a fine anno", eur(imb));
+    voce(ul, "Totale da versare", eur(tot), "sep");
+    box.append(ul);
+
+    if (c.residuo > 0.005) {
+      var p = document.createElement("p");
+      p.className = "nota";
+      p.innerHTML = "Minusvalenza residua da riportare: <b>" + eur(c.residuo) + "</b>. " +
+        "Va indicata in dichiarazione e si pu\u00f2 usare fino al " + (S.anno + 4) + ".";
+      box.append(p);
+    }
+    if (c.sottoSoglia) {
+      var s1 = document.createElement("p");
+      s1.className = "avviso";
+      s1.textContent = "Nel " + S.anno + " la plusvalenza netta non supera i " + eur(c.soglia) +
+        ": non era fiscalmente rilevante, quindi l'imposta sostitutiva \u00e8 zero. Resta l'obbligo del quadro RW.";
+      box.append(s1);
+    }
+    if (c.nonDoc > 0) {
+      var s2 = document.createElement("p");
+      s2.className = "avviso";
+      s2.textContent = c.nonDoc === 1
+        ? "Una cessione non ha acquisti corrispondenti: per quella parte il costo \u00e8 stato assunto pari a zero, come fa l'Agenzia in assenza di documentazione. Aggiungi gli acquisti mancanti."
+        : c.nonDoc + " cessioni non hanno acquisti corrispondenti: per quelle quantit\u00e0 il costo \u00e8 stato assunto pari a zero. Aggiungi gli acquisti mancanti.";
+      box.append(s2);
+    }
+    if (c.altre > 0) {
+      var s3 = document.createElement("p");
+      s3.className = "nota";
+      s3.textContent = c.altre + (c.altre === 1 ? " cessione \u00e8" : " cessioni sono") + " di altri anni: cambia anno d'imposta per vederne il conto.";
+      box.append(s3);
+    }
+  }
+
+  // ---- Pro: confronto, prospetto, CSV --------------------------------------------
+  function disegnaConfronto(cLifo) {
+    var ul = $("confronto");
+    ul.textContent = "";
+    var cMedio = conto(motore(S.ops, "medio").cessioni, S.anno, S.pregresse);
+    if (!c_haCessioni(cLifo) && !c_haCessioni(cMedio)) {
+      $("confronto-nota").textContent = "Nessuna cessione nel " + S.anno + ": non c'\u00e8 nulla da confrontare.";
+      return;
+    }
+    voce(ul, "Imponibile con LIFO", eur(cLifo.imponibile));
+    voce(ul, "Imposta con LIFO", eur(cLifo.imposta));
+    voce(ul, "Imponibile a costo medio", eur(cMedio.imponibile));
+    voce(ul, "Imposta a costo medio", eur(cMedio.imposta));
+    var d = cMedio.imposta - cLifo.imposta;
+    voce(ul, "Differenza", (d >= 0 ? "+" : "\u2212") + eur(Math.abs(d)));
+    $("confronto-nota").textContent = Math.abs(d) < 0.005
+      ? "Nel tuo caso i due criteri portano alla stessa imposta: succede quando ogni cripto \u00e8 stata comprata in un unico lotto."
+      : (d > 0
+        ? "Con il LIFO paghi " + eur(d) + " in meno. \u00c8 il criterio del regime dichiarativo, quindi \u00e8 gi\u00e0 quello usato nel conto qui sopra."
+        : "A costo medio ponderato pagheresti " + eur(-d) + " in meno, ma quel criterio vale solo nel risparmio amministrato, cio\u00e8 con un intermediario italiano che fa da sostituto d'imposta.");
+  }
+  function c_haCessioni(c) { return c.cessioni.length > 0; }
+
+  function testoProspetto(c) {
+    var r = [];
+    r.push("PROSPETTO CRIPTO-ATTIVIT\u00c0 - ANNO D'IMPOSTA " + S.anno);
+    r.push("Criterio di determinazione del costo: LIFO (regime dichiarativo)");
+    r.push("");
+    r.push("QUADRO RT - PLUSVALENZE DI NATURA FINANZIARIA");
+    if (!c.cessioni.length) r.push("  Nessuna cessione nel periodo d'imposta.");
+    c.cessioni.forEach(function (x, i) {
+      r.push("  " + (i + 1) + ") " + x.data.split("-").reverse().join("/") + "  " + x.asset + "  qta " + qty(x.qta));
+      r.push("     corrispettivo .......... " + eur(x.euro));
+      r.push("     costo abbinato ......... " + eur(x.costo));
+      x.lotti.forEach(function (l) {
+        r.push("       - " + qty(l.qta) + " da " + (l.data === "medio ponderato" ? l.data : l.data.split("-").reverse().join("/")) +
+          " a " + eur(l.cu) + "/unit\u00e0");
+      });
+      if (x.scoperta > 1e-12) r.push("       - " + qty(x.scoperta) + " senza costo documentato (costo zero)");
+      r.push("     " + (x.risultato >= 0 ? "plusvalenza ............ " : "minusvalenza ........... ") + eur(Math.abs(x.risultato)));
+    });
+    r.push("");
+    r.push("  Totale plusvalenze ........ " + eur(c.plus));
+    r.push("  Totale minusvalenze ....... " + eur(c.minus));
+    r.push("  Minusvalenze pregresse .... " + eur(c.usate));
+    r.push("  Imponibile ................ " + eur(c.imponibile));
+    r.push("  Imposta sostitutiva " + Math.round(c.aliquota * 100) + "% ... " + eur(c.imposta));
+    r.push("  Minusvalenza da riportare . " + eur(c.residuo) + (c.residuo > 0.005 ? "  (utilizzabile fino al " + (S.anno + 4) + ")" : ""));
+    r.push("");
+    r.push("QUADRO RW - MONITORAGGIO (codice bene 21)");
+    r.push("  Valore al 31 dicembre ..... " + eur(S.valore31));
+    r.push("  Giorni di possesso ........ " + clamp(S.giorni || 0, 0, REGOLE[S.anno].giorni) + " su " + REGOLE[S.anno].giorni);
+    r.push("  Imposta 2 per mille ....... " + eur(bollo()) + (S.bolloAssolto ? "  (gi\u00e0 assolta da intermediario italiano)" : ""));
+    r.push("");
+    r.push("  TOTALE DA VERSARE ......... " + eur(c.imposta + bollo()));
+    r.push("");
+    r.push("Prospetto di orientamento generato da Un'App al Giorno. Per la dichiarazione fanno fede");
+    r.push("le istruzioni del modello Redditi PF e la verifica del professionista.");
+    return r.join("\n");
+  }
+
+  function testoCsv(c) {
+    var righe = [["tipo", "data", "cripto", "quantita", "euro", "costo_abbinato", "risultato", "quota_senza_costo"]];
+    var mappa = cessioniPerId();
+    S.ops.slice().sort(function (a, b) { return a.data < b.data ? -1 : (a.data > b.data ? 1 : a.seq - b.seq); })
+      .forEach(function (op) {
+        var x = mappa[op.id];
+        righe.push([
+          op.tipo, op.data, op.asset, op.qta, op.euro,
+          op.tipo === "vendita" && x ? (Math.round(x.costo * 100) / 100) : "",
+          op.tipo === "vendita" && x ? (Math.round(x.risultato * 100) / 100) : "",
+          op.tipo === "vendita" && x && x.scoperta > 1e-12 ? x.scoperta : ""
+        ]);
+      });
+    righe.push([]);
+    righe.push(["anno", S.anno]);
+    righe.push(["plusvalenze", Math.round(c.plus * 100) / 100]);
+    righe.push(["minusvalenze", Math.round(c.minus * 100) / 100]);
+    righe.push(["imponibile", Math.round(c.imponibile * 100) / 100]);
+    righe.push(["imposta_sostitutiva", Math.round(c.imposta * 100) / 100]);
+    righe.push(["imposta_2_per_mille", Math.round(bollo() * 100) / 100]);
+    righe.push(["minusvalenza_residua", Math.round(c.residuo * 100) / 100]);
+    return "\ufeff" + righe.map(function (r) {
+      return r.map(function (v) {
+        var s = String(v == null ? "" : v).replace(/"/g, '""');
+        return /[";\n]/.test(s) ? '"' + s + '"' : s;
+      }).join(";");
+    }).join("\r\n");
+  }
+
+  // ---- aggiornamento generale ----------------------------------------------------
+  function aggiorna() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-anno]"), function (b) {
+      b.setAttribute("aria-pressed", parseInt(b.getAttribute("data-anno"), 10) === S.anno ? "true" : "false");
+    });
+    var r = REGOLE[S.anno];
+    $("regola").textContent = "Nel " + S.anno + " l'imposta sostitutiva \u00e8 del " + Math.round(r.aliquota * 100) + "%" +
+      (r.soglia > 0
+        ? ", con la soglia di rilevanza di " + eur(r.soglia) + " ancora in vigore."
+        : ", senza nessuna franchigia: si paga dal primo euro.");
+    $("giorni").placeholder = String(r.giorni);
+
+    cacheLifo = motore(S.ops, "lifo");
+    var c = conto(cacheLifo.cessioni, S.anno, S.pregresse);
+    disegnaElenco();
+    disegnaRisultato(c);
+    disegnaConfronto(c);
+    $("prospetto").textContent = testoProspetto(c);
+    try {
+      $("csv").setAttribute("href", "data:text/csv;charset=utf-8," + encodeURIComponent(testoCsv(c)));
+      $("csv").setAttribute("download", "cripto-" + S.anno + ".csv");
+    } catch (e) { /* data-uri non disponibile */ }
+    var f = S.ops.filter(function (o) { return o.tipo === "vendita"; }).length;
+    $("fuori").textContent = S.ops.length
+      ? S.ops.length + " operazioni in archivio, " + f + " cessioni in tutto. I dati restano su questo dispositivo."
+      : "";
+  }
+
+  // ---- eventi ---------------------------------------------------------------------
+  document.querySelector(".anni").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-anno]");
+    if (!b) return;
+    S.anno = clamp(parseInt(b.getAttribute("data-anno"), 10), ANNO_MIN, ANNO_MAX);
+    if (S.giorni > REGOLE[S.anno].giorni) S.giorni = REGOLE[S.anno].giorni;
+    salva();
+    aggiorna();
+  });
+
+  $("ops").addEventListener("click", function (ev) {
+    var b = ev.target.closest(".op");
+    if (!b) return;
+    var id = b.getAttribute("data-id");
+    var op = S.ops.filter(function (o) { return o.id === id; })[0];
+    if (op) apriDettaglio(op);
+  });
+
+  $("pane-dettaglio").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-tipo]");
+    if (!b || !bozza) return;
+    bozza.tipo = b.getAttribute("data-tipo");
+    segmenti();
+  });
+
+  $("azione").addEventListener("click", function () {
+    if (bozza && !mqDesktop.matches) salvaBozza(); else apriDettaglio(null);
+  });
+  if (mqDesktop.addEventListener) mqDesktop.addEventListener("change", sincronizzaLayout);
+  else if (mqDesktop.addListener) mqDesktop.addListener(sincronizzaLayout);
+  $("salva").addEventListener("click", salvaBozza);
+  $("elimina").addEventListener("click", eliminaSel);
+  $("indietro").addEventListener("click", chiudiDettaglio);
+  $("esempio").addEventListener("click", function () {
+    if (S.ops.length) return;
+    [
+      ["acquisto", "BTC", "2024-06-15", 0.2, 11000],
+      ["acquisto", "BTC", "2025-02-10", 0.1, 9500],
+      ["vendita", "BTC", "2026-03-20", 0.15, 16500],
+      ["acquisto", "ETH", "2026-09-05", 2, 5800],
+      ["vendita", "ETH", "2026-11-12", 2, 4900]
+    ].forEach(function (x) {
+      S.ops.push({ id: nuovoId(), seq: seq++, tipo: x[0], asset: x[1], data: x[2], qta: x[3], euro: x[4] });
+    });
+    S.anno = 2026; S.valore31 = 4200; S.giorni = 365;
+    $("valore31").value = "4200";
+    $("giorni").value = "365";
+    salva();
+    aggiorna();
+  });
+
+  ["qta", "euro", "asset", "data"].forEach(function (id) {
+    $(id).addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter") { ev.preventDefault(); salvaBozza(); }
+      if (ev.key === "Escape") { ev.preventDefault(); chiudiDettaglio(); }
+    });
+  });
+
+  function campoNum(id, setter) {
+    $(id).addEventListener("input", function () {
+      setter($(id).value);
+      salva();
+      aggiorna();
+    });
+  }
+  campoNum("valore31", function (v) { var n = num(v); S.valore31 = isNaN(n) ? 0 : Math.max(0, n); });
+  campoNum("giorni", function (v) { var n = parseInt(String(v).replace(/\D/g, ""), 10); S.giorni = isNaN(n) ? REGOLE[S.anno].giorni : clamp(n, 0, REGOLE[S.anno].giorni); });
+  campoNum("pregresse", function (v) { var n = num(v); S.pregresse = isNaN(n) ? 0 : Math.max(0, n); });
+  $("bollo-no").addEventListener("change", function () {
+    S.bolloAssolto = $("bollo-no").value === "1";
+    salva();
+    aggiorna();
+  });
+
+  $("stampa").addEventListener("click", function () { window.print(); });
+
+  // ---- avvio -------------------------------------------------------------------
+  carica();
+  $("valore31").value = S.valore31 ? String(S.valore31).replace(".", ",") : "";
+  $("giorni").value = String(clamp(S.giorni, 0, REGOLE[S.anno].giorni));
+  $("pregresse").value = S.pregresse ? String(S.pregresse).replace(".", ",") : "";
+  $("bollo-no").value = S.bolloAssolto ? "1" : "0";
+  aggiornaBarra();
+  aggiorna();
+  sincronizzaLayout();
+  if (window.Monetize && typeof Monetize.onPro === "function") Monetize.onPro(function () { aggiorna(); });
+})();
+</script>
+</body>
+</html>

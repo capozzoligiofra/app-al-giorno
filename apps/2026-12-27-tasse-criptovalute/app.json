@@ -1,0 +1,29 @@
+{
+  "title": "Tasse sulle Criptovalute",
+  "slug": "2026-12-27-tasse-criptovalute",
+  "date": "2026-12-27",
+  "description": "Calcola plusvalenze con criterio LIFO, imposta sostitutiva, bollo del 2 per mille e righe del quadro RT e RW.",
+  "category": "finanza-personale",
+  "tags": ["criptovalute", "fisco", "plusvalenze", "quadro rw", "bitcoin"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "list-detail", "palette": "nero-neon", "font": "mono-tecnico" },
+  "business": {
+    "keyword": "tasse sulle criptovalute",
+    "keywords": ["calcolo plusvalenza criptovalute", "tassazione criptovalute 2026", "quadro rw criptovalute", "quante tasse si pagano sulle criptovalute"],
+    "intent": "Chi ha comprato e venduto cripto negli anni e a gennaio deve dire al commercialista quanto ha guadagnato: vuole la cifra dell'imposta e le righe da mettere in dichiarazione, subito.",
+    "target": "Piccoli investitori in cripto, 25-50 anni, che usano exchange esteri e compilano da se il quadro RT e RW.",
+    "competitors": ["Blog degli exchange che spiegano la blockchain invece del calcolo", "Studi tributari con il form richiedi un preventivo", "Koinly e Divly (a pagamento, con registrazione e caricamento della cronologia)"],
+    "edge": "Abbina davvero i lotti con il criterio LIFO operazione per operazione, cosa che nessun articolo fa: niente account, niente upload della cronologia dell'exchange, calcolo offline sul telefono.",
+    "monetization": ["adsense", "affiliate", "pro", "support"],
+    "pro": ["Confronto LIFO e costo medio ponderato", "Prospetto stampabile per quadro RT e RW", "Esporta il dettaglio operazioni in CSV"],
+    "affiliate": [
+      { "t": "Hardware wallet Ledger Nano", "q": "ledger nano hardware wallet" },
+      { "t": "Hardware wallet Trezor", "q": "trezor hardware wallet" },
+      { "t": "Guida alla fiscalità delle criptovalute", "q": "libro fiscalita criptovalute" }
+    ]
+  }
+}
