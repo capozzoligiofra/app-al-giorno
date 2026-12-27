@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25",
- "generated": "2026-12-26",
+ "updated": "2026-12-26",
+ "generated": "2026-12-27",
  "source": "MIMIT – Osservaprezzi carburanti, prezzi self service comunicati dai gestori (open data)",
  "note": "Medie aritmetiche dei prezzi self service comunicati; €/litro (metano €/kg).",
- "stations": 40603,
+ "stations": 40595,
  "italia": {
   "benzina": 1.867,
   "diesel": 2.124,
@@ -34,7 +34,7 @@
   },
   "Emilia-Romagna": {
    "benzina": 1.863,
-   "diesel": 2.127,
+   "diesel": 2.126,
    "gpl": 0.839,
    "metano": 2.037
   },
@@ -239,12 +239,12 @@
    "diesel": 2.104
   },
   "CS": {
-   "benzina": 1.876,
+   "benzina": 1.875,
    "diesel": 2.139,
    "gpl": 0.825
   },
   "CT": {
-   "benzina": 1.858,
+   "benzina": 1.857,
    "diesel": 2.113,
    "gpl": 0.92
   },
@@ -258,7 +258,7 @@
   },
   "FC": {
    "benzina": 1.863,
-   "diesel": 2.125
+   "diesel": 2.124
   },
   "FE": {
    "benzina": 1.865,
@@ -323,7 +323,7 @@
    "diesel": 2.112
   },
   "LT": {
-   "benzina": 1.868,
+   "benzina": 1.869,
    "diesel": 2.129,
    "gpl": 0.823
   },
@@ -336,12 +336,12 @@
    "diesel": 2.106
   },
   "MC": {
-   "benzina": 1.868,
-   "diesel": 2.123
+   "benzina": 1.867,
+   "diesel": 2.122
   },
   "ME": {
    "benzina": 1.889,
-   "diesel": 2.143
+   "diesel": 2.146
   },
   "MI": {
    "benzina": 1.857,
@@ -371,11 +371,11 @@
    "gpl": 0.802
   },
   "NO": {
-   "benzina": 1.859,
+   "benzina": 1.86,
    "diesel": 2.123
   },
   "NU": {
-   "benzina": 1.899,
+   "benzina": 1.898,
    "diesel": 2.161
   },
   "OR": {
@@ -383,8 +383,8 @@
    "diesel": 2.129
   },
   "PA": {
-   "benzina": 1.865,
-   "diesel": 2.125,
+   "benzina": 1.864,
+   "diesel": 2.124,
    "gpl": 0.778
   },
   "PC": {
@@ -401,7 +401,7 @@
   },
   "PG": {
    "benzina": 1.876,
-   "diesel": 2.131,
+   "diesel": 2.13,
    "metano": 2.105
   },
   "PI": {
@@ -435,7 +435,7 @@
   },
   "PZ": {
    "benzina": 1.898,
-   "diesel": 2.135,
+   "diesel": 2.134,
    "gpl": 0.86
   },
   "RA": {
@@ -461,7 +461,7 @@
    "diesel": 2.145
   },
   "RM": {
-   "benzina": 1.864,
+   "benzina": 1.865,
    "diesel": 2.121,
    "gpl": 0.841
   },
@@ -480,7 +480,7 @@
    "gpl": 0.842
   },
   "SI": {
-   "benzina": 1.88,
+   "benzina": 1.879,
    "diesel": 2.137
   },
   "SO": {
