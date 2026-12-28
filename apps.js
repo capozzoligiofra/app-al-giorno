@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 106,
+  "count": 107,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,67 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Conviene il Noleggio a Lungo Termine",
+      "slug": "2026-12-28-conviene-noleggio-lungo-termine",
+      "date": "2026-12-28",
+      "description": "Confronta noleggio, acquisto in contanti e acquisto a rate della stessa auto: costo totale, costo al km e punto di pareggio.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "auto",
+        "noleggio",
+        "acquisto",
+        "confronto"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "split",
+        "palette": "blu-notte",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "conviene il noleggio a lungo termine",
+        "keywords": [
+          "noleggio a lungo termine o acquisto",
+          "noleggio lungo termine conviene davvero",
+          "meglio noleggiare o comprare auto",
+          "calcolo noleggio lungo termine"
+        ],
+        "intent": "Chi deve cambiare auto, ha in mano un canone tutto incluso e una rata di finanziamento e vuole sapere subito quale delle due costa davvero meno, senza lasciare nome e telefono a un noleggiatore.",
+        "target": "Privati fra i 30 e i 60 anni che stanno scegliendo l'auto nuova, piu partite IVA e agenti di commercio che valutano la deducibilita; quasi tutti da telefono.",
+        "edge": "Mette le tre strade davvero in colonna: aggiunge all'acquisto le voci gia incluse nel canone, toglie il valore residuo, conta penali sui km e costo del capitale e dice il mese esatto in cui comprare inizia a convenire. Niente registrazione, funziona offline.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Calcolo per partita IVA e agenti di commercio",
+          "Simulazione dei chilometri eccedenti",
+          "Prospetto stampabile e riepilogo da copiare"
+        ],
+        "affiliate": [
+          {
+            "t": "Guida all'acquisto dell'auto usata",
+            "q": "libro comprare auto usata guida"
+          },
+          {
+            "t": "Lettore diagnostica OBD2",
+            "q": "lettore obd2 bluetooth auto"
+          },
+          {
+            "t": "Set gomme invernali",
+            "q": "pneumatici invernali 205 55 r16"
+          }
+        ]
+      },
+      "size": 59177
+    },
     {
       "title": "Tasse sulle Criptovalute",
       "slug": "2026-12-27-tasse-criptovalute",

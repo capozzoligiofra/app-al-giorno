@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conviene il Noleggio a Lungo Termine? Calcolo online</title>
+<meta name="description" content="Scopri se conviene il noleggio a lungo termine o comprare: confronta canone, acquisto in contanti e acquisto a rate con valore residuo e costo al chilometro.">
+<link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-28-conviene-noleggio-lungo-termine/">
+<meta name="theme-color" content="#0f1f3d" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070d1a" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Conviene il Noleggio a Lungo Termine? Calcolo online">
+<meta property="og:description" content="Metti in colonna noleggio, acquisto in contanti e acquisto a rate: il tool aggiunge le voci che nel canone sono gi&agrave; dentro, toglie il valore residuo dell&rsquo;auto comprata e dice quale strada costa meno al chilometro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-28-conviene-noleggio-lungo-termine/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Conviene il Noleggio a Lungo Termine",
+  "description": "Confronto fra noleggio a lungo termine, acquisto in contanti e acquisto a rate della stessa automobile. Si inserisce il prezzo chiavi in mano, il canone mensile con il suo anticipo, i chilometri percorsi davvero e la durata del confronto: il tool aggiunge all'acquisto tutte le voci che nel canone sono gia incluse (assicurazione, bollo, manutenzione, gomme), calcola le penali per i chilometri eccedenti il contratto di noleggio, stima il valore residuo dell'auto comprata con una curva di svalutazione differenziata per alimentazione e chilometraggio, conta il costo del capitale immobilizzato o gli interessi del finanziamento e restituisce il costo totale, il costo mensile e il costo al chilometro di ciascuna strada, insieme alla durata oltre la quale comprare comincia a convenire. Con il Pass Pro calcola anche la deducibilita del canone e la detrazione IVA per una partita IVA o per un agente di commercio. Funziona offline, senza registrazione e senza lasciare nome e numero di telefono a un noleggiatore.",
+  "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-28-conviene-noleggio-lungo-termine/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Conviene il noleggio a lungo termine o comprare l'auto?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dipende da quanto a lungo si tiene l'auto. Il noleggio a lungo termine vince finche il confronto resta dentro la durata del contratto, perche in quei tre o quattro anni l'auto comprata perde la parte piu ripida del suo valore e chi noleggia quella perdita non la paga mai per intero. Appena si supera la vita del contratto il rapporto si rovescia: l'auto comprata e pagata continua a servire, mentre il canone riparte da zero con un contratto nuovo e un altro anticipo. Il punto di pareggio cade quasi sempre subito dopo la scadenza del contratto, e il tool calcola il mese esatto in base ai numeri inseriti. Chi cambia auto ogni tre anni paghera quasi sempre meno noleggiando; chi la tiene dieci anni paghera quasi sempre meno comprando." }
+    },
+    {
+      "@type": "Question",
+      "name": "Che cosa e incluso nel canone del noleggio a lungo termine?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nella formula piena il canone comprende l'assicurazione RCA con furto e incendio e spesso una kasko, il bollo, la manutenzione ordinaria e straordinaria, il cambio gomme estive e invernali, il soccorso stradale e l'auto sostitutiva. Sono tutte voci che chi compra paga a parte e che quasi nessuno somma quando confronta il canone con la rata del finanziamento: sull'auto dell'esempio valgono circa 1.520 euro all'anno, cioe 127 euro al mese che vanno aggiunti alla rata prima di poterla paragonare al canone. Non tutti i contratti includono tutto: le formule piu economiche lasciano fuori la kasko o limitano la manutenzione all'ordinaria, quindi le caselle vanno spuntate guardando il contratto vero e non la pubblicita." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto si paga per i chilometri eccedenti nel noleggio?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Il contratto fissa un monte chilometri e una tariffa per ogni chilometro percorso oltre quella soglia, di solito fra 5 e 20 centesimi a seconda del segmento. E la voce che rovina piu confronti, perche si paga tutta insieme alla riconsegna e perche si sbaglia quasi sempre la stima iniziale: chi dichiara 15.000 chilometri all'anno e ne percorre 20.000 su un contratto di quattro anni arriva alla fine con 20.000 chilometri eccedenti, che a 12 centesimi fanno 2.400 euro non preventivati. La regola pratica e dichiarare i chilometri veri anche se fanno salire il canone, perche il canone piu alto costa comunque meno della penale." }
+    },
+    {
+      "@type": "Question",
+      "name": "Nel noleggio a lungo termine si perde l'anticipo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "L'anticipo del noleggio non e una caparra che torna indietro: e una parte del canone pagata in anticipo, serve solo ad abbassare la rata mensile e alla fine del contratto non resta nulla in mano. Per questo nel calcolo va sommato per intero al totale dei canoni. E una differenza sostanziale rispetto all'anticipo dell'acquisto, che invece diventa valore dell'auto e in parte si recupera rivendendola. Attenzione anche a chi propone anticipi molto alti per mostrare un canone basso in pubblicita: il costo totale non cambia, cambia solo dove si trova." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto si scarica del noleggio a lungo termine con la partita IVA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Per un'auto a uso promiscuo la quota di locazione e deducibile al 20 per cento entro un tetto di 3.615,20 euro all'anno, quindi al massimo circa 723 euro di costo dedotto ogni anno, e l'IVA sul canone e detraibile al 40 per cento. Per un agente o rappresentante di commercio la deducibilita sale all'80 per cento con un tetto di 5.164,57 euro e l'IVA e detraibile per intero. Un forfettario non deduce nulla, perche il regime forfettario non ammette costi analitici: per lui il confronto torna a essere soltanto di cassa, esattamente come per un privato. Il calcolo con il profilo fiscale, il risparmio anno per anno e il confronto con l'ammortamento dell'auto comprata sono disponibili con il Pass Pro." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#eaeef5; --panel:#ffffff; --ink:#0f1b33; --soft:#5a6a86; --line:#c7d2e4;
+    --navy:#0f1f3d; --navy-2:#1b3a6b; --acc:#2b5fa8; --acc-soft:#dbe6f7;
+    --ok:#1b7a4b; --warn:#9a5b00; --bad:#a32f2f;
+    --r:4px; --r-g:10px;
+    --f:"Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#070d1a; --panel:#111c31; --ink:#e7edf9; --soft:#93a4c2; --line:#26354f;
+      --navy:#0b1527; --navy-2:#16294a; --acc:#78acff; --acc-soft:#16294a;
+      --ok:#5fd398; --warn:#f0b357; --bad:#ff8a8a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink); font-family:var(--f);
+    font-size:1.05rem; line-height:1.5; overflow-x:hidden;
+    font-stretch:semi-condensed;
+  }
+  h1,h2,h3,.etich,.chip,th{text-transform:uppercase; letter-spacing:.04em}
+  h1{font-size:1.5rem; line-height:1.15; margin:0 0 .3rem; font-weight:700}
+  h2{font-size:1.1rem; margin:1.6rem 0 .6rem; font-weight:700; border-bottom:2px solid var(--line); padding-bottom:.3rem}
+  h3{font-size:1rem; margin:1.1rem 0 .3rem; font-weight:700; letter-spacing:.02em; text-transform:none}
+  p{margin:.55rem 0}
+  a{color:var(--acc)}
+  .wrap{max-width:62rem; margin:0 auto; padding:0 .9rem}
+
+  /* ---- testata ---- */
+  .top{background:var(--navy); color:#e7edf9; padding:.6rem 0 .9rem}
+  .top a.su{color:#9dc0f5; text-decoration:none; font-size:.95rem; display:inline-block; min-height:44px; line-height:44px}
+  .top h1{color:#fff}
+  .top .sub{color:#aebfdb; margin:0; font-size:1rem}
+
+  /* ---- pannello fisso (layout split) ---- */
+  .fisso{position:sticky; top:0; z-index:30; background:var(--navy-2); color:#eaf1ff;
+         box-shadow:0 6px 18px rgba(4,10,24,.35); border-bottom:1px solid rgba(255,255,255,.12)}
+  .campi{display:grid; grid-template-columns:1fr 1fr; gap:.5rem; padding:.6rem 0 .1rem}
+  .campo{display:flex; flex-direction:column; gap:.15rem}
+  .campo label{font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:#b9cdef; font-weight:700}
+  .campo .box{display:flex; align-items:center; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.22); border-radius:var(--r)}
+  .campo input{
+    font:inherit; font-size:16px; font-weight:700; width:100%; min-height:44px; padding:.1rem .5rem;
+    border:0; background:transparent; color:#fff; text-align:right;
+  }
+  .campo input:focus{outline:2px solid #8fbcff; outline-offset:-2px}
+  .campo .u{font-size:.9rem; color:#b9cdef; padding:0 .5rem 0 .2rem; white-space:nowrap}
+  .durate{display:flex; gap:.35rem; padding:.45rem 0 .6rem; overflow-x:auto; scrollbar-width:none}
+  .durate::-webkit-scrollbar{display:none}
+  .chip{
+    font:inherit; font-size:.92rem; font-weight:700; letter-spacing:.05em; white-space:nowrap;
+    min-height:44px; padding:0 .85rem; border-radius:999px; cursor:pointer;
+    background:transparent; color:#cfdffa; border:1.5px solid rgba(255,255,255,.3);
+  }
+  .chip[aria-pressed="true"]{background:#eaf1ff; color:var(--navy); border-color:#eaf1ff}
+  .verdetto{
+    display:flex; align-items:center; gap:.6rem; padding:.55rem .7rem; margin:0 0 .6rem;
+    background:rgba(0,0,0,.25); border-radius:var(--r-g); border-left:4px solid #8fbcff;
+  }
+  .verdetto .vk{font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:#b9cdef; display:block}
+  .verdetto strong{font-size:1.18rem; line-height:1.15; display:block}
+  .verdetto .vd{margin-left:auto; text-align:right; font-size:.95rem; color:#cfe0fb; white-space:nowrap}
+
+  /* ---- colonne risultato ---- */
+  .colonne{display:grid; gap:.7rem; margin:.9rem 0}
+  .col{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-g); padding:.75rem .85rem}
+  .col.vince{border:2px solid var(--ok); box-shadow:0 2px 0 var(--ok)}
+  .col .tit{display:flex; align-items:baseline; gap:.5rem; margin-bottom:.35rem}
+  .col .tit b{font-size:1.02rem; text-transform:uppercase; letter-spacing:.04em}
+  .col .tag{font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; padding:.1rem .4rem; border-radius:999px; background:var(--acc-soft); color:var(--acc)}
+  .col.vince .tag{background:var(--ok); color:#fff}
+  .col .tot{font-size:2rem; font-weight:700; line-height:1; letter-spacing:-.01em}
+  .col .sotto{font-size:.95rem; color:var(--soft); margin:.2rem 0 .5rem}
+  .voci{list-style:none; margin:0; padding:0; font-size:.98rem}
+  .voci li{display:flex; justify-content:space-between; gap:.6rem; padding:.22rem 0; border-top:1px dotted var(--line)}
+  .voci li:first-child{border-top:0}
+  .voci li span:last-child{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:700}
+  .voci li.meno span:last-child{color:var(--ok)}
+  .voci li.nota{color:var(--soft); font-size:.92rem}
+
+  /* ---- dettagli ---- */
+  details{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-g); margin:.9rem 0}
+  summary{
+    cursor:pointer; min-height:48px; display:flex; align-items:center; gap:.5rem;
+    padding:.5rem .85rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; font-size:.95rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; font-weight:700; color:var(--acc); font-size:1.2rem; width:1rem}
+  details[open] summary::before{content:"\2212"}
+  .dcorpo{padding:0 .85rem .9rem}
+  .riga{display:grid; grid-template-columns:1fr auto; align-items:center; gap:.5rem; padding:.4rem 0; border-top:1px dotted var(--line)}
+  .riga:first-child{border-top:0}
+  .riga label{font-size:.98rem}
+  .riga .mini{font-size:.88rem; color:var(--soft); display:block}
+  .riga input[type=number], .riga select{
+    font:inherit; font-size:16px; min-height:44px; width:7.2rem; padding:.2rem .5rem; text-align:right;
+    border:1px solid var(--line); border-radius:var(--r); background:var(--bg); color:var(--ink);
+  }
+  .riga select{width:auto; max-width:11rem; text-align:left}
+  .inter{display:flex; flex-wrap:wrap; gap:.4rem; padding:.5rem 0}
+  .toggle{
+    font:inherit; font-size:.95rem; min-height:44px; padding:0 .8rem; border-radius:999px; cursor:pointer;
+    border:1.5px solid var(--line); background:var(--bg); color:var(--soft); font-weight:700;
+  }
+  .toggle[aria-pressed="true"]{border-color:var(--ok); color:var(--ok); background:transparent}
+  .toggle[aria-pressed="true"]::before{content:"\2713 "; }
+  .toggle[aria-pressed="false"]::before{content:"\2715 "; }
+
+  /* ---- soglia ---- */
+  .soglia{background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--acc); border-radius:var(--r-g); padding:.75rem .85rem; margin:.9rem 0}
+  .soglia .num{font-size:1.6rem; font-weight:700; line-height:1.1}
+  .barra{display:flex; height:12px; border-radius:999px; overflow:hidden; margin:.6rem 0 .3rem; background:var(--line)}
+  .barra i{display:block; height:100%}
+  .legenda{display:flex; justify-content:space-between; font-size:.9rem; color:var(--soft)}
+
+  /* ---- pro ---- */
+  section[data-pro]{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-g); padding:.75rem .85rem; margin:.9rem 0}
+  section[data-pro] h2{margin-top:0; border-bottom:0; font-size:1.05rem; padding-bottom:0}
+  table{width:100%; border-collapse:collapse; font-size:.98rem}
+  th,td{text-align:right; padding:.35rem .25rem; border-bottom:1px dotted var(--line); font-variant-numeric:tabular-nums}
+  th:first-child,td:first-child{text-align:left}
+  th{font-size:.82rem; color:var(--soft); font-weight:700}
+  td.ev{font-weight:700}
+  .bott{display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.6rem}
+  .bott button{
+    font:inherit; font-size:.98rem; font-weight:700; min-height:46px; padding:0 1rem; border-radius:999px;
+    border:1.5px solid var(--acc); background:transparent; color:var(--acc); cursor:pointer;
+    text-transform:uppercase; letter-spacing:.04em;
+  }
+  .esito{font-size:.95rem; color:var(--ok); min-height:1.3em; margin:.35rem 0 0}
+
+  /* ---- guida ---- */
+  #guida h2:first-child{margin-top:1.2rem}
+  #guida p, #guida li{font-size:1.02rem}
+  #guida ul{padding-left:1.1rem}
+  .esempio{background:var(--panel); border:1px solid var(--line); border-radius:var(--r-g); padding:.7rem .85rem; margin:.7rem 0}
+  .esempio ul{list-style:none; padding:0; margin:.3rem 0 0}
+  .esempio li{display:flex; justify-content:space-between; gap:.6rem; padding:.2rem 0; border-top:1px dotted var(--line)}
+  .esempio li:first-child{border-top:0}
+  .fonti{font-size:.92rem; color:var(--soft)}
+  footer{margin:1.5rem 0 2.5rem; padding-top:.9rem; border-top:1px solid var(--line); font-size:.95rem; color:var(--soft)}
+  footer a{color:var(--acc)}
+  .salta{position:absolute; left:-9999px}
+
+  @media (min-width:700px){
+    body{font-size:1.08rem}
+    h1{font-size:2.1rem}
+    .campi{grid-template-columns:repeat(4,1fr); gap:.7rem}
+    .colonne{grid-template-columns:repeat(3,1fr)}
+    .verdetto{padding:.7rem 1rem}
+    .riga input[type=number], .riga select{width:9rem}
+  }
+  @media print{
+    .fisso,.top a.su,.durate,details,[data-ad],[data-affiliate],[data-support],.bott,.no-print{display:none !important}
+    body{background:#fff; color:#000; font-size:11pt}
+    .col,.soglia,section[data-pro],.esempio{border:1px solid #999; break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="su" href="../../index.html">&larr; Tutte le app</a>
+    <h1>Conviene il noleggio a lungo termine?</h1>
+    <p class="sub">Canone, acquisto in contanti e acquisto a rate della stessa auto, messi in colonna con tutto quello che di solito resta fuori.</p>
+  </div>
+</header>
+
+<div class="fisso" id="fisso">
+  <div class="wrap">
+    <div class="campi">
+      <div class="campo">
+        <label for="prezzo">Prezzo auto</label>
+        <div class="box"><input id="prezzo" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" aria-describedby="prezzo-h"><span class="u">&euro;</span></div>
+      </div>
+      <div class="campo">
+        <label for="canone">Canone al mese</label>
+        <div class="box"><input id="canone" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off"><span class="u">&euro;</span></div>
+      </div>
+      <div class="campo">
+        <label for="kmanno">Km all'anno</label>
+        <div class="box"><input id="kmanno" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off"><span class="u">km</span></div>
+      </div>
+      <div class="campo">
+        <label for="anticipo-nol">Anticipo noleggio</label>
+        <div class="box"><input id="anticipo-nol" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off"><span class="u">&euro;</span></div>
+      </div>
+    </div>
+    <div class="durate" role="group" aria-label="Per quanti anni tieni l'auto">
+      <button class="chip" type="button" data-mesi="24" aria-pressed="false">2 anni</button>
+      <button class="chip" type="button" data-mesi="36" aria-pressed="false">3 anni</button>
+      <button class="chip" type="button" data-mesi="48" aria-pressed="true">4 anni</button>
+      <button class="chip" type="button" data-mesi="60" aria-pressed="false">5 anni</button>
+      <button class="chip" type="button" data-mesi="84" aria-pressed="false">7 anni</button>
+      <button class="chip" type="button" data-mesi="120" aria-pressed="false">10 anni</button>
+    </div>
+    <div class="verdetto" id="verdetto" role="status" aria-live="polite">
+      <div>
+        <span class="vk" id="v-eti">Se tieni l'auto 4 anni conviene</span>
+        <strong id="v-nome">&mdash;</strong>
+      </div>
+      <div class="vd" id="v-delta"></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <h2>Il confronto a parit&agrave; di auto</h2>
+  <p id="prezzo-h" class="fonti" style="margin:.1rem 0 .4rem">Carburante escluso da tutte e tre: si paga uguale, qui c'&egrave; solo quello che cambia.</p>
+
+  <div class="colonne" id="colonne">
+    <div class="col" id="col-nol">
+      <div class="tit"><b>Noleggio</b><span class="tag" id="tag-nol"></span></div>
+      <div class="tot" id="tot-nol">&mdash;</div>
+      <p class="sotto" id="sot-nol"></p>
+      <ul class="voci" id="voci-nol"></ul>
+    </div>
+    <div class="col" id="col-con">
+      <div class="tit"><b>Acquisto contanti</b><span class="tag" id="tag-con"></span></div>
+      <div class="tot" id="tot-con">&mdash;</div>
+      <p class="sotto" id="sot-con"></p>
+      <ul class="voci" id="voci-con"></ul>
+    </div>
+    <div class="col" id="col-rat">
+      <div class="tit"><b>Acquisto a rate</b><span class="tag" id="tag-rat"></span></div>
+      <div class="tot" id="tot-rat">&mdash;</div>
+      <p class="sotto" id="sot-rat"></p>
+      <ul class="voci" id="voci-rat"></ul>
+    </div>
+  </div>
+
+  <div data-ad="top"></div>
+
+  <div class="soglia" id="soglia">
+    <span class="vk" style="font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--soft)">Punto di pareggio</span>
+    <div class="num" id="soglia-num">&mdash;</div>
+    <p id="soglia-txt" style="margin:.2rem 0 0"></p>
+    <div class="barra" aria-hidden="true"><i id="barra-nol" style="background:var(--acc)"></i><i id="barra-acq" style="background:var(--ok)"></i></div>
+    <div class="legenda" aria-hidden="true"><span>Meglio noleggiare</span><span>Meglio comprare</span></div>
+  </div>
+
+  <details id="d-noleggio">
+    <summary>Il contratto di noleggio</summary>
+    <div class="dcorpo">
+      <div class="riga">
+        <label for="contratto">Durata del contratto<span class="mini">Quella del preventivo, in mesi. Oltre questa scadenza il confronto presuppone un contratto nuovo</span></label>
+        <input id="contratto" type="number" inputmode="numeric" min="12" max="72" step="12">
+      </div>
+      <div class="riga">
+        <label for="km-inclusi">Km all'anno inclusi nel contratto<span class="mini">Quelli dichiarati al noleggiatore, non quelli veri</span></label>
+        <input id="km-inclusi" type="number" inputmode="numeric" min="0" max="100000" step="1000">
+      </div>
+      <div class="riga">
+        <label for="eccedenza">Costo del km eccedente<span class="mini">Di solito fra 0,05 e 0,20 &euro;/km</span></label>
+        <input id="eccedenza" type="number" inputmode="decimal" min="0" max="2" step="0.01">
+      </div>
+      <p class="mini" style="color:var(--soft); margin:.6rem 0 .1rem; font-size:.9rem; text-transform:uppercase; letter-spacing:.05em; font-weight:700">Che cosa &egrave; incluso nel canone</p>
+      <div class="inter" role="group" aria-label="Voci incluse nel canone">
+        <button class="toggle" type="button" data-incl="assic" aria-pressed="true">Assicurazione</button>
+        <button class="toggle" type="button" data-incl="bollo" aria-pressed="true">Bollo</button>
+        <button class="toggle" type="button" data-incl="manut" aria-pressed="true">Manutenzione</button>
+        <button class="toggle" type="button" data-incl="gomme" aria-pressed="true">Gomme</button>
+      </div>
+      <p class="fonti" style="margin:.2rem 0 0">Quello che togli qui viene aggiunto al noleggio con lo stesso importo che paga chi compra: cos&igrave; le due colonne restano confrontabili.</p>
+    </div>
+  </details>
+
+  <details id="d-acquisto">
+    <summary>L'auto comprata</summary>
+    <div class="dcorpo">
+      <div class="riga">
+        <label for="alim">Alimentazione<span class="mini">Cambia quanto si svaluta</span></label>
+        <select id="alim">
+          <option value="benzina">Benzina</option>
+          <option value="diesel">Diesel</option>
+          <option value="ibrida">Ibrida</option>
+          <option value="elettrica">Elettrica</option>
+        </select>
+      </div>
+      <div class="riga">
+        <label for="anticipo-fin">Anticipo del finanziamento<span class="mini">Solo per la colonna a rate</span></label>
+        <input id="anticipo-fin" type="number" inputmode="decimal" min="0" step="500">
+      </div>
+      <div class="riga">
+        <label for="durata-fin">Durata del finanziamento<span class="mini">In mesi; finita questa, le rate si fermano</span></label>
+        <input id="durata-fin" type="number" inputmode="numeric" min="6" max="120" step="6">
+      </div>
+      <div class="riga">
+        <label for="tan">TAN del finanziamento<span class="mini">Tasso annuo nominale</span></label>
+        <input id="tan" type="number" inputmode="decimal" min="0" max="25" step="0.1">
+      </div>
+      <div class="riga">
+        <label for="assic">Assicurazione all'anno<span class="mini">RCA con furto e incendio</span></label>
+        <input id="assic" type="number" inputmode="decimal" min="0" step="50">
+      </div>
+      <div class="riga">
+        <label for="bollo">Bollo all'anno</label>
+        <input id="bollo" type="number" inputmode="decimal" min="0" step="10">
+      </div>
+      <div class="riga">
+        <label for="manut">Manutenzione all'anno<span class="mini">Tagliandi, freni, revisione</span></label>
+        <input id="manut" type="number" inputmode="decimal" min="0" step="50">
+      </div>
+      <div class="riga">
+        <label for="gomme">Gomme all'anno<span class="mini">Quota annua dei treni di gomme</span></label>
+        <input id="gomme" type="number" inputmode="decimal" min="0" step="20">
+      </div>
+      <div class="riga">
+        <label for="rendimento">Rendimento del denaro<span class="mini">Quanto renderebbero i soldi non spesi nell'auto</span></label>
+        <input id="rendimento" type="number" inputmode="decimal" min="0" max="15" step="0.1">
+      </div>
+      <div class="riga">
+        <label for="residuo-man">Valore residuo a fine periodo<span class="mini" id="residuo-mini"></span></label>
+        <input id="residuo-man" type="number" inputmode="decimal" min="0" step="500" placeholder="stimato">
+      </div>
+      <div class="bott"><button type="button" id="reset">Rimetti i valori di partenza</button></div>
+    </div>
+  </details>
+
+  <section data-pro="Calcolo per partita IVA e agenti di commercio">
+    <h2>Partita IVA: quanto torna indietro</h2>
+    <div class="riga">
+      <label for="profilo">Profilo fiscale</label>
+      <select id="profilo">
+        <option value="privato">Privato o forfettario</option>
+        <option value="promiscuo">Partita IVA, uso promiscuo</option>
+        <option value="agente">Agente di commercio</option>
+        <option value="strumentale">Uso esclusivo strumentale</option>
+      </select>
+    </div>
+    <div class="riga">
+      <label for="marginale">Aliquota marginale<span class="mini">IRPEF o IRES sul reddito risparmiato</span></label>
+      <input id="marginale" type="number" inputmode="decimal" min="0" max="60" step="1">
+    </div>
+    <table id="tab-fisco">
+      <thead><tr><th>Voce</th><th>Noleggio</th><th>Contanti</th><th>A rate</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="fonti" id="fisco-nota"></p>
+  </section>
+
+  <section data-pro="Simulazione dei chilometri eccedenti">
+    <h2>Se poi i chilometri sono altri</h2>
+    <p style="margin-top:0">Il monte chilometri dichiarato resta quello del contratto: qui cambia solo quanto guidi davvero.</p>
+    <table id="tab-km">
+      <thead><tr><th>Km all'anno</th><th>Penale</th><th>Noleggio</th><th>Vince</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="fonti">La penale si paga tutta insieme alla riconsegna. Dichiarare da subito i chilometri veri fa salire il canone ma quasi sempre costa meno.</p>
+  </section>
+
+  <section data-pro="Prospetto stampabile e riepilogo da copiare">
+    <h2>Porta via il conto</h2>
+    <p style="margin-top:0">Il prospetto completo da mostrare al concessionario o da allegare al preventivo, e il riepilogo in testo da incollare dove serve.</p>
+    <div class="bott">
+      <button type="button" id="stampa">Stampa il prospetto</button>
+      <button type="button" id="copia">Copia il riepilogo</button>
+    </div>
+    <p class="esito" id="esito-copia" role="status" aria-live="polite"></p>
+  </section>
+
+  <div data-affiliate data-title="Prima di firmare" data-items='[{"t":"Guida all&apos;acquisto dell&apos;auto usata","q":"libro comprare auto usata guida"},{"t":"Lettore diagnostica OBD2","q":"lettore obd2 bluetooth auto"},{"t":"Set gomme invernali","q":"pneumatici invernali 205 55 r16"}]'></div>
+
+  <section id="guida">
+    <h2>Conviene il noleggio a lungo termine oppure no</h2>
+    <p>La domanda arriva quasi sempre davanti a due numeri che sembrano confrontabili e non lo sono: il canone del noleggio e la rata del finanziamento. Sono numeri diversi perch&eacute; contengono cose diverse. Nel canone c'&egrave; dentro quasi tutta la vita dell'auto: assicurazione, bollo, tagliandi, gomme, soccorso stradale, spesso l'auto sostitutiva. Nella rata c'&egrave; soltanto il prezzo dell'auto diviso per i mesi, pi&ugrave; gli interessi. Chi guarda un canone da 390 euro e una rata da 556 euro e conclude che il noleggio costa meno sta guardando met&agrave; del problema, esattamente come chi confronta due rate simili e si dimentica i 127 euro al mese di assicurazione, bollo, tagliandi e gomme che arriveranno comunque a chi compra.</p>
+    <p>Il conto onesto si fa in tre blocchi, ed &egrave; esattamente quello che fa il tool qui sopra. Il primo blocco sono le spese ricorrenti: si prendono le voci che nel canone sono gi&agrave; comprese e si aggiungono alla colonna dell'acquisto, perch&eacute; chi compra le paga comunque. Il secondo blocco sono i soldi fermi: comprare in contanti significa immobilizzare ventottomila euro che altrove renderebbero qualcosa, comprare a rate significa pagare interessi, noleggiare significa lasciare solo l'anticipo. Il terzo blocco &egrave; quello che decide davvero la partita e si scopre soltanto alla fine: il valore residuo. L'auto comprata, dopo quattro anni, vale ancora qualcosa e quel qualcosa si riprende rivendendola; l'auto noleggiata si riconsegna e non resta nulla.</p>
+
+    <h2>Un esempio con i numeri</h2>
+    <p>Sono i valori con cui il tool si apre, cos&igrave; puoi rifare il conto riga per riga. Una compatta a benzina da 28.000 euro chiavi in mano, 18.000 chilometri l'anno, confronto su quattro anni. Il noleggio costa 390 euro al mese con 3.000 euro di anticipo e 15.000 chilometri inclusi, con tutto compreso nel canone. Chi compra paga 700 euro di assicurazione, 190 di bollo, 450 di manutenzione e 180 di gomme, cio&egrave; 1.520 euro l'anno.</p>
+    <div class="esempio">
+      <ul>
+        <li><span>Noleggio: anticipo pi&ugrave; 48 canoni</span><span>21.720 &euro;</span></li>
+        <li><span>Penale per 12.000 km eccedenti a 0,12 &euro;/km</span><span>1.440 &euro;</span></li>
+        <li><span>Mancato rendimento sull'anticipo</span><span>300 &euro;</span></li>
+        <li><span><strong>Totale noleggio su 4 anni</strong></span><span><strong>23.460 &euro;</strong></span></li>
+        <li><span>Acquisto: prezzo pi&ugrave; 4 anni di spese</span><span>34.080 &euro;</span></li>
+        <li><span>Costo del capitale fermo nell'auto</span><span>2.002 &euro;</span></li>
+        <li><span>Meno il valore residuo stimato (43%)</span><span>&minus;12.038 &euro;</span></li>
+        <li><span><strong>Totale acquisto in contanti su 4 anni</strong></span><span><strong>24.044 &euro;</strong></span></li>
+      </ul>
+    </div>
+    <p>Su quattro anni il noleggio costa 584 euro in meno: vince, ma per un soffio, e il margine se lo mangia per intero la penale sui chilometri, che da sola vale 1.440 euro. L'acquisto a rate, con 5.000 euro di anticipo e un TAN del 7,5 per cento, arriva a 26.235 euro ed &egrave; il pi&ugrave; caro dei tre, perch&eacute; agli stessi costi dell'acquisto aggiunge 3.694 euro di interessi. Il quadro per&ograve; si capovolge al 49esimo mese: nel momento in cui il contratto scade e ne andrebbe firmato un altro, con un nuovo anticipo, l'auto comprata &egrave; gi&agrave; pagata e continua a servire. &Egrave; per questo che il tool non si ferma al totale e calcola anche il punto di pareggio.</p>
+
+    <h2>Come si legge il valore residuo</h2>
+    <p>&Egrave; la voce pi&ugrave; incerta di tutto il calcolo ed &egrave; quella che sposta di pi&ugrave;. Il tool parte da una curva media di mercato: circa il 25 per cento di valore perso nel primo anno, met&agrave; del prezzo dopo tre, quasi due terzi dopo cinque. Poi corregge in base all'alimentazione, perch&eacute; una benzina tiene meglio di una diesel e un'elettrica di oggi perde molto pi&ugrave; in fretta, e in base ai chilometri, perch&eacute; ogni mille chilometri l'anno sopra la media tolgono valore alla riconsegna. Se hai gi&agrave; una quotazione del tuo modello, dall'usato di un concessionario o dagli annunci reali, scrivila nel campo del valore residuo: &egrave; il dato migliore che puoi dare al calcolo.</p>
+
+    <h2>Gli errori che rovinano il confronto</h2>
+    <ul>
+      <li><strong>Confrontare canone e rata nude.</strong> &Egrave; l'errore numero uno: senza aggiungere assicurazione, bollo, tagliandi e gomme alla colonna dell'acquisto il confronto non significa niente.</li>
+      <li><strong>Dichiarare meno chilometri per abbassare il canone.</strong> La penale arriva tutta insieme alla fine e costa pi&ugrave; del canone maggiorato che si voleva evitare.</li>
+      <li><strong>Trattare l'anticipo del noleggio come un investimento.</strong> Non &egrave; una caparra: &egrave; canone pagato prima e a fine contratto non torna indietro nulla.</li>
+      <li><strong>Dimenticare il valore residuo.</strong> Chi lo omette fa sembrare il noleggio molto pi&ugrave; conveniente di quanto sia.</li>
+      <li><strong>Fermare il confronto alla scadenza del contratto.</strong> Quasi sempre &egrave; proprio dopo che l'acquisto comincia a pagare.</li>
+      <li><strong>Non leggere la voce danni.</strong> Alla riconsegna si paga tutto quello che va oltre il normale uso: un cerchio rigato e due bozzi possono valere diverse centinaia di euro.</li>
+    </ul>
+
+    <h2>Quando il noleggio vince quasi sempre</h2>
+    <p>Vince con chi cambia auto ogni tre o quattro anni e non vuole pensarci, con chi ha bisogno di una spesa fissa e prevedibile in bilancio, con chi guida un'auto di fascia medio-alta che si svaluta molto e con chi, avendo partita IVA e un'auto a uso promiscuo, scarica una parte del canone e detrae il 40 per cento dell'IVA. Perde con chi tiene l'auto finch&eacute; cammina, con chi fa pochissimi chilometri, con chi compra un'utilitaria che si svaluta poco e con chi ha gi&agrave; i soldi fermi su un conto che rende meno di quanto costi il finanziamento.</p>
+
+    <h2>Domande frequenti</h2>
+    <h3>Conviene il noleggio a lungo termine o comprare l'auto?</h3>
+    <p>Dipende da quanto la tieni. Dentro la durata del contratto il noleggio vince quasi sempre, perch&eacute; in quegli anni l'auto comprata perde la parte pi&ugrave; ripida del suo valore. Oltre la vita del contratto il rapporto si rovescia, e il salto arriva quasi sempre nel momento in cui bisognerebbe firmare un contratto nuovo con un altro anticipo: con i valori di partenza del tool il pareggio cade al 49esimo mese, cio&egrave; il mese dopo la scadenza. Pi&ugrave; il canone &egrave; alto rispetto al prezzo dell'auto, prima arriva.</p>
+    <h3>Che cosa &egrave; incluso nel canone?</h3>
+    <p>Nella formula piena ci sono assicurazione RCA con furto e incendio e spesso kasko, bollo, manutenzione ordinaria e straordinaria, gomme estive e invernali, soccorso stradale e auto sostitutiva. Le formule economiche ne lasciano fuori una parte: vanno spuntate guardando il contratto, non la pubblicit&agrave;.</p>
+    <h3>Quanto si paga per i chilometri eccedenti?</h3>
+    <p>Fra 5 e 20 centesimi al chilometro secondo il segmento. Chi dichiara 15.000 chilometri e ne percorre 20.000 su quattro anni arriva alla riconsegna con 20.000 chilometri in pi&ugrave;: a 12 centesimi sono 2.400 euro non preventivati.</p>
+    <h3>L'anticipo del noleggio torna indietro?</h3>
+    <p>No. &Egrave; canone pagato in anticipo e serve solo ad abbassare la rata: a fine contratto non resta nulla. Diffida degli anticipi molto alti usati per mostrare un canone basso in pubblicit&agrave;: il costo totale non cambia, cambia solo dove si trova.</p>
+    <h3>Quanto si scarica con la partita IVA?</h3>
+    <p>Per un'auto a uso promiscuo la quota di locazione &egrave; deducibile al 20 per cento entro 3.615,20 euro l'anno, cio&egrave; al massimo circa 723 euro dedotti, e l'IVA sul canone &egrave; detraibile al 40 per cento. Per un agente di commercio si sale all'80 per cento con tetto 5.164,57 euro e IVA detraibile per intero. Un forfettario non deduce nulla.</p>
+    <p class="fonti">Riferimenti: articolo 164 del TUIR per i limiti di deducibilit&agrave; e per il tetto sul costo di acquisto delle autovetture, articolo 19-bis1 del DPR 633/1972 per la detrazione IVA al 40 per cento. La curva di svalutazione &egrave; una media di mercato e non sostituisce una quotazione del tuo modello. Il risultato &egrave; una stima per orientarsi: le cifre del contratto e del preventivo restano quelle che contano.</p>
+  </section>
+
+  <div data-ad="bottom"></div>
+  <div data-support></div>
+
+  <footer>
+    <p>Hai gi&agrave; l'auto e vuoi sapere quanto ti costa davvero ogni anno? Prova <a href="../../apps/2026-11-06-costo-auto-annuo/">quanto costa un'auto all'anno</a>. Per il costo di un viaggio con la tua auto c'&egrave; il <a href="../../apps/2026-09-19-costo-viaggio-auto/">calcolo del costo del viaggio in auto</a>.</p>
+    <p>Questa pagina pu&ograve; contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+  </footer>
+</main>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+(function () {
+  "use strict";
+  // Modello dati: un unico oggetto S con i valori inseriti (prezzo, canone, anticipi, spese annue,
+  // km dichiarati e km reali, durata in mesi, profilo fiscale). Da S tre funzioni pure calcolano
+  // il costo totale delle tre strade; nessuno stato derivato viene memorizzato, si ricalcola tutto
+  // a ogni modifica e si salva solo S in localStorage.
+
+  var CHIAVE = "conviene-noleggio-lungo-termine:v1";
+  var IVA = 0.22;
+  var QUOTA_IVA = IVA / (1 + IVA);           // parte di IVA dentro un prezzo ivato
+  var COEFF = [0.125, 0.25, 0.25, 0.25, 0.125]; // ammortamento auto: 25% con mezza quota il 1o anno
+
+  var REGIMI = {
+    privato:     { quota: 0,    tettoCanone: 0,       tettoAcq: 0,        iva: 0,    nome: "privato o forfettario" },
+    promiscuo:   { quota: 0.20, tettoCanone: 3615.20, tettoAcq: 18075.99, iva: 0.40, nome: "uso promiscuo" },
+    agente:      { quota: 0.80, tettoCanone: 5164.57, tettoAcq: 25822.84, iva: 1,    nome: "agente di commercio" },
+    strumentale: { quota: 1,    tettoCanone: Infinity, tettoAcq: Infinity, iva: 1,   nome: "uso esclusivo strumentale" }
+  };
+
+  var SVAL = { benzina: 1.04, diesel: 0.94, ibrida: 1.00, elettrica: 0.82 };
+
+  var BASE = {
+    prezzo: 28000, canone: 390, anticipoNol: 3000, kmAnno: 18000, mesi: 48,
+    contratto: 48, durataFin: 48, kmInclusi: 15000, eccedenza: 0.12,
+    incl: { assic: true, bollo: true, manut: true, gomme: true },
+    alim: "benzina", anticipoFin: 5000, tan: 7.5,
+    assic: 700, bollo: 190, manut: 450, gomme: 180,
+    rendimento: 2.5, residuoMan: null,
+    profilo: "privato", marginale: 35
+  };
+  var S = clone(BASE);
+
+  // ---- utilita -----------------------------------------------------------------
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function $(id) { return document.getElementById(id); }
+  function num(v) {
+    var n = parseFloat(String(v == null ? "" : v).replace(/\s|\u20ac/g, "").replace(/\.(?=\d{3}\b)/g, "").replace(",", "."));
+    return isFinite(n) ? n : NaN;
+  }
+  function chiaro(n, dec) {
+    if (!isFinite(n)) return "\u2014";
+    dec = dec || 0;
+    var neg = n < 0, v = Math.abs(n).toFixed(dec).split(".");
+    var intero = v[0].replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0").replace(/\u00a0/g, ".");
+    return (neg ? "\u2212" : "") + intero + (dec ? "," + v[1] : "");
+  }
+  function eur(n, dec) { return chiaro(Math.round(dec ? n * 100 : n) / (dec ? 100 : 1), dec || 0) + " \u20ac"; }
+  function clamp(n, a, b) { return Math.min(b, Math.max(a, n)); }
+  function anniDi(mesi) { return mesi / 12; }
+  function plur(n, s, p) { return n === 1 ? "1 " + s : chiaro(n) + " " + p; }
+  function etichettaAnni(a) { return a === 1 ? "1 anno" : chiaro(a, a % 1 ? 1 : 0) + " anni"; }
+
+  // ---- svalutazione ------------------------------------------------------------
+  function residuoPct(anni, alim, kmAnno) {
+    var base = 0.75 * Math.pow(0.83, Math.max(0, anni - 1));
+    if (anni < 1) base = 1 - 0.25 * anni;
+    var k = SVAL[alim] || 1;
+    var corr = clamp(1 - ((kmAnno - 15000) / 1000) * 0.012, 0.45, 1.25);
+    return clamp(base * k * corr, 0.04, 0.96);
+  }
+  function residuoEuro(mesi, s) {
+    if (s.residuoMan !== null && isFinite(s.residuoMan)) return Math.max(0, s.residuoMan);
+    return s.prezzo * residuoPct(anniDi(mesi), s.alim, s.kmAnno);
+  }
+
+  // ---- i tre conti --------------------------------------------------------------
+  function gestioneAnnua(s) { return s.assic + s.bollo + s.manut + s.gomme; }
+  function nonIncluseAnnue(s) {
+    var t = 0;
+    if (!s.incl.assic) t += s.assic;
+    if (!s.incl.bollo) t += s.bollo;
+    if (!s.incl.manut) t += s.manut;
+    if (!s.incl.gomme) t += s.gomme;
+    return t;
+  }
+  function rataMensile(capitale, tan, mesi) {
+    if (capitale <= 0 || mesi <= 0) return 0;
+    var i = tan / 100 / 12;
+    if (i <= 0) return capitale / mesi;
+    return capitale * i / (1 - Math.pow(1 + i, -mesi));
+  }
+
+  // Noleggio. Oltre la durata del contratto si presuppone un contratto nuovo alle stesse
+  // condizioni, quindi l'anticipo si ripaga a ogni rinnovo.
+  function calcNoleggio(mesi, s) {
+    var anni = anniDi(mesi);
+    var cicli = Math.max(1, Math.ceil(mesi / Math.max(1, s.contratto)));
+    var anticipi = s.anticipoNol * cicli;
+    var canoni = s.canone * mesi;
+    var kmEcc = Math.max(0, s.kmAnno - s.kmInclusi) * anni;
+    var penale = kmEcc * s.eccedenza;
+    var fuori = nonIncluseAnnue(s) * anni;
+    var opp = s.anticipoNol * (s.rendimento / 100) * anni;
+    return {
+      nome: "Noleggio", chiave: "nol",
+      totale: anticipi + canoni + penale + fuori + opp,
+      kmEcc: kmEcc, penale: penale,
+      voci: [
+        ["Anticipo" + (cicli > 1 ? " (\u00d7" + cicli + " contratti)" : ""), anticipi, 0],
+        [plur(mesi, "canone", "canoni") + " da " + eur(s.canone), canoni, 0],
+        penale > 0 ? [chiaro(Math.round(kmEcc)) + " km eccedenti", penale, 0] : null,
+        fuori > 0 ? ["Voci non incluse nel canone", fuori, 0] : null,
+        opp > 0 ? ["Mancato rendimento sull'anticipo", opp, 0] : null,
+        ["Valore in mano alla fine", 0, 2]
+      ]
+    };
+  }
+
+  function calcContanti(mesi, s) {
+    var anni = anniDi(mesi);
+    var res = residuoEuro(mesi, s);
+    var gest = gestioneAnnua(s) * anni;
+    var capitale = ((s.prezzo + res) / 2) * (s.rendimento / 100) * anni;
+    return {
+      nome: "Acquisto contanti", chiave: "con", residuo: res,
+      totale: s.prezzo + gest + capitale - res,
+      voci: [
+        ["Prezzo chiavi in mano", s.prezzo, 0],
+        [etichettaAnni(anni) + " di spese", gest, 0],
+        capitale > 0 ? ["Costo del capitale fermo", capitale, 0] : null,
+        ["Valore residuo dell'auto", res, 1]
+      ]
+    };
+  }
+
+  function calcRate(mesi, s) {
+    var anni = anniDi(mesi);
+    var res = residuoEuro(mesi, s);
+    var gest = gestioneAnnua(s) * anni;
+    var durataFin = Math.max(1, s.durataFin);
+    var capitale = Math.max(0, s.prezzo - s.anticipoFin);
+    var rata = rataMensile(capitale, s.tan, durataFin);
+    var pagate = Math.min(mesi, durataFin);
+    var versato = rata * pagate;
+    var quotaCap = capitale * (pagate / durataFin);
+    var debito = capitale - quotaCap;
+    var interessi = versato - quotaCap;
+    var opp = s.anticipoFin * (s.rendimento / 100) * anni;
+    return {
+      nome: "Acquisto a rate", chiave: "rat", residuo: res, rata: rata, interessi: interessi,
+      totale: s.anticipoFin + versato + debito + gest + opp - res,
+      voci: [
+        ["Anticipo", s.anticipoFin, 0],
+        [plur(pagate, "rata", "rate") + " da " + eur(rata), versato, 0],
+        debito > 1 ? ["Debito ancora da pagare", debito, 0] : null,
+        [etichettaAnni(anni) + " di spese", gest, 0],
+        opp > 0 ? ["Mancato rendimento sull'anticipo", opp, 0] : null,
+        ["Valore residuo dell'auto", res, 1]
+      ]
+    };
+  }
+
+  function tutti(mesi, s) { return [calcNoleggio(mesi, s), calcContanti(mesi, s), calcRate(mesi, s)]; }
+
+  // ---- fisco ---------------------------------------------------------------------
+  function quotaAmmortamento(anni) {
+    var q = 0, resto = anni;
+    for (var i = 0; i < COEFF.length && resto > 0; i++) { q += COEFF[i] * Math.min(1, resto); resto -= 1; }
+    return q;
+  }
+  function fisco(mesi, s, prof) {
+    var r = REGIMI[prof] || REGIMI.privato;
+    var anni = anniDi(mesi);
+    var marg = clamp(s.marginale, 0, 60) / 100;
+    var out = {};
+
+    // noleggio: canone + quota annua dell'anticipo, al netto dell'IVA detratta, entro il tetto
+    var canoneAnnuo = s.canone * 12 + (anni > 0 ? s.anticipoNol / anni : 0);
+    var ivaNolAnnua = canoneAnnuo * QUOTA_IVA * r.iva;
+    var costoNolAnnuo = canoneAnnuo - ivaNolAnnua;
+    var dedNolAnnuo = Math.min(costoNolAnnuo, r.tettoCanone) * r.quota;
+    var fuoriAnnue = nonIncluseAnnue(s) * r.quota;
+    out.nol = {
+      iva: ivaNolAnnua * anni,
+      dedotto: (dedNolAnnuo + fuoriAnnue) * anni
+    };
+
+    // acquisto: IVA una tantum sul prezzo, poi ammortamento entro il tetto + spese di gestione
+    var ivaAcq = s.prezzo * QUOTA_IVA * r.iva;
+    var rilevante = Math.min(s.prezzo - ivaAcq, r.tettoAcq);
+    var dedAmm = rilevante * quotaAmmortamento(anni) * r.quota;
+    var dedSpese = gestioneAnnua(s) * anni * r.quota;
+    out.con = { iva: ivaAcq, dedotto: dedAmm + dedSpese };
+
+    var rate = calcRate(mesi, s);
+    out.rat = { iva: ivaAcq, dedotto: dedAmm + dedSpese + Math.max(0, rate.interessi) * r.quota };
+
+    ["nol", "con", "rat"].forEach(function (k) {
+      out[k].risparmio = out[k].iva + out[k].dedotto * marg;
+    });
+    out.regime = r;
+    return out;
+  }
+
+  // ---- punto di pareggio ----------------------------------------------------------
+  // Confronta noleggio rinnovato e acquisto in contanti tenuto per tutto il periodo.
+  function pareggio(s) {
+    for (var m = 12; m <= 180; m++) {
+      if (calcContanti(m, s).totale <= calcNoleggio(m, s).totale) return m;
+    }
+    return null;
+  }
+
+  // ---- rendering --------------------------------------------------------------------
+  function riempiColonna(c, vince, kmTot) {
+    var prefisso = c.chiave;
+    $("tot-" + prefisso).textContent = eur(c.totale);
+    var mese = c.totale / Math.max(1, S.mesi);
+    var km = kmTot > 0 ? c.totale / kmTot : 0;
+    $("sot-" + prefisso).textContent = eur(mese) + " al mese" + (kmTot > 0 ? " \u00b7 " + chiaro(km, 2) + " \u20ac/km" : "");
+    $("tag-" + prefisso).textContent = vince ? "costa meno" : "+" + eur(c.totale - vince0) ;
+    $("col-" + prefisso).classList.toggle("vince", !!vince);
+    var ul = $("voci-" + prefisso);
+    ul.textContent = "";
+    c.voci.filter(Boolean).forEach(function (v) {
+      var li = document.createElement("li");
+      if (v[2] === 1) li.className = "meno";
+      if (v[2] === 2) li.className = "nota";
+      var a = document.createElement("span"); a.textContent = v[0];
+      var b = document.createElement("span");
+      b.textContent = (v[2] === 1 ? "\u2212" : "") + eur(v[1]);
+      li.append(a, b);
+      ul.append(li);
+    });
+  }
+  var vince0 = 0;
+
+  function aggiorna() {
+    var mesi = S.mesi;
+    var lista = tutti(mesi, S);
+    var kmTot = S.kmAnno * anniDi(mesi);
+    var migliore = lista.reduce(function (a, b) { return b.totale < a.totale ? b : a; });
+    vince0 = migliore.totale;
+    lista.forEach(function (c) { riempiColonna(c, c === migliore, kmTot); });
+
+    // verdetto
+    var secondo = lista.filter(function (c) { return c !== migliore; }).reduce(function (a, b) { return b.totale < a.totale ? b : a; });
+    $("v-nome").textContent = migliore.nome.toLowerCase() === "noleggio" ? "il noleggio" : "l'" + migliore.nome.toLowerCase();
+    var diff = secondo.totale - migliore.totale;
+    $("v-delta").innerHTML = "risparmi <b>" + eur(diff) + "</b><br>su " + etichettaAnni(anniDi(mesi));
+    $("v-eti").textContent = "Se tieni l'auto " + etichettaAnni(anniDi(mesi)) + " conviene";
+
+    // residuo stimato come suggerimento
+    var resStim = S.prezzo * residuoPct(anniDi(mesi), S.alim, S.kmAnno);
+    $("residuo-mini").textContent = "Stimato: " + eur(resStim) + " (" + chiaro(residuoPct(anniDi(mesi), S.alim, S.kmAnno) * 100, 0) + "% del prezzo)";
+    $("residuo-man").placeholder = Math.round(resStim);
+
+    aggiornaSoglia();
+    aggiornaFisco(mesi);
+    aggiornaKm(mesi);
+    salva();
+  }
+
+  function aggiornaSoglia() {
+    var m = pareggio(S);
+    var num = $("soglia-num"), txt = $("soglia-txt");
+    if (!m) {
+      num.textContent = "Mai, entro 15 anni";
+      txt.textContent = "Con questi numeri il noleggio resta pi\u00f9 conveniente anche tenendo l'auto quindici anni: succede quando il canone \u00e8 basso rispetto al prezzo dell'auto oppure quando le spese di gestione che hai inserito sono molto alte.";
+      $("barra-nol").style.flex = "1"; $("barra-acq").style.flex = "0";
+      return;
+    }
+    var ya = Math.floor(m / 12), me = m % 12;
+    num.textContent = (ya ? plur(ya, "anno", "anni") : "") + (ya && me ? " e " : "") + (me ? plur(me, "mese", "mesi") : "") + " di possesso";
+    var scadenza = m > S.contratto
+      ? "Il salto cade subito dopo la scadenza del contratto: finch\u00e9 il noleggio corre conviene tenerlo, ma nel momento in cui andrebbe firmato un contratto nuovo, con un altro anticipo, comprare e tenere l'auto costa meno."
+      : "Qui il noleggio non recupera nemmeno entro la durata del contratto che hai impostato.";
+    txt.textContent = "Fino al " + (m - 1) + "\u00ba mese di possesso costa meno noleggiare, dal " + m + "\u00ba conviene comprare. " + scadenza;
+    var q = clamp(m / 180, 0.05, 0.95);
+    $("barra-nol").style.flex = String(q);
+    $("barra-acq").style.flex = String(1 - q);
+  }
+
+  function aggiornaFisco(mesi) {
+    var pro = !!(window.Monetize && typeof Monetize.isPro === "function" && Monetize.isPro());
+    var prof = pro ? S.profilo : "privato";
+    var f = fisco(mesi, S, prof);
+    var lista = tutti(mesi, S);
+    var corpo = $("tab-fisco").querySelector("tbody");
+    corpo.textContent = "";
+    var righe = [
+      ["IVA detraibile", ["nol", "con", "rat"].map(function (k) { return eur(f[k].iva); }), false],
+      ["Costo dedotto dal reddito", ["nol", "con", "rat"].map(function (k) { return eur(f[k].dedotto); }), false],
+      ["Risparmio fiscale", ["nol", "con", "rat"].map(function (k) { return eur(f[k].risparmio); }), false],
+      ["Costo netto sul periodo", lista.map(function (c) { return eur(c.totale - f[c.chiave].risparmio); }), true]
+    ];
+    righe.forEach(function (r) {
+      var tr = document.createElement("tr");
+      var th = document.createElement("td"); th.textContent = r[0]; tr.append(th);
+      r[1].forEach(function (v) { var td = document.createElement("td"); td.textContent = v; if (r[2]) td.className = "ev"; tr.append(td); });
+      corpo.append(tr);
+    });
+    var r = f.regime;
+    $("fisco-nota").textContent = prof === "privato"
+      ? "Profilo privato o forfettario: non si deduce nulla e non si detrae IVA, quindi i costi netti coincidono con i totali qui sopra. Scegli un profilo con partita IVA per vedere quanto torna indietro."
+      : "Profilo " + r.nome + ": quota deducibile " + Math.round(r.quota * 100) + "%, IVA detraibile " + Math.round(r.iva * 100) + "%"
+        + (isFinite(r.tettoCanone) ? ", tetto sul canone " + eur(r.tettoCanone, 2) + " all'anno e tetto sul costo di acquisto " + eur(r.tettoAcq, 2) : ", senza tetti")
+        + ". L'auto comprata si deduce con l'ammortamento al 25% annuo, met\u00e0 quota il primo anno: su una durata breve una parte della deduzione resta fuori dal periodo confrontato.";
+  }
+
+  function aggiornaKm(mesi) {
+    var corpo = $("tab-km").querySelector("tbody");
+    corpo.textContent = "";
+    [10000, 15000, 20000, 25000, 30000].forEach(function (km) {
+      var s = clone(S); s.kmAnno = km; s.residuoMan = S.residuoMan;
+      var l = tutti(mesi, s);
+      var nol = l[0];
+      var best = l.reduce(function (a, b) { return b.totale < a.totale ? b : a; });
+      var tr = document.createElement("tr");
+      [chiaro(km), eur(nol.penale), eur(nol.totale), best.chiave === "nol" ? "noleggio" : (best.chiave === "con" ? "contanti" : "a rate")]
+        .forEach(function (v, i) {
+          var td = document.createElement("td"); td.textContent = v;
+          if (i === 3) td.className = "ev";
+          if (km === S.kmAnno) td.style.color = "var(--acc)";
+          tr.append(td);
+        });
+      corpo.append(tr);
+    });
+  }
+
+  function riepilogo() {
+    var mesi = S.mesi, lista = tutti(mesi, S), kmTot = S.kmAnno * anniDi(mesi);
+    var best = lista.reduce(function (a, b) { return b.totale < a.totale ? b : a; });
+    var r = ["Noleggio o acquisto - confronto su " + mesi + " mesi, " + chiaro(S.kmAnno) + " km/anno",
+      "Auto da " + eur(S.prezzo) + ", canone " + eur(S.canone) + "/mese con " + eur(S.anticipoNol) + " di anticipo", ""];
+    lista.forEach(function (c) {
+      r.push(c.nome + ": " + eur(c.totale) + " (" + eur(c.totale / mesi) + "/mese" + (kmTot > 0 ? ", " + chiaro(c.totale / kmTot, 2) + " \u20ac/km" : "") + ")");
+    });
+    var m = pareggio(S);
+    r.push("", "Conviene: " + best.nome.toLowerCase());
+    r.push(m ? "Punto di pareggio: " + m + " mesi di possesso" : "Punto di pareggio: oltre i 15 anni");
+    r.push("", "Calcolato con Un'App al Giorno - carburante escluso da tutte le voci.");
+    return r.join("\n");
+  }
+
+  // ---- persistenza -------------------------------------------------------------------
+  function salva() { try { localStorage.setItem(CHIAVE, JSON.stringify(S)); } catch (e) {} }
+  function carica() {
+    try {
+      var d = JSON.parse(localStorage.getItem(CHIAVE) || "null");
+      if (d && typeof d === "object") {
+        Object.keys(BASE).forEach(function (k) {
+          if (k === "incl") { if (d.incl) Object.keys(BASE.incl).forEach(function (i) { if (typeof d.incl[i] === "boolean") S.incl[i] = d.incl[i]; }); }
+          else if (d[k] !== undefined && d[k] !== null) S[k] = d[k];
+        });
+      }
+    } catch (e) {}
+  }
+
+  // ---- collegamento con il DOM ---------------------------------------------------------
+  function campo(id, leggi, scrivi) {
+    var el = $(id);
+    if (!el) return;
+    scrivi(el);
+    el.addEventListener("input", function () { leggi(el.value); aggiorna(); });
+    el.addEventListener("blur", function () { scrivi(el); });
+    el.addEventListener("keydown", function (e) { if (e.key === "Enter") el.blur(); });
+  }
+  function testo(id, chiave, min, max) {
+    campo(id,
+      function (v) { var n = num(v); if (isFinite(n)) S[chiave] = clamp(n, min, max); },
+      function (el) { el.value = chiaro(S[chiave], S[chiave] % 1 ? 2 : 0); });
+  }
+  function numerico(id, chiave, min, max, dec) {
+    campo(id,
+      function (v) { var n = num(v); S[chiave] = isFinite(n) ? clamp(n, min, max) : min; },
+      function (el) { el.value = String(Math.round(S[chiave] * (dec ? 100 : 1)) / (dec ? 100 : 1)); });
+  }
+
+  testo("prezzo", "prezzo", 1000, 500000);
+  testo("canone", "canone", 0, 9999);
+  testo("kmanno", "kmAnno", 0, 150000);
+  testo("anticipo-nol", "anticipoNol", 0, 200000);
+  numerico("contratto", "contratto", 12, 72);
+  numerico("durata-fin", "durataFin", 6, 120);
+  numerico("km-inclusi", "kmInclusi", 0, 100000);
+  numerico("eccedenza", "eccedenza", 0, 2, true);
+  numerico("anticipo-fin", "anticipoFin", 0, 500000);
+  numerico("tan", "tan", 0, 25, true);
+  numerico("assic", "assic", 0, 20000);
+  numerico("bollo", "bollo", 0, 5000);
+  numerico("manut", "manut", 0, 20000);
+  numerico("gomme", "gomme", 0, 10000);
+  numerico("rendimento", "rendimento", 0, 15, true);
+  numerico("marginale", "marginale", 0, 60);
+
+  var resEl = $("residuo-man");
+  resEl.addEventListener("input", function () {
+    var n = num(resEl.value);
+    S.residuoMan = resEl.value.trim() === "" || !isFinite(n) ? null : clamp(n, 0, 1000000);
+    aggiorna();
+  });
+  resEl.addEventListener("keydown", function (e) { if (e.key === "Enter") resEl.blur(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-mesi]"), function (b) {
+    b.addEventListener("click", function () {
+      S.mesi = parseInt(b.getAttribute("data-mesi"), 10);
+      segnaChip();
+      aggiorna();
+    });
+  });
+  function segnaChip() {
+    Array.prototype.forEach.call(document.querySelectorAll(".chip[data-mesi]"), function (b) {
+      b.setAttribute("aria-pressed", parseInt(b.getAttribute("data-mesi"), 10) === S.mesi ? "true" : "false");
+    });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".toggle[data-incl]"), function (b) {
+    b.addEventListener("click", function () {
+      var k = b.getAttribute("data-incl");
+      S.incl[k] = !S.incl[k];
+      b.setAttribute("aria-pressed", S.incl[k] ? "true" : "false");
+      aggiorna();
+    });
+  });
+  function segnaToggle() {
+    Array.prototype.forEach.call(document.querySelectorAll(".toggle[data-incl]"), function (b) {
+      b.setAttribute("aria-pressed", S.incl[b.getAttribute("data-incl")] ? "true" : "false");
+    });
+  }
+
+  $("alim").addEventListener("change", function () { S.alim = $("alim").value; aggiorna(); });
+  $("profilo").addEventListener("change", function () { S.profilo = $("profilo").value; aggiorna(); });
+
+  $("reset").addEventListener("click", function () {
+    S = clone(BASE);
+    scriviTutto();
+    aggiorna();
+  });
+
+  $("stampa").addEventListener("click", function () { window.print(); });
+  $("copia").addEventListener("click", function () {
+    var testoR = riepilogo(), esito = $("esito-copia");
+    function ok() { esito.textContent = "Riepilogo copiato."; setTimeout(function () { esito.textContent = ""; }, 3000); }
+    function ko() {
+      esito.textContent = "Copia non riuscita: seleziona il testo del prospetto e copialo a mano.";
+      setTimeout(function () { esito.textContent = ""; }, 5000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(testoR).then(ok, function () { ripiego(testoR) ? ok() : ko(); });
+    } else { ripiego(testoR) ? ok() : ko(); }
+  });
+  function ripiego(t) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = t; ta.setAttribute("readonly", "");
+      ta.style.cssText = "position:fixed;top:0;left:-9999px";
+      document.body.append(ta); ta.select();
+      var fatto = document.execCommand && document.execCommand("copy");
+      ta.remove();
+      return !!fatto;
+    } catch (e) { return false; }
+  }
+
+  function scriviTutto() {
+    $("prezzo").value = chiaro(S.prezzo);
+    $("canone").value = chiaro(S.canone, S.canone % 1 ? 2 : 0);
+    $("kmanno").value = chiaro(S.kmAnno);
+    $("anticipo-nol").value = chiaro(S.anticipoNol);
+    $("contratto").value = String(S.contratto);
+    $("durata-fin").value = String(S.durataFin);
+    $("km-inclusi").value = String(S.kmInclusi);
+    $("eccedenza").value = String(S.eccedenza);
+    $("anticipo-fin").value = String(S.anticipoFin);
+    $("tan").value = String(S.tan);
+    $("assic").value = String(S.assic);
+    $("bollo").value = String(S.bollo);
+    $("manut").value = String(S.manut);
+    $("gomme").value = String(S.gomme);
+    $("rendimento").value = String(S.rendimento);
+    $("marginale").value = String(S.marginale);
+    $("residuo-man").value = S.residuoMan === null ? "" : String(Math.round(S.residuoMan));
+    $("alim").value = S.alim;
+    $("profilo").value = S.profilo;
+    segnaChip();
+    segnaToggle();
+  }
+
+  // ---- avvio ------------------------------------------------------------------------
+  carica();
+  scriviTutto();
+  aggiorna();
+  if (window.Monetize && typeof Monetize.onPro === "function") Monetize.onPro(function () { aggiorna(); });
+})();
+</script>
+</body>
+</html>
