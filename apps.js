@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 107,
+  "count": 108,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,69 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa un Accatastamento",
+      "slug": "2026-12-29-quanto-costa-accatastamento",
+      "date": "2026-12-29",
+      "description": "Cinque domande e sai quanto paghi: parcella del tecnico, tributi catastali, sanzione per il ritardo ed eventuale sanatoria.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "catasto",
+        "docfa",
+        "casa",
+        "planimetria",
+        "geometra"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "wizard",
+        "palette": "azzurro-cielo",
+        "font": "rounded"
+      },
+      "business": {
+        "keyword": "quanto costa un accatastamento",
+        "keywords": [
+          "costo variazione catastale",
+          "quanto costa aggiornare la planimetria catastale",
+          "quanto costa il docfa",
+          "accatastamento immobile mai censito costo",
+          "tributi catastali docfa 50 euro"
+        ],
+        "intent": "Chi scopre, mentre vende casa o chiede un mutuo, che la planimetria depositata al catasto non corrisponde allo stato dei luoghi e vuole sapere subito quanto gli costa regolarizzare, senza lasciare nome e telefono a uno studio tecnico.",
+        "target": "Proprietari di casa 35-70 anni, spesso in trattativa di vendita o in istruttoria di mutuo, da telefono, con una pratica aperta e poco tempo.",
+        "edge": "Separa i tre blocchi che nessuno separa (parcella del tecnico, tributi catastali fissi, sanzione da ravvedimento) e mette davanti la domanda che decide il conto: la difformità è solo catastale o anche edilizia. Nessun form, nessuna registrazione, risultato in un minuto.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto fra le tre strade",
+          "Costo per unità immobiliare",
+          "Riepilogo da portare al tecnico"
+        ],
+        "affiliate": [
+          {
+            "t": "Metro laser per misurare le stanze",
+            "q": "metro laser distanziometro"
+          },
+          {
+            "t": "Manuale pratiche catastali DOCFA e Pregeo",
+            "q": "manuale docfa pregeo pratiche catastali"
+          },
+          {
+            "t": "Cartellina portadocumenti per le pratiche di casa",
+            "q": "cartellina portadocumenti a4 elastico"
+          }
+        ]
+      },
+      "size": 56426
+    },
     {
       "title": "Conviene il Noleggio a Lungo Termine",
       "slug": "2026-12-28-conviene-noleggio-lungo-termine",
