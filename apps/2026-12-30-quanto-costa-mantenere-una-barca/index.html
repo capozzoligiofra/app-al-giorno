@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quanto Costa Mantenere una Barca: calcolo gratis</title>
+<meta name="description" content="Quanto costa mantenere una barca: posto barca, manutenzione annuale, costi fissi e carburante separati, con il totale e il costo di ogni giornata in mare.">
+<link rel="canonical" href="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-30-quanto-costa-mantenere-una-barca/">
+<meta name="theme-color" content="#0b9c86" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#071614" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Quanto Costa Mantenere una Barca: calcolo gratis">
+<meta property="og:description" content="Posto barca, manutenzione che torna ogni anno, costi fissi e carburante: il conto completo della tua barca e quanto ti costa ogni giornata passata in mare.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-30-quanto-costa-mantenere-una-barca/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Quanto Costa Mantenere una Barca",
+  "description": "Calcola quanto costa mantenere una barca ogni anno partendo dalla lunghezza fuori tutto, dal baglio, dal tipo di scafo e dal valore di mercato. Il tool separa i quattro blocchi che nessuno separa mai: il posto barca con la maggiorazione per il baglio, il rimessaggio invernale e l'alaggio; la manutenzione che torna ogni anno comunque, cioe antivegetativa, tagliando del motore, anodi, vele o tendalino ammortizzati e imprevisti; i costi fissi che si pagano anche se la barca non esce dal porto, cioe assicurazione, dotazioni di sicurezza e revisioni; e il carburante, calcolato sulle ore di motore con i prezzi medi MIMIT maggiorati del ricarico del distributore del porto. Restituisce il totale annuo, il costo mensile, la quota sul valore della barca e soprattutto il costo di ogni giornata effettivamente passata in mare. Con il Pass Pro confronta affiancati posto barca in porto, rimessaggio a terra con alaggio a chiamata e noleggio occasionale, e calcola dopo quante giornate la proprieta comincia a convenire. Funziona offline, senza registrazione e senza lasciare il numero di telefono a un broker.",
+  "url": "https://capozzoligiofra.github.io/app-al-giorno/apps/2026-12-30-quanto-costa-mantenere-una-barca/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "inLanguage": "it"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quanto costa mantenere una barca di 10 metri?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Per un 10 metri a motore tenuto tutto l'anno in un porto dell'Adriatico, usato venti giornate e ottanta ore di motore, si sta intorno ai 13.000 euro l'anno: circa 5.200 fra canone del posto, luce, rimessaggio invernale e alaggio, circa 3.300 di manutenzione ricorrente fra antivegetativa, tagliando e imprevisti, circa 1.100 di assicurazione e dotazioni e circa 3.600 di carburante. Lo stesso scafo a vela, con poche ore di motore, scende sotto gli 8.000 perche il carburante quasi sparisce. In Liguria o in Costa Smeralda il solo posto barca puo valere quanto tutto il resto messo insieme." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto costa un posto barca all'anno in Italia?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Si paga a metro lineare e cambia di cinque volte da una costa all'altra. Gli annunci e i listini pubblici del 2026 vanno dai 130 euro al metro di un campo boe o di un corpo morto nel Sud ai 480 euro al metro dei porti turistici liguri, fino agli oltre 800 euro al metro delle marine di pregio come Porto Cervo o Portofino. Un 10 metri in Adriatico sta intorno ai 3.000-3.700 euro l'anno, lo stesso scafo a Ventimiglia puo superare i 4.800. Quasi tutti i porti applicano poi una maggiorazione se il baglio e largo rispetto alla lunghezza, perche il posto si misura di fatto a metro quadro." }
+    },
+    {
+      "@type": "Question",
+      "name": "Esiste ancora la tassa di possesso sulle barche?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. La tassa annuale sulle unita da diporto, introdotta nel 2011 dal decreto Salva Italia e ridotta nel 2013 dal decreto del fare, e stata abolita dalla legge di stabilita 2016, cioe dal comma 366 dell'articolo 1 della legge 208/2015, con effetto dal primo gennaio 2016. Da allora nessuna barca paga una tassa di stazionamento, nemmeno sopra i 14 metri. Diverso e il discorso dell'IVA sul canone di ormeggio e dei diritti locali, che restano, e delle dotazioni di sicurezza da revisionare, che sono un costo di manutenzione e non un tributo. Molti articoli in rete non sono stati aggiornati e la citano ancora: non va messa nel conto." }
+    },
+    {
+      "@type": "Question",
+      "name": "Ogni quanto si rifa l'antivegetativa e quanto costa?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Se la barca resta in acqua la carena va ritrattata ogni anno o al massimo ogni anno e mezzo, perche l'antivegetativa si consuma e la vegetazione fa perdere nodi e aumentare i consumi. Se passa l'inverno a terra coperta l'intervallo si allunga e si puo passare a un anno si e uno no. Fatta da un cantiere, su uno scafo di 10 metri, costa intorno ai 1.000-1.300 euro comprensivi di carteggiatura e di piu mani di prodotto. Fatta da soli restano il prodotto, i consumabili e le giornate di lavoro, nell'ordine dei 400 euro, piu l'alaggio e il varo che si pagano comunque." }
+    },
+    {
+      "@type": "Question",
+      "name": "Conviene comprare una barca o noleggiarla?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dipende solo da quante giornate di mare fai davvero, e il conto e piu severo di quanto sembra. Prendi i costi fissi annui della proprieta, cioe tutto tranne il carburante, e dividili per la tariffa giornaliera di una barca simile a noleggio: il risultato e il numero di giornate oltre il quale la proprieta comincia a costare meno. Per il 10 metri a motore dell'esempio, con 9.690 euro di costi fissi e 480 euro al giorno di noleggio, il pareggio arriva poco oltre le venti giornate. Chi esce otto o dieci volte l'anno, come la maggioranza dei proprietari, con il noleggio spende meno della meta e non ha ne alaggio ne burocrazia." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#eef9f6; --card:#ffffff; --ink:#11241f; --soft:#587a73; --acc:#0b9c86;
+    --accInk:#ffffff; --line:#cde7e1; --warm:#c2622d; --tileBg:#0b9c86; --tileInk:#ffffff;
+    --r:6px; --rb:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#071614; --card:#0e211e; --ink:#e7f5f1; --soft:#8db2ab; --acc:#3ddcc0;
+      --accInk:#04221d; --line:#1e3b36; --warm:#e79a62; --tileBg:#10332d; --tileInk:#9af0dc;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; padding:0 0 3rem;
+    background:var(--bg); color:var(--ink);
+    font-family:"Arial Narrow","Roboto Condensed","Helvetica Neue Condensed",Arial,sans-serif;
+    font-stretch:condensed;
+    font-size:1.1rem; line-height:1.5; overflow-x:hidden;
+  }
+  .wrap{width:100%; max-width:960px; margin:0 auto; padding:0 .9rem}
+  a{color:var(--acc)}
+  h1,h2,h3,.et,.blocco>h2{text-transform:uppercase; letter-spacing:.045em; font-weight:700}
+  h1{font-size:1.6rem; line-height:1.15; margin:.3rem 0 .4rem}
+  .top{background:var(--card); border-bottom:3px solid var(--acc); padding:.7rem 0 .9rem}
+  .top .su{display:inline-block; height:44px; min-height:44px; line-height:44px; padding-right:.5rem; text-decoration:none; font-size:1rem; letter-spacing:.05em; text-transform:uppercase}
+  .sub{margin:0; color:var(--soft); font-size:1.05rem; line-height:1.4; text-transform:none; letter-spacing:0}
+
+  /* ---- cruscotto ---- */
+  .cruscotto{display:grid; grid-template-columns:1fr 1fr; gap:.55rem; margin:1rem 0 .4rem}
+  .tile{background:var(--card); border:1px solid var(--line); border-radius:var(--rb); padding:.6rem .7rem .55rem}
+  .tile.big{grid-column:1 / -1; background:var(--tileBg); border-color:var(--tileBg); color:var(--tileInk)}
+  .cruscotto .tile:last-child{grid-column:1 / -1}
+  .tile .et{display:block; font-size:.95rem; opacity:.82; margin:0 0 .1rem}
+  .tile .n{display:block; font-size:2rem; line-height:1.05; font-weight:700; font-variant-numeric:tabular-nums}
+  .tile.big .n{font-size:2.9rem}
+  .tile .d{display:block; font-size:.95rem; color:var(--soft); text-transform:none; letter-spacing:0; margin-top:.15rem}
+  .tile.big .d{color:inherit; opacity:.8}
+  .nota{margin:.25rem 0 1.1rem; font-size:.98rem; color:var(--soft)}
+
+  /* ---- blocchi input ---- */
+  .blocco{background:var(--card); border:1px solid var(--line); border-radius:var(--rb); margin:0 0 .8rem; overflow:hidden}
+  .blocco>h2{display:flex; justify-content:space-between; align-items:baseline; gap:.6rem;
+    margin:0; padding:.6rem .8rem; font-size:1.05rem; background:transparent; border-bottom:1px solid var(--line)}
+  .blocco>h2 .sub-tot{font-size:1.25rem; font-variant-numeric:tabular-nums; color:var(--acc); letter-spacing:0; white-space:nowrap}
+  .corpo{padding:.7rem .8rem .9rem; display:grid; gap:.75rem}
+  .campo{display:grid; gap:.25rem}
+  .campo label,.campo .lab{font-size:1rem; letter-spacing:.02em; text-transform:uppercase; color:var(--soft)}
+  .campo .aiuto{font-size:.96rem; color:var(--soft); text-transform:none; letter-spacing:0; margin:.1rem 0 0}
+  input[type=number],input[type=text],select{
+    font:inherit; font-size:1.05rem; width:100%; min-height:48px; padding:.45rem .6rem;
+    border:1.5px solid var(--line); border-radius:var(--r); background:var(--bg); color:var(--ink);
+  }
+  select{appearance:none; background-image:none}
+  input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--acc); outline-offset:1px}
+  .due{display:grid; grid-template-columns:1fr 1fr; gap:.6rem}
+  .chips{display:flex; flex-wrap:wrap; gap:.4rem}
+  .chips button{
+    font:inherit; font-size:1rem; text-transform:uppercase; letter-spacing:.03em;
+    min-height:44px; padding:.3rem .8rem; border:1.5px solid var(--line); border-radius:999px;
+    background:var(--bg); color:var(--ink); cursor:pointer;
+  }
+  .chips button[aria-pressed=true]{background:var(--acc); border-color:var(--acc); color:var(--accInk); font-weight:700}
+  .riga-slider{display:grid; grid-template-columns:1fr auto; gap:.5rem; align-items:center}
+  input[type=range]{width:100%; min-height:44px; accent-color:var(--acc)}
+  .val{font-variant-numeric:tabular-nums; font-weight:700; min-width:4.5rem; text-align:right}
+
+  /* ---- dettaglio voci ---- */
+  .voci{list-style:none; margin:0; padding:0}
+  .voci li{display:flex; justify-content:space-between; gap:.8rem; padding:.45rem 0; border-bottom:1px dotted var(--line); font-size:1.05rem}
+  .voci li:last-child{border-bottom:0}
+  .voci li .q{color:var(--soft); font-size:.95rem; display:block; text-transform:none}
+  .voci li .n{font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:700}
+  .voci li.zero{opacity:.5}
+  .voci li.tot{border-top:2px solid var(--acc); border-bottom:0; margin-top:.3rem; padding-top:.55rem; font-weight:700; font-size:1.2rem}
+
+  /* ---- pro ---- */
+  section[data-pro]{background:var(--card); border:1px solid var(--line); border-radius:var(--rb); padding:.8rem; margin:1.1rem 0}
+  section[data-pro] h2{font-size:1.05rem; margin:.1rem 0 .6rem}
+  .conf{display:grid; gap:.6rem}
+  .conf .opz{border:1.5px solid var(--line); border-radius:var(--r); padding:.6rem .7rem}
+  .conf .opz.vince{border-color:var(--acc); border-width:2.5px}
+  .conf .opz h3{font-size:1rem; margin:0 0 .3rem; letter-spacing:.03em}
+  .conf .opz .big2{font-size:1.7rem; font-weight:700; font-variant-numeric:tabular-nums; display:block; line-height:1.1}
+  .conf .opz .pd{font-size:.98rem; color:var(--soft); text-transform:none}
+  .pareggio{margin:.7rem 0 0; padding:.6rem .7rem; border-left:4px solid var(--acc); background:var(--bg); border-radius:0 var(--r) var(--r) 0; font-size:1.03rem}
+  .azioni{display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.7rem}
+  .azioni button{font:inherit; font-size:1rem; text-transform:uppercase; letter-spacing:.04em; font-weight:700;
+    min-height:48px; padding:.4rem 1rem; border-radius:999px; border:1.5px solid var(--acc); background:var(--acc); color:var(--accInk); cursor:pointer}
+  .azioni button.sec{background:transparent; color:var(--ink); border-color:var(--line)}
+  .msg{font-size:.98rem; color:var(--acc); min-height:1.3em; margin:.35rem 0 0}
+  pre.riep{white-space:pre-wrap; word-break:break-word; font-family:ui-monospace,Consolas,monospace; font-size:.95rem;
+    background:var(--bg); border:1px solid var(--line); border-radius:var(--r); padding:.6rem; margin:.5rem 0 0; max-height:16rem; overflow:auto}
+
+  /* ---- guida ---- */
+  #guida{margin:1.6rem 0 0}
+  #guida h2{font-size:1.25rem; margin:1.4rem 0 .5rem; padding-top:.3rem; border-top:2px solid var(--line)}
+  #guida h3{font-size:1.05rem; margin:1.1rem 0 .3rem; color:var(--acc)}
+  #guida p,#guida li{font-size:1.08rem; line-height:1.62; text-transform:none; letter-spacing:0}
+  #guida ul{padding-left:1.1rem}
+  .fonte{font-size:.98rem; color:var(--soft); border-left:3px solid var(--line); padding-left:.6rem; margin:.8rem 0}
+  footer{margin-top:2rem; padding-top:1rem; border-top:1px solid var(--line); font-size:1rem; color:var(--soft)}
+  footer a{color:var(--acc)}
+  .barra[hidden]{display:none}
+  .barra{position:sticky; bottom:0; z-index:5; background:var(--card); border-top:2px solid var(--acc);
+    padding:.5rem .9rem calc(.5rem + env(safe-area-inset-bottom)); display:flex; gap:.6rem; align-items:center; justify-content:space-between; margin-top:1rem}
+  .barra .ba-et{font-size:.95rem; color:var(--soft); text-transform:uppercase; letter-spacing:.04em}
+  .barra .ba-n{font-size:1.5rem; font-weight:700; font-variant-numeric:tabular-nums}
+  .barra button{font:inherit; font-size:1rem; text-transform:uppercase; font-weight:700; letter-spacing:.04em;
+    min-height:46px; padding:.35rem .9rem; border-radius:999px; border:1.5px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer}
+
+  @media (min-width: 700px){
+    body{font-size:1.12rem}
+    h1{font-size:2.1rem}
+    .cruscotto{grid-template-columns:repeat(4,1fr)}
+    .tile.big{grid-column:span 2}
+    .cruscotto .tile:last-child{grid-column:auto}
+    .tile.big .n{font-size:2.6rem}
+    .corpo{grid-template-columns:1fr 1fr; gap:.8rem 1rem}
+    .campo.larga{grid-column:1 / -1}
+    .conf{grid-template-columns:repeat(3,1fr)}
+    .barra{border-radius:var(--rb) var(--rb) 0 0}
+  }
+  @media print{
+    .top .su,.barra,[data-ad],[data-affiliate],[data-support],.azioni,.chips,.no-print{display:none !important}
+    body{background:#fff; color:#000; font-size:11pt; padding-bottom:0}
+    .tile.big{background:#fff !important; color:#000 !important; border:2px solid #000}
+    .blocco,.tile,section[data-pro]{border:1px solid #888; break-inside:avoid}
+    .blocco>h2 .sub-tot,.conf .opz .big2,#guida h3{color:#000 !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p style="margin:0"><a class="su" href="../../index.html">&larr; Tutte le app</a></p>
+    <h1>Quanto costa mantenere una barca</h1>
+    <p class="sub">Posto barca, manutenzione, costi fissi e carburante separati voce per voce: il totale dell&rsquo;anno e quanto ti costa davvero ogni giornata passata in mare.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="cruscotto" aria-label="Riepilogo del costo annuo">
+    <div class="tile big">
+      <span class="et">Costo annuo</span>
+      <strong class="n" id="kTot">&mdash;</strong>
+      <span class="d" id="kTotD">tutte le voci, IVA inclusa</span>
+    </div>
+    <div class="tile">
+      <span class="et">Al mese</span>
+      <strong class="n" id="kMese">&mdash;</strong>
+      <span class="d">accantonamento</span>
+    </div>
+    <div class="tile">
+      <span class="et">Per giornata in mare</span>
+      <strong class="n" id="kGiorno">&mdash;</strong>
+      <span class="d" id="kGiornoD">il numero che conta</span>
+    </div>
+    <div class="tile">
+      <span class="et">Quota sul valore</span>
+      <strong class="n" id="kQuota">&mdash;</strong>
+      <span class="d">del valore della barca, ogni anno</span>
+    </div>
+  </section>
+  <p class="nota" id="nota">Le cifre partono da listini e annunci reali del 2026 e sono tutte modificabili: il tuo porto e il tuo cantiere fanno il prezzo finale.</p>
+
+  <!-- ---------- BLOCCO 0: la barca ---------- -->
+  <div class="blocco">
+    <h2>La tua barca <span class="sub-tot" id="tBarca">&mdash;</span></h2>
+    <div class="corpo">
+      <div class="campo">
+        <label for="lung">Lunghezza fuori tutto (m)</label>
+        <input id="lung" type="number" inputmode="decimal" min="3" max="24" step="0.1" value="10" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="bagl">Baglio, cio&egrave; larghezza massima (m)</label>
+        <input id="bagl" type="number" inputmode="decimal" min="1" max="8" step="0.1" value="3.4" enterkeyhint="done">
+        <p class="aiuto">Quasi tutti i porti maggiorano il canone quando il baglio &egrave; largo rispetto alla lunghezza: il posto si misura di fatto a metro quadro.</p>
+      </div>
+      <div class="campo larga">
+        <span class="lab" id="lTipo">Tipo di barca</span>
+        <div class="chips" role="group" aria-labelledby="lTipo" id="gTipo">
+          <button type="button" data-v="vela" aria-pressed="false">Vela</button>
+          <button type="button" data-v="entro" aria-pressed="true">Motore entrobordo</button>
+          <button type="button" data-v="fuori" aria-pressed="false">Motore fuoribordo</button>
+          <button type="button" data-v="gommone" aria-pressed="false">Gommone</button>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="valore">Valore di mercato (&euro;)</label>
+        <input id="valore" type="number" inputmode="numeric" min="2000" max="2000000" step="1000" value="60000" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="kw">Potenza del motore (kW)</label>
+        <input id="kw" type="number" inputmode="numeric" min="0" max="1500" step="5" value="160" enterkeyhint="done">
+        <p class="aiuto">Sul libretto: 1 CV = 0,735 kW. Serve per la responsabilit&agrave; civile, che si tara sulla potenza.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- BLOCCO 1: posto barca ---------- -->
+  <div class="blocco">
+    <h2>1 &middot; Posto barca e sosta <span class="sub-tot" id="t1">&mdash;</span></h2>
+    <div class="corpo">
+      <div class="campo larga">
+        <span class="lab" id="lForm">Dove la tieni</span>
+        <div class="chips" role="group" aria-labelledby="lForm" id="gForm">
+          <button type="button" data-v="anno" aria-pressed="true">Porto, contratto annuale</button>
+          <button type="button" data-v="stagione" aria-pressed="false">Porto, solo in stagione</button>
+          <button type="button" data-v="boe" aria-pressed="false">Campo boe o corpo morto</button>
+          <button type="button" data-v="terra" aria-pressed="false">Sempre a terra</button>
+        </div>
+      </div>
+      <div class="campo larga">
+        <label for="zona">Zona</label>
+        <select id="zona">
+          <option value="880">Costa Smeralda, Portofino, Capri &mdash; marina di pregio</option>
+          <option value="480">Liguria e Versilia</option>
+          <option value="370">Toscana, Lazio, resto della Sardegna</option>
+          <option value="330" selected>Adriatico: Veneto, FVG, Romagna, Marche, Abruzzo</option>
+          <option value="300">Sud: Campania, Puglia, Calabria, Sicilia</option>
+          <option value="220">Darsena, canale o marina fluviale</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="tariffa">Tariffa del porto (&euro; per metro all&rsquo;anno)</label>
+        <input id="tariffa" type="number" inputmode="numeric" min="0" max="3000" step="10" value="330" enterkeyhint="done">
+        <p class="aiuto">Se hai il listino del tuo porto, scrivi la cifra esatta: &egrave; la voce che sposta di pi&ugrave; il totale.</p>
+      </div>
+      <div class="campo">
+        <label for="luce">Luce, acqua e diritti (&euro; all&rsquo;anno)</label>
+        <input id="luce" type="number" inputmode="numeric" min="0" max="5000" step="10" value="220" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="mesiTerra">Mesi all&rsquo;anno a terra</label>
+        <input id="mesiTerra" type="number" inputmode="numeric" min="0" max="12" step="1" value="5" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="tariffaTerra">Rimessaggio a terra (&euro; per metro al mese)</label>
+        <input id="tariffaTerra" type="number" inputmode="numeric" min="0" max="300" step="1" value="22" enterkeyhint="done">
+        <p class="aiuto">Piazzale all&rsquo;aperto. Sotto un capannone o in un coperto riscaldato la tariffa raddoppia abbondantemente.</p>
+      </div>
+      <div class="campo">
+        <label for="mov">Alaggi e vari all&rsquo;anno (movimentazioni)</label>
+        <input id="mov" type="number" inputmode="numeric" min="0" max="12" step="1" value="2" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="tariffaMov">Costo di una movimentazione (&euro; per metro)</label>
+        <input id="tariffaMov" type="number" inputmode="numeric" min="0" max="200" step="1" value="20" enterkeyhint="done">
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- BLOCCO 2: manutenzione ---------- -->
+  <div class="blocco">
+    <h2>2 &middot; Manutenzione che torna ogni anno <span class="sub-tot" id="t2">&mdash;</span></h2>
+    <div class="corpo">
+      <div class="campo larga">
+        <span class="lab" id="lAnti">Antivegetativa</span>
+        <div class="chips" role="group" aria-labelledby="lAnti" id="gAnti">
+          <button type="button" data-v="cantiere" aria-pressed="true">La fa il cantiere</button>
+          <button type="button" data-v="fai" aria-pressed="false">La faccio io</button>
+          <button type="button" data-v="no" aria-pressed="false">Non serve</button>
+        </div>
+      </div>
+      <div class="campo larga">
+        <span class="lab" id="lFreq">Ogni quanto</span>
+        <div class="chips" role="group" aria-labelledby="lFreq" id="gFreq">
+          <button type="button" data-v="1" aria-pressed="true">Ogni anno</button>
+          <button type="button" data-v="2" aria-pressed="false">Un anno s&igrave; e uno no</button>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="anti">Costo dell&rsquo;antivegetativa (&euro; per metro)</label>
+        <input id="anti" type="number" inputmode="numeric" min="0" max="500" step="1" value="110" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="tagl">Tagliando e motore (&euro; all&rsquo;anno)</label>
+        <input id="tagl" type="number" inputmode="numeric" min="0" max="20000" step="10" value="550" enterkeyhint="done">
+        <p class="aiuto">Filtri, olio, girante, candele o iniettori. Ogni ora di motore aggiunge poi circa 1,10 &euro; di materiale e manodopera, che il tool somma a parte.</p>
+      </div>
+      <div class="campo">
+        <label for="anodi">Anodi, carena e piccola manutenzione (&euro; all&rsquo;anno)</label>
+        <input id="anodi" type="number" inputmode="numeric" min="0" max="5000" step="10" value="110" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="vele" id="lVele">Vele, tendalino e cuscineria, ammortizzati (&euro; all&rsquo;anno)</label>
+        <input id="vele" type="number" inputmode="numeric" min="0" max="20000" step="10" value="310" enterkeyhint="done">
+        <p class="aiuto">Un corredo vele dura dieci o dodici stagioni, un tendalino otto: qui ci va la quota annua, non il prezzo intero.</p>
+      </div>
+      <div class="campo larga">
+        <span class="lab" id="lImpr">Imprevisti e manutenzione straordinaria</span>
+        <div class="riga-slider">
+          <input id="impr" type="range" min="0" max="6" step="0.5" value="2" aria-labelledby="lImpr" aria-describedby="imprV">
+          <span class="val" id="imprV">2,0%</span>
+        </div>
+        <p class="aiuto">In percentuale sul valore della barca. Sotto l&rsquo;1% si &egrave; ottimisti: sull&rsquo;usato qualcosa si rompe ogni stagione.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- BLOCCO 3: costi fissi ---------- -->
+  <div class="blocco">
+    <h2>3 &middot; Costi fissi, anche se non esci <span class="sub-tot" id="t3">&mdash;</span></h2>
+    <div class="corpo">
+      <div class="campo larga">
+        <span class="lab" id="lAss">Assicurazione</span>
+        <div class="chips" role="group" aria-labelledby="lAss" id="gAss">
+          <button type="button" data-v="rc" aria-pressed="false">Solo responsabilit&agrave; civile</button>
+          <button type="button" data-v="kasko" aria-pressed="true">RC pi&ugrave; kasko all risk</button>
+        </div>
+      </div>
+      <div class="campo larga">
+        <span class="lab" id="lAli">Aliquota della kasko sul valore</span>
+        <div class="riga-slider">
+          <input id="ali" type="range" min="0.3" max="2" step="0.05" value="0.9" aria-labelledby="lAli" aria-describedby="aliV">
+          <span class="val" id="aliV">0,90%</span>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="dotaz">Dotazioni di sicurezza e revisioni (&euro; all&rsquo;anno)</label>
+        <input id="dotaz" type="number" inputmode="numeric" min="0" max="5000" step="10" value="150" enterkeyhint="done">
+        <p class="aiuto">Quota annua della revisione della zattera, degli estintori e dei razzi, che scadono e vanno sostituiti.</p>
+      </div>
+      <div class="campo">
+        <label for="altre">Altre spese fisse (&euro; all&rsquo;anno)</label>
+        <input id="altre" type="number" inputmode="numeric" min="0" max="20000" step="10" value="120" enterkeyhint="done">
+        <p class="aiuto">Tessera del circolo, parcheggio, lucchetti, rinnovo della patente nautica.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- BLOCCO 4: uso ---------- -->
+  <div class="blocco">
+    <h2>4 &middot; Uso e carburante <span class="sub-tot" id="t4">&mdash;</span></h2>
+    <div class="corpo">
+      <div class="campo">
+        <label for="giorni">Giornate in mare all&rsquo;anno</label>
+        <input id="giorni" type="number" inputmode="numeric" min="1" max="365" step="1" value="20" enterkeyhint="done">
+        <p class="aiuto">Quelle vere, non quelle che speri: &egrave; il numero che divide tutto il resto.</p>
+      </div>
+      <div class="campo">
+        <label for="ore">Ore di motore all&rsquo;anno</label>
+        <input id="ore" type="number" inputmode="numeric" min="0" max="2000" step="5" value="80" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="lh">Consumo medio (litri all&rsquo;ora)</label>
+        <input id="lh" type="number" inputmode="decimal" min="0" max="400" step="0.5" value="18" enterkeyhint="done">
+      </div>
+      <div class="campo">
+        <label for="prezzo">Prezzo del carburante al porto (&euro; al litro)</label>
+        <input id="prezzo" type="number" inputmode="decimal" min="0.5" max="6" step="0.001" value="2.506" enterkeyhint="done">
+        <p class="aiuto" id="fonteCarb">Media nazionale MIMIT pi&ugrave; il ricarico del distributore del porto.</p>
+      </div>
+      <div class="campo larga">
+        <span class="lab" id="lRic">Ricarico del distributore del porto</span>
+        <div class="riga-slider">
+          <input id="ric" type="range" min="0" max="40" step="1" value="18" aria-labelledby="lRic" aria-describedby="ricV">
+          <span class="val" id="ricV">+18%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- DETTAGLIO ---------- -->
+  <div class="blocco">
+    <h2>Il conto voce per voce <span class="sub-tot" id="tDet">&mdash;</span></h2>
+    <div class="corpo" style="display:block">
+      <ul class="voci" id="voci"></ul>
+    </div>
+  </div>
+
+  <div data-ad="top"></div>
+
+  <!-- ---------- PRO 1 ---------- -->
+  <section data-pro="Confronto porto, terra e noleggio" aria-labelledby="hConf">
+    <h2 id="hConf">Porto, terra o noleggio: quale ti conviene</h2>
+    <p class="sub" style="margin:0 0 .6rem">Stesse giornate di mare, tre modi di arrivarci. Il costo annuo e il costo di ogni giornata a confronto.</p>
+    <div class="campo" style="margin-bottom:.7rem">
+      <label for="noleggio">Tariffa giornaliera di una barca simile a noleggio (&euro;)</label>
+      <input id="noleggio" type="number" inputmode="numeric" min="0" max="5000" step="10" value="480" enterkeyhint="done">
+    </div>
+    <div class="conf" id="conf"></div>
+    <p class="pareggio" id="pareggio"></p>
+  </section>
+
+  <!-- ---------- PRO 2 ---------- -->
+  <section data-pro="Scheda costi da salvare o stampare" aria-labelledby="hScheda">
+    <h2 id="hScheda">La scheda dei costi, da portarti dietro</h2>
+    <p class="sub" style="margin:0 0 .4rem">Il conto completo in testo, da incollare dove vuoi, da salvare in CSV o da stampare prima di andare a vedere la barca.</p>
+    <div class="azioni">
+      <button type="button" id="bCopia">Copia il riepilogo</button>
+      <button type="button" id="bCsv" class="sec">Scarica il CSV</button>
+      <button type="button" id="bStampa" class="sec">Stampa</button>
+    </div>
+    <p class="msg" id="msgAz" role="status" aria-live="polite"></p>
+    <pre class="riep" id="riep"></pre>
+  </section>
+
+  <div data-affiliate data-title="Quello che serve davvero ogni stagione" data-items='[{"t":"Antivegetativa per carena","q":"antivegetativa carena barca"},{"t":"Anodi di zinco per motore","q":"anodi di zinco barca"},{"t":"Set di parabordi per l ormeggio","q":"parabordi barca set"},{"t":"Telo copribarca impermeabile","q":"telo copribarca impermeabile"}]'></div>
+
+  <section id="guida">
+    <h2>Come funziona il calcolo</h2>
+    <p>Chi si chiede quanto costa mantenere una barca di solito lo fa nel momento sbagliato: dopo settimane passate a trattare sul prezzo dell&rsquo;usato, quando ormai la decisione &egrave; presa a met&agrave;. Online trova due cose: i forum, dove ognuno racconta la propria cifra senza mai dire cosa ci ha messo dentro, e i siti dei broker e delle assicurazioni nautiche, che rispondono con un form per il preventivo. Questo strumento fa l&rsquo;unica cosa che serve, cio&egrave; separare le voci e sommarle. Inserisci lunghezza fuori tutto, baglio, tipo di scafo e valore di mercato, dici dove la tieni e quante giornate di mare fai davvero, e il cruscotto in cima ti restituisce quattro numeri: il totale dell&rsquo;anno, l&rsquo;accantonamento mensile, la quota sul valore della barca e il costo di ogni giornata effettivamente passata in mare.</p>
+
+    <h2>I quattro blocchi che nessuno separa</h2>
+    <p><strong>Il posto barca</strong> si paga a metro lineare e cambia di cinque volte da una costa all&rsquo;altra: dai 130 euro al metro di un corpo morto nel Sud ai 480 dei porti turistici liguri, fino agli oltre 800 delle marine di pregio. Quasi tutti i porti applicano poi una maggiorazione se il baglio &egrave; largo rispetto alla lunghezza, perch&eacute; il posto si misura di fatto a metro quadro: il tool la calcola confrontando il tuo baglio con quello tipico di uno scafo di quella lunghezza. A questo si aggiungono luce e acqua, il rimessaggio invernale a terra se lo fai, e l&rsquo;alaggio con il varo, che si pagano a ogni movimentazione del travel lift.</p>
+    <p><strong>La manutenzione</strong> torna ogni anno comunque, anche se la barca non si muove. L&rsquo;antivegetativa su uno scafo di 10 metri costa intorno ai 1.000-1.300 euro se la fa il cantiere, carteggiatura e pi&ugrave; mani comprese, e va rifatta ogni anno o al massimo ogni anno e mezzo se la barca resta in acqua. Poi ci sono il tagliando del motore, che cresce con le ore, gli anodi di zinco, la quota annua di vele, tendalino e cuscineria, e la riga che tutti dimenticano: gli imprevisti, che su un usato valgono tranquillamente il 2% del valore ogni stagione.</p>
+    <p><strong>I costi fissi</strong> si pagano anche se la barca non esce mai dal porto. L&rsquo;assicurazione &egrave; la voce principale: la sola responsabilit&agrave; civile si tara sulla potenza del motore, mentre una all risk sta fra lo 0,5% e l&rsquo;1,2% del valore assicurato. Accanto ci sono la quota annua della revisione della zattera autogonfiabile, degli estintori e dei razzi, e le piccole spese fisse come la tessera del circolo o il rinnovo della patente. <strong>Il carburante</strong>, infine, &egrave; l&rsquo;unica voce che dipende da quanto esci: ore di motore per consumo orario per prezzo al litro, con il ricarico del distributore del porto che vale il 15-20% in pi&ugrave; rispetto alla media stradale.</p>
+
+    <h2>Un esempio con i numeri</h2>
+    <p>Barca a motore entrobordo di 10 metri, baglio 3,4, valore 60.000 euro, 160 kW, posto annuale in un porto dell&rsquo;Adriatico a 330 euro al metro, cinque mesi d&rsquo;inverno a terra, venti giornate in mare e ottanta ore di motore.</p>
+    <ul>
+      <li><strong>Posto barca e sosta: circa 5.200 euro.</strong> Canone 3.506 (330 &times; 10 metri, con il 6% di maggiorazione per il baglio), luce e acqua 220, rimessaggio 1.100 (22 euro al metro per cinque mesi), alaggio e varo 400.</li>
+      <li><strong>Manutenzione: circa 3.350 euro.</strong> Antivegetativa 1.100, tagliando 638, anodi 110, tendalino e cuscineria 310, imprevisti 1.200.</li>
+      <li><strong>Costi fissi: circa 1.100 euro.</strong> RC 296, kasko 540, dotazioni 150, altre spese 120.</li>
+      <li><strong>Carburante: circa 3.600 euro.</strong> 1.440 litri a 2,51 euro al litro.</li>
+    </ul>
+    <p>Totale intorno ai 13.300 euro l&rsquo;anno, cio&egrave; 1.100 euro al mese da accantonare e <strong>665 euro per ogni giornata in mare</strong>. &Egrave; quest&rsquo;ultimo numero che cambia le decisioni: lo stesso scafo a noleggio costa circa 480 euro al giorno, quindi con venti uscite si &egrave; esattamente sul punto di pareggio &mdash; il noleggio costa appena 90 euro in meno &mdash; e con dieci si paga quasi il doppio. Passando a vela, con poche ore di motore, il totale scende sotto gli 8.000 euro perch&eacute; il carburante quasi sparisce.</p>
+
+    <h2>Gli errori che si fanno sempre</h2>
+    <p><strong>Mettere in conto la tassa di stazionamento.</strong> Non esiste pi&ugrave;: la tassa annuale sulle unit&agrave; da diporto, introdotta nel 2011 dal decreto Salva Italia e ridotta nel 2013, &egrave; stata abolita dalla legge di stabilit&agrave; 2016 con effetto dal primo gennaio di quell&rsquo;anno. Molti articoli in rete non sono stati aggiornati e la citano ancora.</p>
+    <p><strong>Guardare solo il canone del porto.</strong> &Egrave; la voce pi&ugrave; grossa ma raramente arriva a met&agrave; del totale: nell&rsquo;esempio pesa il 26%, mentre manutenzione e carburante insieme ne fanno pi&ugrave; della met&agrave;.</p>
+    <p><strong>Dimenticare le movimentazioni.</strong> Chi sceglie il rimessaggio a terra per risparmiare sul posto barca poi paga alaggio e varo due volte l&rsquo;anno, e se vuole uscire fuori stagione paga anche quelle.</p>
+    <p><strong>Non dividere per le giornate.</strong> &Egrave; il conto che quasi nessuno fa prima di firmare, ed &egrave; l&rsquo;unico che dice se la barca &egrave; una passione sostenibile o un abbonamento a un ormeggio.</p>
+
+    <h2>Domande frequenti</h2>
+
+    <h3>Quanto costa mantenere una barca di 10 metri?</h3>
+    <p>Per un 10 metri a motore tenuto tutto l&rsquo;anno in un porto dell&rsquo;Adriatico, usato venti giornate e ottanta ore di motore, si sta intorno ai 13.000 euro l&rsquo;anno. Lo stesso scafo a vela, con poche ore di motore, scende sotto gli 8.000. In Liguria o in Costa Smeralda il solo posto barca pu&ograve; valere quanto tutto il resto messo insieme, mentre un corpo morto nel Sud ribalta il conto dall&rsquo;altra parte.</p>
+
+    <h3>Quanto costa un posto barca all&rsquo;anno in Italia?</h3>
+    <p>Gli annunci e i listini pubblici del 2026 danno un 10 metri intorno ai 2.900-3.700 euro l&rsquo;anno fra Adriatico e basso Tirreno, mentre a Ventimiglia un listino 2026 arriva a 4.825 euro per la stessa lunghezza in bassa stagione. Nelle marine di pregio si superano gli 800 euro al metro. Chiedere il listino scritto &egrave; sempre il primo passo: molti porti pubblicano le tariffe sul proprio sito, e quasi tutti distinguono fra contratto annuale e stagionale.</p>
+
+    <h3>Esiste ancora la tassa di possesso sulle barche?</h3>
+    <p>No, &egrave; stata abolita dal primo gennaio 2016 dal comma 366 dell&rsquo;articolo 1 della legge 208/2015. Restano l&rsquo;IVA sul canone di ormeggio, i diritti locali e i costi delle dotazioni di sicurezza da revisionare, che per&ograve; sono manutenzione e non un tributo.</p>
+
+    <h3>Ogni quanto si rifa l&rsquo;antivegetativa e quanto costa?</h3>
+    <p>Se la barca resta in acqua, ogni anno o al massimo ogni anno e mezzo, perch&eacute; il prodotto si consuma e la vegetazione fa perdere nodi e aumentare i consumi. Se passa l&rsquo;inverno a terra coperta l&rsquo;intervallo si allunga. Fatta dal cantiere su un 10 metri costa intorno ai 1.000-1.300 euro; fatta da soli restano prodotto, consumabili e due giornate di lavoro, pi&ugrave; l&rsquo;alaggio e il varo che si pagano comunque.</p>
+
+    <h3>Conviene comprare una barca o noleggiarla?</h3>
+    <p>Dipende solo da quante giornate di mare fai davvero. Prendi i costi fissi annui della propriet&agrave;, cio&egrave; tutto tranne il carburante, e dividili per la tariffa giornaliera di una barca simile a noleggio: il risultato &egrave; il numero di giornate oltre il quale la propriet&agrave; comincia a costare meno. &Egrave; esattamente il conto che fa il blocco di confronto qui sopra, dove trovi anche la terza strada, cio&egrave; tenere la barca a terra e metterla in acqua solo quando serve.</p>
+
+    <p class="fonte">Le tariffe di partenza vengono da listini di porti turistici e da annunci di posti barca pubblicati nel 2026 e dalle guide di settore; il prezzo del carburante dalle medie giornaliere MIMIT pubblicate nel repository, maggiorate del ricarico del distributore del porto. Sono stime di orientamento, non preventivi: il tuo porto e il tuo cantiere fanno il prezzo. Nessun dato inserito esce dal telefono.</p>
+  </section>
+
+  <div data-ad="bottom"></div>
+  <div data-support></div>
+
+  <footer>
+    <p>Ti pu&ograve; servire anche <a href="../2026-11-06-costo-auto-annuo/">calcolare quanto costa l&rsquo;auto all&rsquo;anno</a>, che ragiona allo stesso modo sul costo per chilometro, oppure <a href="../2026-11-24-quanto-costa-piscina-interrata/">quanto costa una piscina interrata</a>, l&rsquo;altro acquisto che si paga soprattutto dopo.</p>
+    <p>Questa pagina pu&ograve; contenere annunci e link di affiliazione. <a href="../../privacy.html">Privacy</a></p>
+  </footer>
+
+</main>
+
+<div class="barra no-print">
+  <div>
+    <span class="ba-et">Per giornata in mare</span><br>
+    <span class="ba-n" id="baN">&mdash;</span>
+  </div>
+  <button type="button" id="bReset">Valori tipici</button>
+</div>
+
+<script src="../../assets/monetize.js"></script>
+<script>
+/* Modello dati: un solo oggetto S con tutti i parametri (barca, ormeggio, manutenzione, costi fissi, uso),
+ * salvato in localStorage con la chiave dello slug. calcola() ricostruisce da S i quattro blocchi di costo
+ * (posto barca, manutenzione ricorrente, costi fissi, carburante) e da quelli il cruscotto, il dettaglio
+ * voce per voce, il confronto fra porto/terra/noleggio e la scheda testuale. Nessun dato esce dalla pagina. */
+(() => {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const CHIAVE = "quanto-costa-mantenere-una-barca:v1";
+
+  const nf0 = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 0, useGrouping: "always" });
+  const nf2 = new Intl.NumberFormat("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const nf3 = new Intl.NumberFormat("it-IT", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+  const nfM = new Intl.NumberFormat("it-IT", { maximumFractionDigits: 2 });
+  const eur = (n) => nf0.format(Math.round(n || 0)) + " \u20AC";
+  const perc = (n, d) => nf2.format(n).replace(/,00$/, "") + "%";
+
+  // Valori tipici per tipo di scafo (il resto lo decide l'utente).
+  const TIPI = {
+    vela:    { lh: 2.5, tagl: 380, anodi: 80,  vele: 550, kw: 30,  nol: 280, carb: "diesel",  nomeVele: "Vele e tappezzeria, ammortizzate (\u20AC all\u2019anno)" },
+    entro:   { lh: 18,  tagl: 550, anodi: 110, vele: 310, kw: 160, nol: 480, carb: "diesel",  nomeVele: "Tendalino e cuscineria, ammortizzati (\u20AC all\u2019anno)" },
+    fuori:   { lh: 22,  tagl: 330, anodi: 95,  vele: 280, kw: 110, nol: 400, carb: "benzina", nomeVele: "Tendalino e cuscineria, ammortizzati (\u20AC all\u2019anno)" },
+    gommone: { lh: 14,  tagl: 260, anodi: 70,  vele: 180, kw: 70,  nol: 220, carb: "benzina", nomeVele: "Tubolari, telo e accessori, ammortizzati (\u20AC all\u2019anno)" },
+  };
+  // Dove la tieni: quota del canone pieno, mesi a terra e spese di banchina tipiche.
+  const FORMULE = {
+    anno:     { f: 1,    mesi: 5,  luce: 220, nome: "posto annuale in porto" },
+    stagione: { f: 0.62, mesi: 6,  luce: 130, nome: "posto stagionale" },
+    boe:      { f: 0.35, mesi: 2,  luce: 40,  nome: "campo boe o corpo morto" },
+    terra:    { f: 0,    mesi: 12, luce: 60,  nome: "sempre a terra" },
+  };
+  const ANTI = { cantiere: 110, fai: 42, no: 0 };
+  // Prezzi medi nazionali MIMIT: copia di riserva per l'apertura da file:// o offline.
+  const CARB_FALLBACK = { updated: "2026-12-28", italia: { benzina: 1.867, diesel: 2.124 } };
+  let carb = CARB_FALLBACK, carbLive = false;
+
+  const BASE = {
+    lung: 10, bagl: 3.4, tipo: "entro", valore: 60000, kw: 160,
+    form: "anno", zona: 330, tariffa: 330, luce: 220, mesiTerra: 5, tariffaTerra: 22, mov: 2, tariffaMov: 20,
+    anti: "cantiere", freq: 1, antiM: 110, tagl: 550, anodi: 110, vele: 310, impr: 2,
+    ass: "kasko", ali: 0.9, dotaz: 150, altre: 120,
+    giorni: 20, ore: 80, lh: 18, prezzo: 2.506, ric: 18, nol: 480, prezzoAuto: true,
+  };
+  let S = Object.assign({}, BASE);
+
+  try {
+    const salvato = JSON.parse(localStorage.getItem(CHIAVE) || "null");
+    if (salvato && typeof salvato === "object") for (const k of Object.keys(BASE)) if (k in salvato) S[k] = salvato[k];
+  } catch (e) { /* storage non disponibile: si parte dai valori tipici */ }
+
+  const salva = () => { try { localStorage.setItem(CHIAVE, JSON.stringify(S)); } catch (e) { /* ignora */ } };
+  const num = (v, min, max, dflt) => {
+    const n = Number(String(v).replace(",", "."));
+    if (!Number.isFinite(n)) return dflt;
+    return Math.min(max, Math.max(min, n));
+  };
+
+  // ---------- calcolo ----------
+  function fattoreBaglio() {
+    const tipico = 0.32 * S.lung;
+    if (tipico <= 0) return 1;
+    return Math.min(1.35, Math.max(0.9, S.bagl / tipico));
+  }
+
+  function conto(opts) {
+    const o = Object.assign({ f: FORMULE[S.form].f, mesi: S.mesiTerra, luce: S.luce, mov: S.mov, freq: S.freq }, opts || {});
+    const fb = fattoreBaglio();
+    const canone = S.tariffa * S.lung * fb * o.f;
+    const rimessaggio = S.tariffaTerra * S.lung * o.mesi;
+    const alaggio = o.mov * S.tariffaMov * S.lung;
+    const b1 = canone + o.luce + rimessaggio + alaggio;
+
+    const antiUnit = S.anti === "no" ? 0 : S.antiM;
+    const antivegetativa = (antiUnit * S.lung) / Math.max(1, o.freq);
+    const motore = S.tagl + S.ore * 1.1;
+    const imprevisti = (S.valore * S.impr) / 100;
+    const b2 = antivegetativa + motore + S.anodi + S.vele + imprevisti;
+
+    const rc = 120 + 1.1 * S.kw;
+    const kasko = S.ass === "kasko" ? (S.valore * S.ali) / 100 : 0;
+    const b3 = rc + kasko + S.dotaz + S.altre;
+
+    const litri = S.ore * S.lh;
+    const b4 = litri * S.prezzo;
+
+    return {
+      fb, canone, luce: o.luce, rimessaggio, alaggio, b1,
+      antivegetativa, motore, anodi: S.anodi, vele: S.vele, imprevisti, b2,
+      rc, kasko, dotaz: S.dotaz, altre: S.altre, b3,
+      litri, carburante: b4, b4,
+      tot: b1 + b2 + b3 + b4,
+    };
+  }
+
+  function voce(et, q, n, cls) {
+    const li = document.createElement("li");
+    if (cls) li.className = cls;
+    if (!n && cls !== "tot") li.classList.add("zero");
+    const sx = document.createElement("span");
+    sx.innerHTML = "<strong>" + et + "</strong>" + (q ? '<span class="q">' + q + "</span>" : "");
+    const dx = document.createElement("span");
+    dx.className = "n";
+    dx.textContent = eur(n);
+    li.append(sx, dx);
+    return li;
+  }
+
+  function calcola() {
+    const c = conto();
+    const giorni = Math.max(1, S.giorni);
+
+    $("#kTot").textContent = eur(c.tot);
+    $("#kTotD").textContent = "circa " + eur(c.tot / Math.max(1, S.lung)) + " per metro, " + FORMULE[S.form].nome;
+    $("#kMese").textContent = eur(c.tot / 12);
+    $("#kGiorno").textContent = eur(c.tot / giorni);
+    $("#baN").textContent = eur(c.tot / giorni);
+    $("#kGiornoD").textContent = giorni + (giorni === 1 ? " giornata in mare" : " giornate in mare");
+    $("#kQuota").textContent = S.valore > 0 ? perc((c.tot / S.valore) * 100) : "\u2014";
+
+    $("#tBarca").textContent = nfM.format(S.lung) + " \u00D7 " + nfM.format(S.bagl) + " m";
+    $("#t1").textContent = eur(c.b1);
+    $("#t2").textContent = eur(c.b2);
+    $("#t3").textContent = eur(c.b3);
+    $("#t4").textContent = eur(c.b4);
+    $("#tDet").textContent = eur(c.tot);
+
+    const magg = Math.round((c.fb - 1) * 100);
+    const u = $("#voci");
+    u.textContent = "";
+    u.append(
+      voce("Canone del posto barca", nf0.format(S.tariffa) + " \u20AC/m \u00D7 " + nfM.format(S.lung) + " m" +
+        (magg !== 0 ? " \u00B7 baglio " + (magg > 0 ? "+" : "") + magg + "%" : "") +
+        (FORMULE[S.form].f < 1 ? " \u00B7 " + FORMULE[S.form].nome : ""), c.canone),
+      voce("Luce, acqua e diritti", "spese di banchina", c.luce),
+      voce("Rimessaggio a terra", S.mesiTerra + " mesi \u00D7 " + nf0.format(S.tariffaTerra) + " \u20AC/m al mese", c.rimessaggio),
+      voce("Alaggio e varo", S.mov + " movimentazioni \u00D7 " + nf0.format(S.tariffaMov) + " \u20AC/m", c.alaggio),
+      voce("Antivegetativa", S.anti === "no" ? "non prevista" : (S.anti === "cantiere" ? "dal cantiere" : "fai da te") +
+        (S.freq > 1 ? ", un anno s\u00EC e uno no" : ", ogni anno"), c.antivegetativa),
+      voce("Tagliando e motore", nf0.format(S.ore) + " ore di motore", c.motore),
+      voce("Anodi e piccola manutenzione", "", c.anodi),
+      voce($("#lVele").textContent.replace(/\s*\(.*$/, ""), "quota annua", c.vele),
+      voce("Imprevisti", perc(S.impr) + " del valore della barca", c.imprevisti),
+      voce("Responsabilit\u00E0 civile", nf0.format(S.kw) + " kW", c.rc),
+      voce("Kasko all risk", S.ass === "kasko" ? perc(S.ali) + " di " + eur(S.valore) : "non sottoscritta", c.kasko),
+      voce("Dotazioni e revisioni", "zattera, estintori, razzi", c.dotaz),
+      voce("Altre spese fisse", "", c.altre),
+      voce("Carburante", nf0.format(Math.round(c.litri)) + " litri \u00D7 " + nf3.format(S.prezzo) + " \u20AC/l", c.carburante),
+      voce("Totale all\u2019anno", "", c.tot, "tot")
+    );
+
+    confronto(c);
+    scheda(c);
+  }
+
+  // ---------- confronto porto / terra / noleggio (Pro) ----------
+  function confronto(cAttuale) {
+    const giorni = Math.max(1, S.giorni);
+    const porto = conto({ f: 1, mesi: 5, luce: Math.max(S.luce, 150), mov: 2, freq: 1 });
+    const terra = conto({ f: 0, mesi: 12, luce: Math.round(S.luce * 0.3), mov: 4, freq: 2 });
+    const nolTot = giorni * S.nol + cAttuale.carburante;
+
+    const opzioni = [
+      { t: "Posto barca in porto", v: porto.tot, d: "canone pieno, cinque mesi a terra d\u2019inverno" },
+      { t: "Sempre a terra, in acqua a chiamata", v: terra.tot, d: "niente canone, dodici mesi di rimessaggio, quattro movimentazioni" },
+      { t: "Noleggio occasionale", v: nolTot, d: nf0.format(giorni) + " giornate \u00D7 " + eur(S.nol) + ", carburante incluso" },
+    ];
+    const minimo = Math.min.apply(null, opzioni.map((o) => o.v));
+    const box = $("#conf");
+    box.textContent = "";
+    for (const o of opzioni) {
+      const d = document.createElement("div");
+      d.className = "opz" + (o.v === minimo ? " vince" : "");
+      const h = document.createElement("h3");
+      h.textContent = o.t;
+      const n = document.createElement("strong");
+      n.className = "big2";
+      n.textContent = eur(o.v);
+      const pd = document.createElement("span");
+      pd.className = "pd";
+      pd.textContent = eur(o.v / giorni) + " per giornata in mare \u00B7 " + o.d;
+      d.append(h, n, pd);
+      box.append(d);
+    }
+
+    // Il pareggio si misura sulla configurazione scelta dall'utente: i costi fissi sono
+    // tutto tranne il carburante, che si paga uguale anche noleggiando.
+    const fissi = cAttuale.tot - cAttuale.carburante;
+    const pareggio = S.nol > 0 ? fissi / S.nol : 0;
+    const differenza = cAttuale.tot - nolTot;
+    const p = $("#pareggio");
+    if (S.nol <= 0) {
+      p.textContent = "Inserisci la tariffa giornaliera di una barca simile a noleggio per vedere il punto di pareggio.";
+    } else {
+      p.innerHTML = "Cos\u00EC com\u2019\u00E8, la tua barca costa " + eur(fissi) + " l\u2019anno a prescindere dal carburante: batte il noleggio <strong>oltre le " +
+        nf0.format(Math.ceil(pareggio)) + " giornate di mare all\u2019anno</strong>. Tu ne fai " + nf0.format(giorni) + ", quindi oggi " +
+        (differenza <= 0 ? "tenerla tua conviene gi\u00E0, di " + eur(-differenza) + " all\u2019anno."
+                         : "il noleggio costa " + eur(differenza) + " in meno all\u2019anno.");
+    }
+  }
+
+  // ---------- scheda testuale (Pro) ----------
+  let testoScheda = "", righeCsv = [];
+  function scheda(c) {
+    const giorni = Math.max(1, S.giorni);
+    const r = [
+      ["Lunghezza fuori tutto", nfM.format(S.lung) + " m"],
+      ["Baglio", nfM.format(S.bagl) + " m"],
+      ["Dove la tieni", FORMULE[S.form].nome],
+      ["Giornate in mare all'anno", String(giorni)],
+      ["--", ""],
+      ["Canone del posto barca", eur(c.canone)],
+      ["Luce, acqua e diritti", eur(c.luce)],
+      ["Rimessaggio a terra", eur(c.rimessaggio)],
+      ["Alaggio e varo", eur(c.alaggio)],
+      ["1. Posto barca e sosta", eur(c.b1)],
+      ["--", ""],
+      ["Antivegetativa", eur(c.antivegetativa)],
+      ["Tagliando e motore", eur(c.motore)],
+      ["Anodi e piccola manutenzione", eur(c.anodi)],
+      ["Vele, tendalino, cuscineria", eur(c.vele)],
+      ["Imprevisti", eur(c.imprevisti)],
+      ["2. Manutenzione ricorrente", eur(c.b2)],
+      ["--", ""],
+      ["Responsabilita civile", eur(c.rc)],
+      ["Kasko all risk", eur(c.kasko)],
+      ["Dotazioni e revisioni", eur(c.dotaz)],
+      ["Altre spese fisse", eur(c.altre)],
+      ["3. Costi fissi", eur(c.b3)],
+      ["--", ""],
+      ["Carburante", eur(c.carburante)],
+      ["4. Uso e carburante", eur(c.b4)],
+      ["--", ""],
+      ["TOTALE ALL'ANNO", eur(c.tot)],
+      ["Al mese", eur(c.tot / 12)],
+      ["Per giornata in mare", eur(c.tot / giorni)],
+      ["Quota sul valore", S.valore > 0 ? perc((c.tot / S.valore) * 100) : "-"],
+    ];
+    testoScheda = "QUANTO COSTA MANTENERE LA MIA BARCA\n\n" +
+      r.map(([a, b]) => (a === "--" ? "" : a.padEnd(34, ".") + " " + b)).join("\n") +
+      "\n\nStima indicativa, non un preventivo. Calcolata su app-al-giorno.";
+    righeCsv = [["Voce", "Importo annuo in euro"]].concat(
+      r.filter(([a]) => a !== "--").map(([a, b]) => [a, b.replace(/\u00A0/g, " ")])
+    );
+    $("#riep").textContent = testoScheda;
+  }
+
+  // ---------- carburante ----------
+  function prezzoBase() {
+    const t = TIPI[S.tipo].carb;
+    const v = carb && carb.italia ? carb.italia[t] : null;
+    return Number.isFinite(v) ? v : CARB_FALLBACK.italia[t];
+  }
+  function aggiornaPrezzo() {
+    if (!S.prezzoAuto) return;
+    S.prezzo = Math.round(prezzoBase() * (1 + S.ric / 100) * 1000) / 1000;
+    $("#prezzo").value = nf3.format(S.prezzo).replace(",", ".");
+  }
+  function notaCarburante() {
+    const t = TIPI[S.tipo].carb === "benzina" ? "benzina" : "gasolio";
+    const d = carb && carb.updated ? carb.updated.split("-").reverse().join("/") : CARB_FALLBACK.updated;
+    $("#fonteCarb").textContent = "Media nazionale " + t + " " + nf3.format(prezzoBase()) + " \u20AC/l" +
+      (carbLive ? " (fonte MIMIT, aggiornata al " + d + ")" : " (ultimo dato disponibile, " + d + ")") +
+      ", pi\u00F9 il ricarico del distributore del porto.";
+  }
+  (async () => {
+    try {
+      if (location.protocol === "file:") throw new Error("file://: niente fetch");
+      const res = await fetch("../../data/carburanti.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("http " + res.status);
+      const j = await res.json();
+      if (j && j.italia && Number.isFinite(j.italia.diesel)) { carb = j; carbLive = true; }
+    } catch (e) { /* offline o aperta da file://: si usa la copia di riserva */ }
+    notaCarburante();
+    aggiornaPrezzo();
+    calcola();
+  })();
+
+  // ---------- interfaccia ----------
+  function applicaTipo() {
+    const t = TIPI[S.tipo];
+    S.lh = t.lh; S.tagl = t.tagl; S.anodi = t.anodi; S.vele = t.vele; S.kw = t.kw; S.nol = t.nol;
+    S.prezzoAuto = true;
+    $("#lVele").textContent = t.nomeVele;
+  }
+  function applicaFormula() {
+    const f = FORMULE[S.form];
+    S.mesiTerra = f.mesi; S.luce = f.luce;
+  }
+  function scriviCampi() {
+    const v = {
+      lung: S.lung, bagl: S.bagl, valore: S.valore, kw: S.kw, tariffa: S.tariffa, luce: S.luce,
+      mesiTerra: S.mesiTerra, tariffaTerra: S.tariffaTerra, mov: S.mov, tariffaMov: S.tariffaMov,
+      anti: S.antiM, tagl: S.tagl, anodi: S.anodi, vele: S.vele, dotaz: S.dotaz, altre: S.altre,
+      giorni: S.giorni, ore: S.ore, lh: S.lh, noleggio: S.nol,
+    };
+    for (const [id, val] of Object.entries(v)) { const el = $("#" + id); if (el) el.value = String(val); }
+    $("#zona").value = String(S.zona);
+    $("#prezzo").value = nf3.format(S.prezzo).replace(",", ".");
+    $("#impr").value = String(S.impr); $("#imprV").textContent = perc(S.impr);
+    $("#ali").value = String(S.ali); $("#aliV").textContent = perc(S.ali);
+    $("#ric").value = String(S.ric); $("#ricV").textContent = "+" + nf0.format(S.ric) + "%";
+    for (const [sel, chiave] of [["#gTipo", "tipo"], ["#gForm", "form"], ["#gAnti", "anti"], ["#gAss", "ass"]]) {
+      for (const b of document.querySelectorAll(sel + " button")) b.setAttribute("aria-pressed", String(b.dataset.v === String(S[chiave])));
+    }
+    for (const b of document.querySelectorAll("#gFreq button")) b.setAttribute("aria-pressed", String(Number(b.dataset.v) === Number(S.freq)));
+    $("#lVele").textContent = TIPI[S.tipo].nomeVele;
+  }
+
+  const campi = [
+    ["#lung", "lung", 3, 24], ["#bagl", "bagl", 1, 8], ["#valore", "valore", 0, 2000000], ["#kw", "kw", 0, 1500],
+    ["#tariffa", "tariffa", 0, 3000], ["#luce", "luce", 0, 5000], ["#mesiTerra", "mesiTerra", 0, 12],
+    ["#tariffaTerra", "tariffaTerra", 0, 300], ["#mov", "mov", 0, 12], ["#tariffaMov", "tariffaMov", 0, 200],
+    ["#anti", "antiM", 0, 500], ["#tagl", "tagl", 0, 20000], ["#anodi", "anodi", 0, 5000], ["#vele", "vele", 0, 20000],
+    ["#dotaz", "dotaz", 0, 5000], ["#altre", "altre", 0, 20000], ["#giorni", "giorni", 1, 365],
+    ["#ore", "ore", 0, 2000], ["#lh", "lh", 0, 400], ["#noleggio", "nol", 0, 5000],
+  ];
+  for (const [sel, chiave, min, max] of campi) {
+    const el = $(sel);
+    el.addEventListener("input", () => {
+      if (el.value.trim() === "") return;
+      S[chiave] = num(el.value, min, max, S[chiave]);
+      salva(); calcola();
+    });
+    el.addEventListener("blur", () => {
+      S[chiave] = num(el.value, min, max, BASE[chiave] !== undefined ? BASE[chiave] : 0);
+      el.value = String(S[chiave]);
+      salva(); calcola();
+    });
+  }
+
+  $("#prezzo").addEventListener("input", () => {
+    const el = $("#prezzo");
+    if (el.value.trim() === "") return;
+    S.prezzo = num(el.value, 0.5, 6, S.prezzo);
+    S.prezzoAuto = false;
+    salva(); calcola();
+  });
+
+  $("#zona").addEventListener("change", (e) => {
+    S.zona = Number(e.target.value);
+    S.tariffa = S.zona;
+    $("#tariffa").value = String(S.tariffa);
+    salva(); calcola();
+  });
+
+  function gruppo(sel, chiave, dopo) {
+    for (const b of document.querySelectorAll(sel + " button")) {
+      b.addEventListener("click", () => {
+        S[chiave] = chiave === "freq" ? Number(b.dataset.v) : b.dataset.v;
+        for (const x of document.querySelectorAll(sel + " button")) x.setAttribute("aria-pressed", String(x === b));
+        if (dopo) dopo();
+        salva(); scriviCampi(); notaCarburante(); calcola();
+      });
+    }
+  }
+  gruppo("#gTipo", "tipo", applicaTipo);
+  gruppo("#gForm", "form", applicaFormula);
+  gruppo("#gAnti", "anti", () => { S.antiM = ANTI[S.anti]; });
+  gruppo("#gFreq", "freq", null);
+  gruppo("#gAss", "ass", null);
+
+  for (const [sel, chiave, fmt] of [["#impr", "impr", (v) => perc(v)], ["#ali", "ali", (v) => perc(v)], ["#ric", "ric", (v) => "+" + nf0.format(v) + "%"]]) {
+    $(sel).addEventListener("input", (e) => {
+      S[chiave] = Number(e.target.value);
+      $(sel + "V").textContent = fmt(S[chiave]);
+      if (chiave === "ric") { S.prezzoAuto = true; aggiornaPrezzo(); }
+      salva(); calcola();
+    });
+  }
+
+  $("#bReset").addEventListener("click", () => {
+    const tipo = S.tipo, form = S.form, zona = S.zona;
+    S = Object.assign({}, BASE, { tipo, form, zona, tariffa: zona });
+    applicaTipo(); applicaFormula(); aggiornaPrezzo();
+    scriviCampi(); notaCarburante(); salva(); calcola();
+    messaggio("Rimessi i valori tipici per questo tipo di barca.");
+  });
+
+  function messaggio(t) {
+    const m = $("#msgAz");
+    m.textContent = t;
+    clearTimeout(messaggio.t);
+    messaggio.t = setTimeout(() => { m.textContent = ""; }, 4000);
+  }
+
+  $("#bCopia").addEventListener("click", async () => {
+    try {
+      if (!(navigator.clipboard && window.isSecureContext)) throw new Error("niente clipboard");
+      await navigator.clipboard.writeText(testoScheda);
+      messaggio("Riepilogo copiato.");
+    } catch (e) {
+      const r = document.createRange();
+      r.selectNodeContents($("#riep"));
+      const sel = window.getSelection();
+      sel.removeAllRanges(); sel.addRange(r);
+      messaggio("Testo selezionato qui sotto: copialo a mano.");
+    }
+  });
+
+  $("#bCsv").addEventListener("click", () => {
+    const csv = "\uFEFF" + righeCsv.map((r) => r.map((c) => '"' + String(c).replace(/"/g, '""') + '"').join(";")).join("\r\n");
+    const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "costi-barca-" + nf0.format(S.lung).replace(/\D/g, "") + "m.csv";
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    messaggio("CSV scaricato.");
+  });
+
+  $("#bStampa").addEventListener("click", () => window.print());
+
+  // La barra in basso ripete il numero chiave: si mostra solo quando il cruscotto e fuori schermo.
+  if ("IntersectionObserver" in window) {
+    const barra = document.querySelector(".barra");
+    barra.hidden = true;
+    new IntersectionObserver(([e]) => { barra.hidden = e.isIntersecting; }, { threshold: 0 })
+      .observe(document.querySelector(".cruscotto"));
+  }
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Enter" && ev.target.matches("input")) { ev.preventDefault(); ev.target.blur(); }
+    if (ev.key === "Escape" && ev.target.matches("input, select")) { ev.target.blur(); }
+  });
+
+  scriviCampi();
+  notaCarburante();
+  calcola();
+})();
+</script>
+</body>
+</html>

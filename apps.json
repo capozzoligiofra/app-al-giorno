@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 108,
+  "count": 109,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,71 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Mantenere una Barca",
+      "slug": "2026-12-30-quanto-costa-mantenere-una-barca",
+      "date": "2026-12-30",
+      "description": "Posto barca, manutenzione annuale, costi fissi e carburante separati: il costo vero della tua barca ogni anno e per ogni giornata in mare.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "barca",
+        "nautica",
+        "costi",
+        "ormeggio",
+        "manutenzione"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "dashboard",
+        "palette": "verde-menta",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa mantenere una barca",
+        "keywords": [
+          "costi annuali barca",
+          "quanto costa un posto barca",
+          "quanto costa mantenere una barca a vela",
+          "costo annuo barca 10 metri"
+        ],
+        "intent": "Chi sta per comprare una barca usata, o ne ha una, e vuole sapere subito quanto gli costa ogni anno e quanto gli costa ogni giornata passata in mare.",
+        "target": "Chi tratta l'acquisto di un usato fra 6 e 14 metri e chi gia possiede una barca e rifa i conti a fine stagione, da telefono.",
+        "edge": "Separa posto barca, manutenzione ricorrente, costi fissi e carburante, calcola il costo per giornata in mare e dice dopo quante giornate la proprieta batte il noleggio. Zero registrazione, nessun preventivo da richiedere.",
+        "monetization": [
+          "adsense",
+          "affiliate",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Confronto porto, terra e noleggio",
+          "Scheda costi da salvare o stampare"
+        ],
+        "affiliate": [
+          {
+            "t": "Antivegetativa per carena",
+            "q": "antivegetativa carena barca"
+          },
+          {
+            "t": "Anodi di zinco per motore",
+            "q": "anodi di zinco barca"
+          },
+          {
+            "t": "Parabordi per ormeggio",
+            "q": "parabordi barca set"
+          },
+          {
+            "t": "Telo copribarca impermeabile",
+            "q": "telo copribarca impermeabile"
+          }
+        ]
+      },
+      "size": 60187
+    },
     {
       "title": "Quanto Costa un Accatastamento",
       "slug": "2026-12-29-quanto-costa-accatastamento",
