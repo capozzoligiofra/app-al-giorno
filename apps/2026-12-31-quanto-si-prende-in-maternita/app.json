@@ -1,0 +1,25 @@
+{
+  "title": "Quanto si Prende in Maternità",
+  "slug": "2026-12-31-quanto-si-prende-in-maternita",
+  "date": "2026-12-31",
+  "description": "Indennità di maternità all'80%: quanto arriva davvero in busta paga nei cinque mesi di congedo, con e senza l'integrazione del contratto.",
+  "category": "finanza-personale",
+  "tags": ["maternità", "inps", "busta paga", "congedo", "indennità"],
+  "source": "autonoma",
+  "request": null,
+  "status": "pronta",
+  "version": 1,
+  "changelog": [],
+  "design": { "layout": "sheet", "palette": "rosa-cipria", "font": "rounded" },
+  "business": {
+    "keyword": "quanto si prende in maternità",
+    "keywords": ["quanto si prende in maternita", "calcolo indennità maternità inps", "maternità 80 per cento di cosa", "stipendio in maternità quanto si perde"],
+    "intent": "Chi ha appena saputo di aspettare un figlio e deve capire adesso, prima di organizzare il bilancio di casa, quanto entra in busta paga nei cinque mesi di congedo e quanto perde davvero rispetto allo stipendio pieno.",
+    "target": "Lavoratrici dipendenti del settore privato fra i 25 e i 42 anni, da telefono, spesso nelle prime settimane di gravidanza.",
+    "competitors": ["Pagine INPS e circolari: corrette ma scritte per gli addetti ai lavori, senza un calcolo", "Patronati e CAF: guide che rimandano all'appuntamento in sede", "Magazine per genitori e siti di news: ripetono l'80% senza mai dire 80% di cosa", "Calcolatori commerciali che fanno RAL diviso 365 e ignorano ratei, contributi e integrazione CCNL"],
+    "edge": "Dice il numero vero: la base comprende i ratei di tredicesima e l'indennità non paga il 9,19% di contributi, quindi su 2.000 € lordi si perdono circa 170 € netti al mese e non 400. Segnala anche il caso in cui l'integrazione al 100% del lordo fa arrivare in busta più di un mese lavorato.",
+    "monetization": ["adsense", "pro", "support"],
+    "pro": ["Calendario mese per mese fino al rientro", "Confronto fra le tre opzioni di astensione"],
+    "affiliate": []
+  }
+}
