@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 110,
+  "count": 111,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -49,6 +49,53 @@
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa un Decreto Ingiuntivo",
+      "slug": "2027-01-01-quanto-costa-decreto-ingiuntivo",
+      "date": "2027-01-01",
+      "description": "Contributo unificato, parcella dell'avvocato, notifica e interessi di mora: quanto costa un decreto ingiuntivo e se conviene farlo.",
+      "category": "finanza-personale",
+      "tags": [
+        "recupero crediti",
+        "decreto ingiuntivo",
+        "fatture",
+        "spese legali"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "single-column",
+        "palette": "rosso-mattone",
+        "font": "serif-editoriale"
+      },
+      "business": {
+        "keyword": "quanto costa un decreto ingiuntivo",
+        "keywords": [
+          "costi decreto ingiuntivo",
+          "contributo unificato decreto ingiuntivo",
+          "conviene fare decreto ingiuntivo",
+          "spese recupero credito fattura non pagata"
+        ],
+        "intent": "Chi ha una fattura insoluta da mesi, ha gia mandato solleciti e raccomandata, e prima di andare dall'avvocato vuole sapere se il recupero gli costa piu del credito.",
+        "target": "Piccole imprese, artigiani e professionisti con fatture insolute fra 500 e 30.000 euro; in parte privati con crediti verso aziende.",
+        "edge": "Separa le tre voci che nessuno separa (spese vive, parcella, interessi di mora) e aggiunge il numero che decide davvero: la probabilita minima di incasso oltre la quale conviene muoversi. Zero registrazione, nessun dato lasciato a uno studio legale.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support"
+        ],
+        "pro": [
+          "Scenario con opposizione",
+          "Interessi di mora semestre per semestre",
+          "Riepilogo da stampare"
+        ],
+        "affiliate": []
+      },
+      "size": 45673
+    },
     {
       "title": "Quanto si Prende in Maternità",
       "slug": "2026-12-31-quanto-si-prende-in-maternita",
