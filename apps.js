@@ -1,7 +1,7 @@
 // GENERATO da tools/build.mjs — non modificare a mano.
 window.__APPS__ = {
   "repo": "https://github.com/capozzoligiofra/app-al-giorno",
-  "count": 111,
+  "count": 112,
   "categories": [
     "produttivita",
     "salute-benessere",
@@ -50,6 +50,63 @@ window.__APPS__ = {
     ]
   },
   "apps": [
+    {
+      "title": "Quanto Costa Fare Ricorso Contro una Multa",
+      "slug": "2027-01-02-ricorso-contro-una-multa",
+      "date": "2027-01-02",
+      "description": "Confronta pagare subito con lo sconto, il ricorso al Prefetto e quello al Giudice di Pace: costo, rischio e scadenze.",
+      "category": "calcolatori-convertitori",
+      "tags": [
+        "multa",
+        "ricorso",
+        "auto",
+        "burocrazia"
+      ],
+      "source": "autonoma",
+      "request": null,
+      "status": "pronta",
+      "version": 1,
+      "changelog": [],
+      "design": {
+        "layout": "tabs",
+        "palette": "giallo-senape",
+        "font": "condensed"
+      },
+      "business": {
+        "keyword": "quanto costa fare ricorso contro una multa",
+        "keywords": [
+          "conviene fare ricorso contro una multa",
+          "costo ricorso giudice di pace multa",
+          "ricorso al prefetto quanto costa",
+          "contributo unificato ricorso multa"
+        ],
+        "intent": "Ha appena ricevuto un verbale che ritiene sbagliato, ha pochi giorni per decidere e vuole sapere in cifre se impugnarlo costa meno che pagarlo.",
+        "target": "Automobilisti e motociclisti di ogni eta, da telefono, nei primi giorni dopo la notifica del verbale.",
+        "edge": "Mette sulla stessa riga le tre strade con costo certo, costo nel caso peggiore e valore atteso, calcola le scadenze esatte dalla data di notifica e dice da quale probabilita di vittoria in poi il ricorso conviene.",
+        "monetization": [
+          "adsense",
+          "pro",
+          "support",
+          "affiliate"
+        ],
+        "pro": [
+          "Calendario delle scadenze da stampare",
+          "Esporta il confronto in CSV",
+          "Archivio dei verbali confrontati"
+        ],
+        "affiliate": [
+          {
+            "t": "Codice della Strada commentato",
+            "q": "codice della strada commentato 2027"
+          },
+          {
+            "t": "Guida pratica ai ricorsi contro le multe",
+            "q": "ricorso multe guida pratica libro"
+          }
+        ]
+      },
+      "size": 53145
+    },
     {
       "title": "Quanto Costa un Decreto Ingiuntivo",
       "slug": "2027-01-01-quanto-costa-decreto-ingiuntivo",
